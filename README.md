@@ -3,7 +3,7 @@
 [![CI](https://github.com/jwcarman/occlude/actions/workflows/maven.yml/badge.svg)](https://github.com/jwcarman/occlude/actions/workflows/maven.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/org.jwcarman.occlude/occlude-core)](https://central.sonatype.com/namespace/org.jwcarman.occlude)
 [![Javadoc](https://javadoc.io/badge2/org.jwcarman.occlude/occlude-api/javadoc.svg)](https://javadoc.io/doc/org.jwcarman.occlude/occlude-api)
-[![Docs](https://img.shields.io/badge/docs-jwcarman.github.io%2Focclude-blue)](https://jwcarman.github.io/occlude/)
+[![Docs](https://img.shields.io/badge/docs-jwcarman.org%2Focclude-blue)](https://jwcarman.org/occlude/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/occlude/main/pom.xml&query=//*[local-name()='maven.compiler.release']/text()&label=Java&color=orange)](https://openjdk.org/)
 
@@ -47,7 +47,7 @@ answered by reading its constructor parameters.
 ```
 
 That is the Spring Boot path; add a Postgres driver beside it. Plain Java, the BOM, and trying it
-in memory are in [Getting Started](https://jwcarman.github.io/occlude/guides/getting-started/).
+in memory are in [Getting Started](https://jwcarman.org/occlude/guides/getting-started/).
 Occlude's encryption and serialisation come from [codec](https://github.com/jwcarman/codec), a
 small library it depends on.
 
@@ -86,16 +86,16 @@ alike. Storage is Postgres, and everything it keeps is encrypted and signed.
 
 ## Read the docs
 
-The [documentation site](https://jwcarman.github.io/occlude/) is the manual:
+The [documentation site](https://jwcarman.org/occlude/) is the manual:
 
-- [Getting Started](https://jwcarman.github.io/occlude/guides/getting-started/) — a worked example,
+- [Getting Started](https://jwcarman.org/occlude/guides/getting-started/) — a worked example,
   from axes to a first reveal
-- [Concepts](https://jwcarman.github.io/occlude/concepts/labels/) — labels, ceilings, portals,
+- [Concepts](https://jwcarman.org/occlude/concepts/labels/) — labels, ceilings, portals,
   deriving, the record, erasing
-- [Spring Boot](https://jwcarman.github.io/occlude/guides/spring-boot/),
-  [Storage](https://jwcarman.github.io/occlude/guides/storage/) and
-  [Operating a Store](https://jwcarman.github.io/occlude/guides/operating/)
-- [What Occlude does not do](https://jwcarman.github.io/occlude/limits/) — the page to read first if
+- [Spring Boot](https://jwcarman.org/occlude/guides/spring-boot/),
+  [Storage](https://jwcarman.org/occlude/guides/storage/) and
+  [Operating a Store](https://jwcarman.org/occlude/guides/operating/)
+- [What Occlude does not do](https://jwcarman.org/occlude/limits/) — the page to read first if
   you are deciding whether it fits
 
 ## Building
