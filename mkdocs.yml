@@ -16,7 +16,7 @@
 
 site_name: Occlude
 site_description: Opaque references to sensitive values, for Java.
-site_url: https://jwcarman.github.io/occlude/
+site_url: https://jwcarman.org/occlude/
 repo_url: https://github.com/jwcarman/occlude
 repo_name: jwcarman/occlude
 edit_uri: edit/main/docs/
