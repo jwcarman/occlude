@@ -1,0 +1,7 @@
+/* occlude's own additions to the shared jwcarman theme. */
+
+/* The eclipse mark above the landing-page title. */
+.md-typeset .jw-hero__logo {
+  margin: 0 0 0.25rem;
+  line-height: 0;
+}

@@ -1,6 +1,22 @@
+<div class="jw-hero" markdown>
+
+<p class="jw-hero__logo">
+  <img src="assets/logo/eclipse.svg#only-light" alt="" width="112" height="112">
+  <img src="assets/logo/eclipse-dark.svg#only-dark" alt="" width="112" height="112">
+</p>
+
 # Occlude
 
-**Opaque references to sensitive values, for Java.**
+<p class="jw-hero__tagline">Opaque references to sensitive values, for Java.</p>
+
+Java 25 · Spring Boot 4.1 · PostgreSQL
+
+<p class="jw-hero__actions">
+  <a class="md-button md-button--primary" href="guides/getting-started/">Get started</a>
+  <a class="md-button" href="https://github.com/jwcarman/occlude">View on GitHub</a>
+</p>
+
+</div>
 
 Some values should not simply become text: personal and regulated data, credentials, untrusted
 input from outside. Once such a value is a `String` in your application, nothing can tell you where
