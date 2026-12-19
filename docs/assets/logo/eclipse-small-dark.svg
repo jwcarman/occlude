@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32" role="img" aria-labelledby="t">
+  <title id="t">occlude</title>
+  <defs>
+    <mask id="m0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="140" height="140"><rect x="-20" y="-20" width="140" height="140" fill="#fff"/><circle cx="43" cy="57" r="39" fill="#000"/></mask>
+  </defs>
+  <circle cx="62" cy="38" r="26" fill="#f2a93b" mask="url(#m0)"/>
+  <circle cx="43" cy="57" r="33" fill="#9aa6f0"/>
+</svg>
