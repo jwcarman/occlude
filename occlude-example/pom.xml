@@ -43,13 +43,22 @@
   <description>A billing support desk: an ordinary Spring Boot service that happens to handle
     cardholder data and untrusted mail.</description>
 
+  <properties>
+    <!-- An application, not a library: nothing to publish, and Boot's starters are declared for
+         what they bring in, which dependency analysis reports as unused. -->
+    <skipPublishing>true</skipPublishing>
+    <cyclonedx.skip>true</cyclonedx.skip>
+    <mdep.analyze.skip>true</mdep.analyze.skip>
+    <skipPitest>true</skipPitest>
+    <maven.javadoc.skip>true</maven.javadoc.skip>
+  </properties>
+
   <dependencyManagement>
     <dependencies>
-      <!-- Ahead of what Boot 4.1.1 manages (11.0.24), which carries three criticals: a FORM auth
-           authorization flaw, a DIGEST capture-replay bypass, and an access-control flaw. This
-           module is the only one here that serves HTTP, so no published artifact is exposed. A
-           security library shipping a demo on a known-vulnerable server is still its own
-           argument. Remove when Boot catches up.
+      <!-- Ahead of what Boot 4.1.2 manages (11.0.27), which has CVE-2026-118028, a critical flaw
+           in RewriteValve that 11.0.29 fixes. This module is the only one here that serves HTTP, so
+           no published artifact is exposed. A security library shipping a demo on a
+           known-vulnerable server is still its own argument. Remove when Boot catches up.
 
            Declared rather than left to Boot's tomcat.version property: an imported BOM resolves
            its own properties, so overriding it would be silently inert now that this module
@@ -70,17 +79,6 @@
         <groupId>org.apache.tomcat.embed</groupId>
         <artifactId>tomcat-embed-websocket</artifactId>
         <version>${tomcat.version}</version>
-      </dependency>
-
-      <!-- Again here, because this module imports spring-boot-dependencies itself and its own
-           imports win over the parent's: without it, Jackson falls back to Boot's 3.1.5. See the
-           jackson.version property in occlude-parent for the CVEs. -->
-      <dependency>
-        <groupId>tools.jackson</groupId>
-        <artifactId>jackson-bom</artifactId>
-        <version>${jackson.version}</version>
-        <type>pom</type>
-        <scope>import</scope>
       </dependency>
 
       <dependency>
@@ -196,7 +194,6 @@
           </execution>
         </executions>
       </plugin>
-
-</plugins>
+    </plugins>
   </build>
 </project>

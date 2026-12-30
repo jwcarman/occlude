@@ -51,4 +51,30 @@
       <artifactId>spring-boot-starter-jdbc</artifactId>
     </dependency>
   </dependencies>
+
+  <build>
+    <plugins>
+      <!-- A starter has no code: its dependencies are what it brings, so dependency analysis calls
+           every one of them unused. -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>analyze-dependencies</id>
+            <configuration>
+              <ignoredUnusedDeclaredDependencies combine.children="append">
+                <ignoredUnusedDeclaredDependency>org.jwcarman.occlude:occlude-spring-boot-autoconfigure</ignoredUnusedDeclaredDependency>
+                <ignoredUnusedDeclaredDependency>org.jwcarman.occlude:occlude-jdbc</ignoredUnusedDeclaredDependency>
+                <ignoredUnusedDeclaredDependency>org.jwcarman.codec:codec-jackson</ignoredUnusedDeclaredDependency>
+                <ignoredUnusedDeclaredDependency>org.springframework.boot:spring-boot-starter-jdbc</ignoredUnusedDeclaredDependency>
+                <!-- every module inherits it, and there is nothing here to test -->
+                <ignoredUnusedDeclaredDependency>org.assertj:assertj-core</ignoredUnusedDeclaredDependency>
+              </ignoredUnusedDeclaredDependencies>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
 </project>

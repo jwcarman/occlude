@@ -64,15 +64,16 @@
         <artifactId>occlude-spring-boot-starter</artifactId>
         <version>${project.version}</version>
       </dependency>
-      <!-- The one exception to the rule above. Spring Boot 4.1.1 manages Jackson 3.1.5, and
-           jackson-databind below 3.1.6 has CVE-2026-68497, CVE-2026-83557 and CVE-2026-19032. A
-           scanner reports those against Occlude when Occlude's BOM brings them, so the BOM pins a
-           fixed version. An application can still override it. Drop this with the jackson.version
-           pin in occlude-parent, once Boot manages a fixed version. -->
+      <!-- The one exception to the rule above. codec-jackson brings Jackson 3.1.5, and
+           jackson-databind below 3.1.6 has CVE-2026-68497, CVE-2026-83557 and CVE-2026-19032.
+           Spring Boot 4.1.2 manages a fixed version, but an application without Boot's BOM gets
+           codec's. So the BOM pins a fixed version, and an application can still override it. Drop
+           this once codec brings a fixed version. The version is written out, not a property,
+           because the published BOM has no properties to resolve one from. -->
       <dependency>
         <groupId>tools.jackson</groupId>
         <artifactId>jackson-bom</artifactId>
-        <version>${jackson.version}</version>
+        <version>3.1.7</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -100,6 +101,10 @@
         <artifactId>flatten-maven-plugin</artifactId>
         <configuration>
           <flattenMode>bom</flattenMode>
+          <pomElements>
+            <!-- Inherited from occlude-parent, and nothing a consumer of a BOM should see. -->
+            <properties>remove</properties>
+          </pomElements>
         </configuration>
         <executions>
           <execution>
