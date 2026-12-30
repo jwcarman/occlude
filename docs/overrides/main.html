@@ -1,0 +1,34 @@
+{#-
+  Adds two things to every page.
+
+  Link previews (Open Graph and X cards) for every page. A page's text is the `description` in its
+  front matter, else `site_description`; the image is docs/assets/social-card.png, 1200 x 630.
+
+  Page views, counted by Cloudflare Web Analytics with the token of all of jwcarman.org. The token
+  is public: every page carries it.
+-#}
+{% extends "base.html" %}
+
+{% block analytics %}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "affb443fd82540ddaef22bf23665499e"}'></script>
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% if page %}
+    {% set name = config.site_name if page.is_homepage else page.meta.title or page.title %}
+    {% set description = page.meta.description or config.site_description %}
+    {% set image = config.site_url ~ "assets/social-card.png" %}
+    <meta property="og:site_name" content="{{ config.site_name | e }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.canonical_url }}">
+    <meta property="og:title" content="{{ name | striptags | e }}">
+    <meta property="og:description" content="{{ description | e }}">
+    <meta property="og:image" content="{{ image }}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ config.site_name | e }}: {{ config.site_description | e }}">
+    <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+{% endblock %}
