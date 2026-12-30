@@ -8,7 +8,10 @@
     "docs"
   ],
   "excludeFolders": [
-    "docs/design"
+    "docs/assets",
+    "docs/design",
+    "docs/overrides",
+    "docs/stylesheets"
   ],
   "rules": [
     "Declare sources and reveals on a charter and pass the returned objects to the code that needs them: Occlude has no registry to look authority up from.",

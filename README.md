@@ -7,15 +7,16 @@
 
 [![CI](https://github.com/jwcarman/occlude/actions/workflows/maven.yml/badge.svg)](https://github.com/jwcarman/occlude/actions/workflows/maven.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/org.jwcarman.occlude/occlude-core)](https://central.sonatype.com/namespace/org.jwcarman.occlude)
-[![Javadoc](https://javadoc.io/badge2/org.jwcarman.occlude/occlude-api/javadoc.svg)](https://javadoc.io/doc/org.jwcarman.occlude/occlude-api)
+[![Javadoc](https://img.shields.io/badge/javadoc-API-blue)](https://jwcarman.org/occlude/api/latest/)
 [![Docs](https://img.shields.io/badge/docs-jwcarman.org%2Focclude-blue)](https://jwcarman.org/occlude/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/occlude/main/pom.xml&query=//*[local-name()='maven.compiler.release']/text()&label=Java&color=orange)](https://openjdk.org/)
+[![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/occlude/main/pom.xml&query=//*[local-name()='java.release']/text()&label=Java&color=orange)](https://github.com/jwcarman/occlude/blob/main/pom.xml)
+[![CodeQL](https://github.com/jwcarman/occlude/actions/workflows/codeql.yml/badge.svg)](https://github.com/jwcarman/occlude/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jwcarman/occlude/badge)](https://scorecard.dev/viewer/?uri=github.com/jwcarman/occlude)
 
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_occlude&metric=coverage)](https://sonarcloud.io/summary/new_code?id=jwcarman_occlude)
 
@@ -110,3 +111,13 @@ The [documentation site](https://jwcarman.org/occlude/) is the manual:
 ```
 
 Java 25. The JDBC tests need Docker, for Testcontainers.
+
+## Acknowledgements
+
+Mutation testing runs on [PIT](https://pitest.org) with [Arcmutate](https://www.arcmutate.com),
+which reports surviving mutants on every pull request. Arcmutate provides Occlude's licence free
+of charge. Thank you.
+
+## License
+
+[Apache License 2.0](LICENSE)

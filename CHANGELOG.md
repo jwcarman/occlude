@@ -7,7 +7,21 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **IDE completion for the `occlude.*` properties.** The starter's jar now carries Spring Boot's
+  configuration metadata, with each property's type, default and description. Releases 0.1.0 and
+  0.2.0 were built to have it but did not: since JDK 23, `javac` does not run an annotation
+  processor that it only finds on the class path.
+- **An SBOM for each module, and build provenance for each release.** A CycloneDX file sits beside
+  each jar on Maven Central. The provenance shows which commit and workflow built the release.
+
 ### Changed
+
+- **Spring Boot 4.1.2** (from 4.1.1), and PostgreSQL driver 42.7.14 in the tests.
+- **The build uses `org.jwcarman:oss-parent`**, the parent that the other jwcarman libraries share.
+  Each module now declares every dependency that its own code uses. `occlude-spring-boot-autoconfigure`
+  declares `slf4j-api`, which it always needed.
 
 - **The manifest says "portal", not "door".** The lines that report a charter with no sources and
   no unreachable portals now use the word that the docs and the types use.

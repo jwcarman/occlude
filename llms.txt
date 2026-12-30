@@ -1,0 +1,65 @@
+# Occlude
+
+> Occlude is a Java 25 library that keeps sensitive values in custody and hands out opaque, labelled references. An `Occluded<T>` can travel anywhere; turning it back into a value is the one checked operation, decided against the value's label, the sink's ceiling and who is asking, and written to a tamper-evident record.
+
+Maven coordinates: `org.jwcarman.occlude`. With Spring Boot, add `occlude-spring-boot-starter` and
+the `org.postgresql:postgresql` driver. In plain Java, add `occlude-jdbc`,
+`org.jwcarman.codec:codec-jackson` and the driver. For tests or a first try, `occlude-core` has
+`MemoryStorage`. Import `occlude-bom` before `spring-boot-dependencies`. Pre-1.0: the stored format
+is a baseline that later versions must be able to move forward, and the Java API may still change.
+Check the [changelog](https://github.com/jwcarman/occlude/blob/main/CHANGELOG.md) against the
+version in use: entries under Unreleased are in no release. The rules an agent needs:
+
+- Declare authority on a charter, and pass the portals that it returns to the code that needs them:
+  `charter.source(...)` returns `Occlude<T>`, `reveal(...)` returns `Reveal<T>`, and `derivation`,
+  `fold`, `query`, `erasure` and `inspection` return their own. There is no registry and no lookup
+  by name.
+- Declare every portal before the charter is bound. Binding happens once and cannot be undone. In
+  plain Java call `charter.bind(Bindings.of(storage).withIdentity(provider))`, or `withoutIdentity()`.
+  With the starter, never bind: inject `Charter`, and the starter binds it.
+- With the starter, an `Axes` bean is the trigger. Without one there is no charter. Add an
+  `AccessContextProvider` bean, or every access has an empty context.
+- `occlude(value)` takes no label. The source decides the label when it is declared.
+- `reveal(ref)` returns the sealed `Revealed<T>`, never `T`: switch on `Allowed` and `Denied`, or use
+  `value()`, `succeeded()` or `orThrow()`. A refusal is a result, not an exception. `Derived`,
+  `Answer`, `Erased` and `Inspected` work the same way. Only `occlude` throws `RefusedException` itself.
+- A type's name is written beside every stored value, so it is permanent. Give it yourself:
+  `OccludedType.of("mail", Mail.class)`. Renaming it orphans what is stored.
+- On an `Axis.ladder`, the first value is the least constrained. Untrusted is therefore the high end.
+- A derived value's label is the join of its parents' labels. Only a declared `lowering(...)` weakens it.
+- Put capabilities into the `AccessContext`, such as `"works-cases"`, not roles. It holds one value for
+  each key.
+- Never convert a value to a `String` early, and never log a revealed one. Pass the `Occluded<T>`.
+- Keys (`occlude.keys.*`) and roots (`occlude.roots.*`) come from the environment or a secret store.
+  Without both, the JDBC store is not built and startup fails.
+- Tests use `MemoryStorage` with the application's own declarations, and assert on the results.
+
+## Setup
+
+- [Getting Started](https://jwcarman.org/occlude/guides/getting-started/index.md): dependencies, axes, a charter, the first portals and the first reveal
+- [Spring Boot](https://jwcarman.org/occlude/guides/spring-boot/index.md): the starter, declaring portals, identity, the charter endpoint, observability and refusal events
+- [Configuration](https://jwcarman.org/occlude/configuration/index.md): every `occlude.*` property
+- [Testing](https://jwcarman.org/occlude/guides/testing/index.md): declarations in plain Java, Spring wiring without a database, and a real Postgres
+
+## Concepts
+
+- [Axes and labels](https://jwcarman.org/occlude/concepts/labels/index.md): what an application asks about every value
+- [Ceilings](https://jwcarman.org/occlude/concepts/ceilings/index.md): what a sink may receive
+- [Portals](https://jwcarman.org/occlude/concepts/portals/index.md): every kind of portal, its result, and the reasons it refuses
+- [Deriving](https://jwcarman.org/occlude/concepts/deriving/index.md): derivations, folds and lowering
+- [The record](https://jwcarman.org/occlude/concepts/the-record/index.md): what each operation writes
+- [Erasing](https://jwcarman.org/occlude/concepts/erasing/index.md): erasing a value and what was derived from it
+
+## Operating
+
+- [Storage](https://jwcarman.org/occlude/guides/storage/index.md): the PostgreSQL store, encryption and signing
+- [Operating a store](https://jwcarman.org/occlude/guides/operating/index.md): checking, anchoring, and rotating keys and roots
+- [Reviewing a charter](https://jwcarman.org/occlude/guides/reviewing/index.md): what to look for in `manifest()`
+
+## Limits
+
+- [What Occlude does not do](https://jwcarman.org/occlude/limits/index.md): read this before deciding that it fits
+
+## Optional
+
+- [Every page in one file](https://jwcarman.org/occlude/llms-full.txt)

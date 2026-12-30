@@ -26,10 +26,13 @@ docs_dir: docs
 # Design records are working notes, not documentation. They stay out of the site.
 exclude_docs: |
   /requirements.*
+  overrides/
   /design/
 
 theme:
   name: material
+  # Link previews and page views, shared by every jwcarman.org site.
+  custom_dir: docs/overrides
   # The header is ink in both colour schemes, so it takes the dark small mark.
   logo: assets/logo/eclipse-small-dark.svg
   favicon: assets/logo/favicon.svg
