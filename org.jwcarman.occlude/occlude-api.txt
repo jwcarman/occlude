@@ -1,0 +1,568 @@
+classPath:
+- {name: org.jwcarman.occlude.AccessContext, hash: 3243078933, hierarchicalHash: c14d7515}
+- {name: org.jwcarman.occlude.AccessContextProvider, hash: 2132294583, hierarchicalHash: 7f183bb7}
+- {name: org.jwcarman.occlude.AccessContextProviderTest, hash: 1526424514, hierarchicalHash: 5afb63c2}
+- {name: org.jwcarman.occlude.AccessContextTest, hash: 1061805200, hierarchicalHash: 3f49dc90}
+- {name: org.jwcarman.occlude.Answer, hash: 293170686, hierarchicalHash: 11796dfe}
+- {name: org.jwcarman.occlude.Answer$Answered, hash: 250112475, hierarchicalHash: 2061d7d9}
+- {name: org.jwcarman.occlude.Answer$Reason, hash: 3051106615, hierarchicalHash: c7559f35}
+- {name: org.jwcarman.occlude.Answer$Refused, hash: 1756749208, hierarchicalHash: 7a2f4b96}
+- {name: org.jwcarman.occlude.AnswerTest, hash: 1784984826, hierarchicalHash: 6a64b4fa}
+- {name: org.jwcarman.occlude.AnswerTest$ThatRanAndSaidNo, hash: 3172438792, hierarchicalHash: 1277c4802}
+- {name: org.jwcarman.occlude.AnswerTest$ThatRanAndSaidYes, hash: 1590016206, hierarchicalHash: c92a6dc8}
+- {name: org.jwcarman.occlude.AnswerTest$ThatWasRefused, hash: 2563475156, hierarchicalHash: 103303bce}
+- {name: org.jwcarman.occlude.Derivation, hash: 2338354896, hierarchicalHash: 8b6076d0}
+- {name: org.jwcarman.occlude.DerivationRefusedException, hash: 1168562888, hierarchicalHash: d7504517}
+- {name: org.jwcarman.occlude.Derived, hash: 2654068447, hierarchicalHash: 9e31dedf}
+- {name: org.jwcarman.occlude.Derived$Made, hash: 980601503, hierarchicalHash: d8a4a97e}
+- {name: org.jwcarman.occlude.Derived$Reason, hash: 1570788014, hierarchicalHash: fbd2318d}
+- {name: org.jwcarman.occlude.Derived$Refused, hash: 3301236190, hierarchicalHash: 162f6bcbd}
+- {name: org.jwcarman.occlude.DerivedTest, hash: 2769919876, hierarchicalHash: a5199f84}
+- {name: org.jwcarman.occlude.DerivedTest$ThatMadeAValue, hash: 4026710533, hierarchicalHash: 1951c5989}
+- {name: org.jwcarman.occlude.DerivedTest$ThatWasRefused, hash: 2315124407, hierarchicalHash: 12f179e3b}
+- {name: org.jwcarman.occlude.Erased, hash: 4225790776, hierarchicalHash: fbe07338}
+- {name: org.jwcarman.occlude.Erased$Reason, hash: 3177451798, hierarchicalHash: 1b944844e}
+- {name: org.jwcarman.occlude.Erased$Refused, hash: 3368676871, hierarchicalHash: 1c4aa613f}
+- {name: org.jwcarman.occlude.Erased$Removed, hash: 3366156446, hierarchicalHash: 1c483ebd6}
+- {name: org.jwcarman.occlude.ErasedTest, hash: 1125950144, hierarchicalHash: 431ca2c0}
+- {name: org.jwcarman.occlude.ErasedTest$ThatRemovedSomething, hash: 2329621731, hierarchicalHash: cdf7d7a3}
+- {name: org.jwcarman.occlude.ErasedTest$ThatWasRefused, hash: 1198574673, hierarchicalHash: 8a8d6f11}
+- {name: org.jwcarman.occlude.Erasure, hash: 3850590924, hierarchicalHash: e5835acc}
+- {name: org.jwcarman.occlude.Fold, hash: 2164617674, hierarchicalHash: 810571ca}
+- {name: org.jwcarman.occlude.Occlude, hash: 187653191, hierarchicalHash: b2f5c47}
+- {name: org.jwcarman.occlude.Occluded, hash: 447082554, hierarchicalHash: 1aa5f03a}
+- {name: org.jwcarman.occlude.OccludedName, hash: 3997268457, hierarchicalHash: ee4179e9}
+- {name: org.jwcarman.occlude.OccludedNameTest, hash: 35497805, hierarchicalHash: 21da74d}
+- {name: org.jwcarman.occlude.OccludedNameTest$Annotated, hash: 3710943357, hierarchicalHash: df4e27ca}
+- {name: org.jwcarman.occlude.OccludedNameTest$Unannotated, hash: 368075715, hierarchicalHash: 180e0b10}
+- {name: org.jwcarman.occlude.OccludedTest, hash: 347225573, hierarchicalHash: 14b23de5}
+- {name: org.jwcarman.occlude.OccludedType, hash: 537777265, hierarchicalHash: 200dd471}
+- {name: org.jwcarman.occlude.OccludedTypeTest, hash: 634284517, hierarchicalHash: 25ce69e5}
+- {name: org.jwcarman.occlude.OccludedTypeTest$DisputeClaim, hash: 3909903914, hierarchicalHash: 10edad00f}
+- {name: org.jwcarman.occlude.OccludedTypeTest$Domain, hash: 4197220217, hierarchicalHash: 11ffae95e}
+- {name: org.jwcarman.occlude.OccludedTypeTest$Domain$Invoice, hash: 782990159, hierarchicalHash: 128d7fac8}
+- {name: org.jwcarman.occlude.OccludedTypeTest$Last4, hash: 870011936, hierarchicalHash: 59a9be05}
+- {name: org.jwcarman.occlude.OccludedTypeTest$VersionedInvoice, hash: 104174294, hierarchicalHash: 2c03fcbb}
+- {name: org.jwcarman.occlude.Query, hash: 3786969738, hierarchicalHash: e1b8928a}
+- {name: org.jwcarman.occlude.Query$Asking, hash: 2724634698, hierarchicalHash: 1841f32d4}
+- {name: org.jwcarman.occlude.RefusedException, hash: 2443799119, hierarchicalHash: 91a96a4f}
+- {name: org.jwcarman.occlude.RefusedExceptionTest, hash: 775476722, hierarchicalHash: 2e38d5f2}
+- {name: org.jwcarman.occlude.Reveal, hash: 1446939868, hierarchicalHash: 563e8cdc}
+- {name: org.jwcarman.occlude.Revealed, hash: 1962913924, hierarchicalHash: 74ffb084}
+- {name: org.jwcarman.occlude.Revealed$Allowed, hash: 87527222, hierarchicalHash: 7a373fba}
+- {name: org.jwcarman.occlude.Revealed$Denied, hash: 1798561757, hierarchicalHash: e0339061}
+- {name: org.jwcarman.occlude.Revealed$Reason, hash: 1036460323, hierarchicalHash: b2c6d1a7}
+- {name: org.jwcarman.occlude.RevealedTest, hash: 2493816835, hierarchicalHash: 94a4a003}
+- {name: org.jwcarman.occlude.RevealedTest$ThatWasAllowed, hash: 4219067795, hierarchicalHash: 1901e7d96}
+- {name: org.jwcarman.occlude.RevealedTest$ThatWasDenied, hash: 2673469075, hierarchicalHash: 133fe8696}
+- {name: org.jwcarman.occlude.Sink, hash: 2837079593, hierarchicalHash: a91a6629}
+- {name: org.jwcarman.occlude.package-info, hash: 3190169892, hierarchicalHash: be262124}
+files:
+- name: AccessContext.java
+  classes:
+  - name: org.jwcarman.occlude.AccessContext
+    mutants:
+    - line: 51
+      method: <init>
+      methodDesc: (Ljava/util/Map;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:refuses_a_null_attribute_value()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextProviderTest, org.jwcarman.occlude.AccessContextTest]
+    - line: 64
+      method: empty
+      methodDesc: ()Lorg/jwcarman/occlude/AccessContext;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:answers_empty_for_an_unset_attribute()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextProviderTest, org.jwcarman.occlude.AccessContextTest]
+    - line: 74
+      method: of
+      methodDesc: (Ljava/util/Map;)Lorg/jwcarman/occlude/AccessContext;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:copies_the_map_it_is_built_from()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextTest]
+    - line: 85
+      method: of
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/jwcarman/occlude/AccessContext;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:holds_the_one_attribute_it_was_built_from()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextTest]
+    - line: 95
+      method: get
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:holds_the_one_attribute_it_was_built_from()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextTest]
+    - line: 106
+      method: has
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:says_an_attribute_has_a_value_only_when_it_matches()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextTest]
+    - line: 106
+      method: has
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextTest]/[method:says_an_unset_attribute_has_no_value()]
+      killingTestClass: org.jwcarman.occlude.AccessContextTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextTest]
+- name: AccessContextProvider.java
+  classes:
+  - name: org.jwcarman.occlude.AccessContextProvider
+    mutants:
+    - line: 55
+      method: none
+      methodDesc: ()Lorg/jwcarman/occlude/AccessContextProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AccessContextProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AccessContextProviderTest]/[method:always_supplies_the_empty_context()]
+      killingTestClass: org.jwcarman.occlude.AccessContextProviderTest
+      coveringTestClasses: [org.jwcarman.occlude.AccessContextProviderTest]
+- name: Answer.java
+  classes:
+  - name: org.jwcarman.occlude.Answer$Answered
+    mutants:
+    - line: 35
+      method: isTrue
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidYes]/[method:is_true()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 35
+      method: isTrue
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidNo]/[method:is_not_true()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 40
+      method: isFalse
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidNo]/[method:is_false()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 40
+      method: isFalse
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidYes]/[method:is_not_false()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 45
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidYes]/[method:ran()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 50
+      method: orThrow
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatRanAndSaidYes]/[method:hands_back_its_value()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 50
+      method: orThrow
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+  - name: org.jwcarman.occlude.Answer$Refused
+    mutants:
+    - line: 64
+      method: isTrue
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatWasRefused]/[method:is_not_true()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 69
+      method: isFalse
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatWasRefused]/[method:is_not_false()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+    - line: 74
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.AnswerTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.AnswerTest]/[nested-class:ThatWasRefused]/[method:did_not_run()]
+      killingTestClass: org.jwcarman.occlude.AnswerTest
+      coveringTestClasses: [org.jwcarman.occlude.AnswerTest]
+- name: Derived.java
+  classes:
+  - name: org.jwcarman.occlude.Derived
+    mutants:
+    - line: 79
+      method: value
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatMadeAValue]/[method:hands_back_the_new_handle()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 79
+      method: value
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatWasRefused]/[method:has_no_handle_to_hand_back()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 88
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatMadeAValue]/[method:succeeded()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 88
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatWasRefused]/[method:did_not_succeed()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 97
+      method: orThrow
+      methodDesc: ()Lorg/jwcarman/occlude/Occluded;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatMadeAValue]/[method:hands_back_the_new_handle_rather_than_throwing()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 97
+      method: orThrow
+      methodDesc: ()Lorg/jwcarman/occlude/Occluded;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatWasRefused]/[method:throws_naming_the_reason_and_detail()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+    - line: 98
+      method: orThrow
+      methodDesc: ()Lorg/jwcarman/occlude/Occluded;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.DerivedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.DerivedTest]/[nested-class:ThatMadeAValue]/[method:hands_back_the_new_handle_rather_than_throwing()]
+      killingTestClass: org.jwcarman.occlude.DerivedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest]
+- name: Erased.java
+  classes:
+  - name: org.jwcarman.occlude.Erased$Refused
+    mutants:
+    - line: 61
+      method: value
+      methodDesc: ()Ljava/util/OptionalInt;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.ErasedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.ErasedTest]/[nested-class:ThatWasRefused]/[method:says_nothing_was_removed()]
+      killingTestClass: org.jwcarman.occlude.ErasedTest
+      coveringTestClasses: [org.jwcarman.occlude.ErasedTest]
+    - line: 66
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.ErasedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.ErasedTest]/[nested-class:ThatWasRefused]/[method:did_not_succeed()]
+      killingTestClass: org.jwcarman.occlude.ErasedTest
+      coveringTestClasses: [org.jwcarman.occlude.ErasedTest]
+  - name: org.jwcarman.occlude.Erased$Removed
+    mutants:
+    - line: 37
+      method: value
+      methodDesc: ()Ljava/util/OptionalInt;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.ErasedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.ErasedTest]/[nested-class:ThatRemovedSomething]/[method:says_how_many_went()]
+      killingTestClass: org.jwcarman.occlude.ErasedTest
+      coveringTestClasses: [org.jwcarman.occlude.ErasedTest]
+    - line: 42
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.ErasedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.ErasedTest]/[nested-class:ThatRemovedSomething]/[method:succeeded()]
+      killingTestClass: org.jwcarman.occlude.ErasedTest
+      coveringTestClasses: [org.jwcarman.occlude.ErasedTest]
+    - line: 47
+      method: orThrow
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.ErasedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.ErasedTest]/[nested-class:ThatRemovedSomething]/[method:hands_back_the_count_rather_than_throwing()]
+      killingTestClass: org.jwcarman.occlude.ErasedTest
+      coveringTestClasses: [org.jwcarman.occlude.ErasedTest]
+- name: Occluded.java
+  classes:
+  - name: org.jwcarman.occlude.Occluded
+    mutants:
+    - line: 57
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTest]/[method:refuses_a_blank_id()]
+      killingTestClass: org.jwcarman.occlude.OccludedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest, org.jwcarman.occlude.OccludedTest]
+    - line: 57
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTest]/[method:is_a_typed_view_of_the_id()]
+      killingTestClass: org.jwcarman.occlude.OccludedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest, org.jwcarman.occlude.OccludedTest]
+    - line: 70
+      method: of
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/occlude/Occluded;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTest]/[method:is_a_typed_view_of_the_id()]
+      killingTestClass: org.jwcarman.occlude.OccludedTest
+      coveringTestClasses: [org.jwcarman.occlude.DerivedTest, org.jwcarman.occlude.OccludedTest]
+    - line: 75
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTest]/[method:prints_as_the_identifier_and_nothing_else()]
+      killingTestClass: org.jwcarman.occlude.OccludedTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTest]
+- name: OccludedType.java
+  classes:
+  - name: org.jwcarman.occlude.OccludedType
+    mutants:
+    - line: 64
+      method: <init>
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:refuses_a_blank_name()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 64
+      method: <init>
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:prints_as_its_name()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 67
+      method: <init>
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:refuses_a_primitive()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 67
+      method: <init>
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:prints_as_its_name()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 82
+      method: of
+      methodDesc: (Ljava/lang/String;Ljava/lang/Class;)Lorg/jwcarman/occlude/OccludedType;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:prints_as_its_name()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 94
+      method: of
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Lorg/jwcarman/occlude/OccludedType;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:carries_a_generic_containers_type_ref()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 120
+      method: of
+      methodDesc: (Ljava/lang/Class;)Lorg/jwcarman/occlude/OccludedType;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:names_itself_after_its_annotation()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 126
+      method: kebab
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:drops_the_enclosing_type()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+    - line: 134
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.OccludedTypeTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.OccludedTypeTest]/[method:prints_as_its_name()]
+      killingTestClass: org.jwcarman.occlude.OccludedTypeTest
+      coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
+- name: RefusedException.java
+  classes:
+  - name: org.jwcarman.occlude.RefusedException
+    mutants:
+    - line: 63
+      method: reason
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RefusedExceptionTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RefusedExceptionTest]/[method:reports_the_reason_it_was_constructed_with()]
+      killingTestClass: org.jwcarman.occlude.RefusedExceptionTest
+      coveringTestClasses: [org.jwcarman.occlude.RefusedExceptionTest]
+- name: Revealed.java
+  classes:
+  - name: org.jwcarman.occlude.Revealed
+    mutants:
+    - line: 78
+      method: value
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasAllowed]/[method:hands_back_the_value()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 78
+      method: value
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasDenied]/[method:has_no_value_to_hand_back()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 87
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasAllowed]/[method:was_allowed()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 87
+      method: succeeded
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasDenied]/[method:was_not_allowed()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 98
+      method: orThrow
+      methodDesc: ()Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasAllowed]/[method:hands_back_the_value_rather_than_throwing()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 98
+      method: orThrow
+      methodDesc: ()Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasDenied]/[method:throws_naming_the_reason_and_detail()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+    - line: 99
+      method: orThrow
+      methodDesc: ()Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasAllowed]/[method:hands_back_the_value_rather_than_throwing()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]
+  - name: org.jwcarman.occlude.Revealed$Allowed
+    mutants:
+    - line: 49
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.RevealedTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.RevealedTest]/[nested-class:ThatWasAllowed]/[method:does_not_print_the_value_it_is_carrying()]
+      killingTestClass: org.jwcarman.occlude.RevealedTest
+      coveringTestClasses: [org.jwcarman.occlude.RevealedTest]

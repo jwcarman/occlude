@@ -1,0 +1,1134 @@
+classPath:
+- {name: org.jwcarman.occlude.AccessContext, hash: 3243078933, hierarchicalHash: c14d7515}
+- {name: org.jwcarman.occlude.AccessContextProvider, hash: 2132294583, hierarchicalHash: 7f183bb7}
+- {name: org.jwcarman.occlude.Answer, hash: 293170686, hierarchicalHash: 11796dfe}
+- {name: org.jwcarman.occlude.Answer$Answered, hash: 250112475, hierarchicalHash: 2061d7d9}
+- {name: org.jwcarman.occlude.Answer$Reason, hash: 3051106615, hierarchicalHash: c7559f35}
+- {name: org.jwcarman.occlude.Answer$Refused, hash: 1756749208, hierarchicalHash: 7a2f4b96}
+- {name: org.jwcarman.occlude.Bindings, hash: 2918588643, hierarchicalHash: adf620e3}
+- {name: org.jwcarman.occlude.Bindings$Store, hash: 4108695646, hierarchicalHash: 1a2dbd941}
+- {name: org.jwcarman.occlude.Charter, hash: 933593633, hierarchicalHash: 37a58221}
+- {name: org.jwcarman.occlude.Declarations, hash: 3061031666, hierarchicalHash: b673a2f2}
+- {name: org.jwcarman.occlude.DefaultCharter, hash: 771543830, hierarchicalHash: 2dfcd316}
+- {name: org.jwcarman.occlude.Derivation, hash: 2338354896, hierarchicalHash: 8b6076d0}
+- {name: org.jwcarman.occlude.DerivationConfig, hash: 2052741443, hierarchicalHash: 7a5a5943}
+- {name: org.jwcarman.occlude.DerivationPortal, hash: 681321865, hierarchicalHash: 289c2589}
+- {name: org.jwcarman.occlude.DerivationRefusedException, hash: 1168562888, hierarchicalHash: d7504517}
+- {name: org.jwcarman.occlude.DerivationSpec, hash: 3142280312, hierarchicalHash: bb4b6478}
+- {name: org.jwcarman.occlude.Derived, hash: 2654068447, hierarchicalHash: 9e31dedf}
+- {name: org.jwcarman.occlude.Derived$Made, hash: 980601503, hierarchicalHash: d8a4a97e}
+- {name: org.jwcarman.occlude.Derived$Reason, hash: 1570788014, hierarchicalHash: fbd2318d}
+- {name: org.jwcarman.occlude.Derived$Refused, hash: 3301236190, hierarchicalHash: 162f6bcbd}
+- {name: org.jwcarman.occlude.Deriving, hash: 2697435496, hierarchicalHash: a0c79968}
+- {name: org.jwcarman.occlude.Deriving$Produced, hash: 1146961432, hierarchicalHash: e524d780}
+- {name: org.jwcarman.occlude.Deriving$Read, hash: 1788100241, hierarchicalHash: 10b5bd7f9}
+- {name: org.jwcarman.occlude.Deriving$Relabelled, hash: 432788043, hierarchicalHash: ba936bb3}
+- {name: org.jwcarman.occlude.Deriving$Vetted, hash: 4267461347, hierarchicalHash: 19f23e44b}
+- {name: org.jwcarman.occlude.Erased, hash: 4225790776, hierarchicalHash: fbe07338}
+- {name: org.jwcarman.occlude.Erased$Reason, hash: 3177451798, hierarchicalHash: 1b944844e}
+- {name: org.jwcarman.occlude.Erased$Refused, hash: 3368676871, hierarchicalHash: 1c4aa613f}
+- {name: org.jwcarman.occlude.Erased$Removed, hash: 3366156446, hierarchicalHash: 1c483ebd6}
+- {name: org.jwcarman.occlude.Erasing, hash: 3560185485, hierarchicalHash: d4341e8d}
+- {name: org.jwcarman.occlude.Erasure, hash: 3850590924, hierarchicalHash: e5835acc}
+- {name: org.jwcarman.occlude.ErasurePortal, hash: 2001572823, hierarchicalHash: 774d93d7}
+- {name: org.jwcarman.occlude.ErasureSpec, hash: 2641363596, hierarchicalHash: 9d70028c}
+- {name: org.jwcarman.occlude.Fold, hash: 2164617674, hierarchicalHash: 810571ca}
+- {name: org.jwcarman.occlude.FoldPortal, hash: 4272957566, hierarchicalHash: feb0287e}
+- {name: org.jwcarman.occlude.Gate, hash: 2140229683, hierarchicalHash: 7f915033}
+- {name: org.jwcarman.occlude.Gate$Consulted, hash: 2408509805, hierarchicalHash: 10f2041a0}
+- {name: org.jwcarman.occlude.Inspected, hash: 3679213261, hierarchicalHash: db4c56cd}
+- {name: org.jwcarman.occlude.Inspected$Reason, hash: 2006522465, hierarchicalHash: 152e5712e}
+- {name: org.jwcarman.occlude.Inspected$Refused, hash: 920103870, hierarchicalHash: 11224028b}
+- {name: org.jwcarman.occlude.Inspected$Seen, hash: 3624643724, hierarchicalHash: 1b3580359}
+- {name: org.jwcarman.occlude.Inspecting, hash: 2481894926, hierarchicalHash: 93eeb60e}
+- {name: org.jwcarman.occlude.Inspection, hash: 3086705251, hierarchicalHash: b7fb6263}
+- {name: org.jwcarman.occlude.InspectionPortal, hash: 2274275758, hierarchicalHash: 878eb1ae}
+- {name: org.jwcarman.occlude.InspectionSpec, hash: 1989241424, hierarchicalHash: 76916a50}
+- {name: org.jwcarman.occlude.Manifests, hash: 2742851568, hierarchicalHash: a37c97f0}
+- {name: org.jwcarman.occlude.Observing, hash: 3623642075, hierarchicalHash: d7fc63db}
+- {name: org.jwcarman.occlude.Occlude, hash: 187653191, hierarchicalHash: b2f5c47}
+- {name: org.jwcarman.occlude.Occluded, hash: 447082554, hierarchicalHash: 1aa5f03a}
+- {name: org.jwcarman.occlude.OccludedName, hash: 3997268457, hierarchicalHash: ee4179e9}
+- {name: org.jwcarman.occlude.OccludedType, hash: 537777265, hierarchicalHash: 200dd471}
+- {name: org.jwcarman.occlude.Occluding, hash: 533306197, hierarchicalHash: 1fc99b55}
+- {name: org.jwcarman.occlude.Operations, hash: 1449420826, hierarchicalHash: 5664681a}
+- {name: org.jwcarman.occlude.Operations$Bound, hash: 377926240, hierarchicalHash: 6ceb1a7a}
+- {name: org.jwcarman.occlude.Portals, hash: 861566468, hierarchicalHash: 335a7604}
+- {name: org.jwcarman.occlude.Query, hash: 3786969738, hierarchicalHash: e1b8928a}
+- {name: org.jwcarman.occlude.Query$Asking, hash: 2724634698, hierarchicalHash: 1841f32d4}
+- {name: org.jwcarman.occlude.QueryConfig, hash: 19037547, hierarchicalHash: 1227d6b}
+- {name: org.jwcarman.occlude.QueryPortal, hash: 657266203, hierarchicalHash: 272d161b}
+- {name: org.jwcarman.occlude.QuerySpec, hash: 1583956196, hierarchicalHash: 5e6940e4}
+- {name: org.jwcarman.occlude.Querying, hash: 1068299234, hierarchicalHash: 3facf3e2}
+- {name: org.jwcarman.occlude.RefusalEvent, hash: 4117227409, hierarchicalHash: f567e791}
+- {name: org.jwcarman.occlude.RefusalListener, hash: 1934237436, hierarchicalHash: 734a1efc}
+- {name: org.jwcarman.occlude.RefusalReason, hash: 3011956674, hierarchicalHash: b386cfc2}
+- {name: org.jwcarman.occlude.RefusedException, hash: 2443799119, hierarchicalHash: 91a96a4f}
+- {name: org.jwcarman.occlude.Reveal, hash: 1446939868, hierarchicalHash: 563e8cdc}
+- {name: org.jwcarman.occlude.RevealPortal, hash: 462908791, hierarchicalHash: 1b976d77}
+- {name: org.jwcarman.occlude.Revealed, hash: 1962913924, hierarchicalHash: 74ffb084}
+- {name: org.jwcarman.occlude.Revealed$Allowed, hash: 87527222, hierarchicalHash: 7a373fba}
+- {name: org.jwcarman.occlude.Revealed$Denied, hash: 1798561757, hierarchicalHash: e0339061}
+- {name: org.jwcarman.occlude.Revealed$Reason, hash: 1036460323, hierarchicalHash: b2c6d1a7}
+- {name: org.jwcarman.occlude.Revealing, hash: 3566874404, hierarchicalHash: d49a2f24}
+- {name: org.jwcarman.occlude.Sink, hash: 2837079593, hierarchicalHash: a91a6629}
+- {name: org.jwcarman.occlude.SinkPortal, hash: 555343693, hierarchicalHash: 2119df4d}
+- {name: org.jwcarman.occlude.SinkSpec, hash: 2270515255, hierarchicalHash: '87555037'}
+- {name: org.jwcarman.occlude.Sinks, hash: 3982838610, hierarchicalHash: ed654b52}
+- {name: org.jwcarman.occlude.Sinks$1, hash: 3528875397, hierarchicalHash: 1bfbba8d7}
+- {name: org.jwcarman.occlude.SourcePortal, hash: 370680806, hierarchicalHash: '161823e6'}
+- {name: org.jwcarman.occlude.Trail, hash: 2159912774, hierarchicalHash: 80bda746}
+- {name: org.jwcarman.occlude.Why, hash: 2544471674, hierarchicalHash: 97a98e7a}
+- {name: org.jwcarman.occlude.jdbc.AuditTrail, hash: 1307177584, hierarchicalHash: 4de9f270}
+- {name: org.jwcarman.occlude.jdbc.Columns, hash: 710193100, hierarchicalHash: 2a54afcc}
+- {name: org.jwcarman.occlude.jdbc.Fields, hash: 674159639, hierarchicalHash: 282edc17}
+- {name: org.jwcarman.occlude.jdbc.Fields$Line, hash: 2005943715, hierarchicalHash: 9fbf21ba}
+- {name: org.jwcarman.occlude.jdbc.Fields$Serialiser, hash: 3925285134, hierarchicalHash: 11225f525}
+- {name: org.jwcarman.occlude.jdbc.IntegrityReport, hash: 1414093224, hierarchicalHash: 544959a8}
+- {name: org.jwcarman.occlude.jdbc.JdbcStorage, hash: 2259619389, hierarchicalHash: 86af0e3d}
+- {name: org.jwcarman.occlude.jdbc.JdbcStorageConfig, hash: 2163846591, hierarchicalHash: 80f9adbf}
+- {name: org.jwcarman.occlude.jdbc.MacAlgorithm, hash: 1403678733, hierarchicalHash: 53aa700d}
+- {name: org.jwcarman.occlude.jdbc.PayloadKeys, hash: 3813859570, hierarchicalHash: e352e0f2}
+- {name: org.jwcarman.occlude.jdbc.PayloadKeys$1, hash: 452137190, hierarchicalHash: fe45f1d8}
+- {name: org.jwcarman.occlude.jdbc.RecordedLine, hash: 550639225, hierarchicalHash: 20d21679}
+- {name: org.jwcarman.occlude.jdbc.Reencryption, hash: 453714867, hierarchicalHash: 1b0b23b3}
+- {name: org.jwcarman.occlude.jdbc.Reencryption$Page, hash: 945205981, hierarchicalHash: 5361d690}
+- {name: org.jwcarman.occlude.jdbc.Resigned, hash: 704832322, hierarchicalHash: 2a02e342}
+- {name: org.jwcarman.occlude.jdbc.Resigning, hash: 3125034573, hierarchicalHash: ba443e4d}
+- {name: org.jwcarman.occlude.jdbc.Resigning$Node, hash: 1317122549, hierarchicalHash: 108c5f042}
+- {name: org.jwcarman.occlude.jdbc.Resigning$Walk, hash: 2016052576, hierarchicalHash: 1326ec3ad}
+- {name: org.jwcarman.occlude.jdbc.Signer, hash: 599872863, hierarchicalHash: 23c1555f}
+- {name: org.jwcarman.occlude.jdbc.Signer$Domain, hash: 2134716266, hierarchicalHash: a2fe84c9}
+- {name: org.jwcarman.occlude.jdbc.Signer$LineFacts, hash: 2057149701, hierarchicalHash: 9e5ef264}
+- {name: org.jwcarman.occlude.jdbc.Signer$ValueCommitments, hash: 1259473790, hierarchicalHash: 6ed360dd}
+- {name: org.jwcarman.occlude.jdbc.StorageIntegrity, hash: 1836018852, hierarchicalHash: 6d6f6ca4}
+- {name: org.jwcarman.occlude.jdbc.Sweep, hash: 2818131827, hierarchicalHash: a7f94773}
+- {name: org.jwcarman.occlude.jdbc.TrailHead, hash: 1381858234, hierarchicalHash: 525d7bba}
+- {name: org.jwcarman.occlude.jdbc.Transactions, hash: 2560314659, hierarchicalHash: 989b4d23}
+- {name: org.jwcarman.occlude.jdbc.Transactions$Predecessor, hash: 1542203494, hierarchicalHash: f4877589}
+- {name: org.jwcarman.occlude.jdbc.Transactions$SqlAnswer, hash: 2822609937, hierarchicalHash: 140d8e934}
+- {name: org.jwcarman.occlude.jdbc.Transactions$SqlWork, hash: 3402922171, hierarchicalHash: 1636fc5de}
+- {name: org.jwcarman.occlude.jdbc.Verification, hash: 1610543084, hierarchicalHash: 5ffeefec}
+- {name: org.jwcarman.occlude.jdbc.Verification$Finding, hash: 1443231174, hierarchicalHash: b604e5b2}
+- {name: org.jwcarman.occlude.jdbc.Verification$RowCheck, hash: 4159333908, hierarchicalHash: '157e95600'}
+- {name: org.jwcarman.occlude.jdbc.Verification$RowVisit, hash: 536770300, hierarchicalHash: 7ffd66e8}
+- {name: org.jwcarman.occlude.jdbc.Verification$Scan, hash: 4269577378, hierarchicalHash: 15e7b848e}
+- {name: org.jwcarman.occlude.jdbc.Verification$ValueRow, hash: 1209085100, hierarchicalHash: a8101c98}
+- {name: org.jwcarman.occlude.jdbc.package-info, hash: 2727027435, hierarchicalHash: a28b22eb}
+- {name: org.jwcarman.occlude.lattice.Axes, hash: 3848550041, hierarchicalHash: e5643699}
+- {name: org.jwcarman.occlude.lattice.Axis, hash: 2604798257, hierarchicalHash: 9b421131}
+- {name: org.jwcarman.occlude.lattice.Ceiling, hash: 2585122449, hierarchicalHash: 9a15d691}
+- {name: org.jwcarman.occlude.lattice.Ceiling$Bound, hash: 1161589389, hierarchicalHash: df52491e}
+- {name: org.jwcarman.occlude.lattice.Constraint, hash: 3121415951, hierarchicalHash: ba0d070f}
+- {name: org.jwcarman.occlude.lattice.Constraint$Any, hash: 3243873506, hierarchicalHash: 17b669bf1}
+- {name: org.jwcarman.occlude.lattice.Constraint$AtMost, hash: 2359802395, hierarchicalHash: 146b4c12a}
+- {name: org.jwcarman.occlude.lattice.Label, hash: 3967220075, hierarchicalHash: ec76f96b}
+- {name: org.jwcarman.occlude.lattice.Ladder, hash: 1700415233, hierarchicalHash: 655a4701}
+- {name: org.jwcarman.occlude.lattice.Matching, hash: 1930219246, hierarchicalHash: 730cceee}
+- {name: org.jwcarman.occlude.lattice.Matching$Matched, hash: 4070734653, hierarchicalHash: 165af4a2b}
+- {name: org.jwcarman.occlude.lattice.Order, hash: 3350903152, hierarchicalHash: c7bab970}
+- {name: org.jwcarman.occlude.lattice.package-info, hash: 1243161665, hierarchicalHash: 4a192441}
+- {name: org.jwcarman.occlude.manifest.Manifest, hash: 24479536, hierarchicalHash: '1758730'}
+- {name: org.jwcarman.occlude.manifest.Manifest$Entry, hash: 3684063423, hierarchicalHash: dd0bdfef}
+- {name: org.jwcarman.occlude.manifest.Manifest$Finding, hash: 1946261170, hierarchicalHash: 75771de2}
+- {name: org.jwcarman.occlude.manifest.package-info, hash: 2189173939, hierarchicalHash: 827c24b3}
+- {name: org.jwcarman.occlude.observation.DefaultOccludeObservationConvention, hash: 2281314494,
+  hierarchicalHash: 87fa18be}
+- {name: org.jwcarman.occlude.observation.OccludeFailure, hash: 2075241961, hierarchicalHash: 7bb1ade9}
+- {name: org.jwcarman.occlude.observation.OccludeObservationContext, hash: 993878035,
+  hierarchicalHash: 3ec4ecf2}
+- {name: org.jwcarman.occlude.observation.OccludeObservationContext$Outcome, hash: 727036744,
+  hierarchicalHash: 6693135b}
+- {name: org.jwcarman.occlude.observation.OccludeObservationConvention, hash: 341254284,
+  hierarchicalHash: 1457208c}
+- {name: org.jwcarman.occlude.observation.OccludeObservationDocumentation, hash: 3388524740,
+  hierarchicalHash: c9f8c8c4}
+- {name: org.jwcarman.occlude.observation.OccludeObservationDocumentation$1, hash: 3241250143,
+  hierarchicalHash: 255231ee7}
+- {name: org.jwcarman.occlude.observation.OccludeObservationDocumentation$LowCardinalityKeys,
+  hash: 34547450, hierarchicalHash: cc07efbe}
+- {name: org.jwcarman.occlude.observation.package-info, hash: 809248267, hierarchicalHash: 303c260b}
+- {name: org.jwcarman.occlude.package-info, hash: 3190169892, hierarchicalHash: be262124}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfiguration, hash: 55403429, hierarchicalHash: 34d63a5}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest, hash: 2030104690,
+  hierarchicalHash: 7900f072}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$ACharterOfAnotherMaking,
+  hash: 2921399396, hierarchicalHash: 12721f4d6}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$AHandler, hash: 2461312939,
+  hierarchicalHash: 10bb5981d}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$ARichApplication,
+  hash: 529803719, hierarchicalHash: 98951a39}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$AnApplication, hash: 581865451,
+  hierarchicalHash: 9baf805d}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$AnIdentity, hash: 1143007724,
+  hierarchicalHash: bd21da5e}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$BindsItsOwnCharter,
+  hash: 3314385999, hierarchicalHash: 13e8e74c1}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$Clearance, hash: 608989298,
+  hierarchicalHash: 9d4d60e4}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$DrillingFurtherIntoTheEndpoint,
+  hash: 63885733, hierarchicalHash: 7ccfc217}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$LateStorage, hash: 421072178,
+  hierarchicalHash: 9219fda4}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$Listening, hash: 2178311154,
+  hierarchicalHash: fad75464}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$ListeningAsynchronously,
+  hash: 451030072, hierarchicalHash: 93e31caa}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$LoggingAtStartup,
+  hash: 1595185227, hierarchicalHash: d81588bd}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$NoStorage, hash: 2659720526,
+  hierarchicalHash: 117890dc0}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$Observed, hash: 796518837,
+  hierarchicalHash: a87ada27}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$Observed$1, hash: 3844996629,
+  hierarchicalHash: 114a7e7ca}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$OwnCharter, hash: 340626927,
+  hierarchicalHash: 8d4e7e61}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$OwnListener, hash: 993584292,
+  hierarchicalHash: b439d516}
+- {name: org.jwcarman.occlude.spring.CharterAutoConfigurationTest$PublishingRefusals,
+  hash: 1785630715, hierarchicalHash: e36f806d}
+- {name: org.jwcarman.occlude.spring.CharterEndpoint, hash: 532290637, hierarchicalHash: 1fba1c4d}
+- {name: org.jwcarman.occlude.spring.CharterEndpointAutoConfiguration, hash: 2489759950,
+  hierarchicalHash: 9466b8ce}
+- {name: org.jwcarman.occlude.spring.CharterProperties, hash: 2674831388, hierarchicalHash: 9f6eb01c}
+- {name: org.jwcarman.occlude.spring.CharterProperties$Integrity, hash: 1712761452,
+  hierarchicalHash: 105855a88}
+- {name: org.jwcarman.occlude.spring.CharterProperties$Keys, hash: 4018739496, hierarchicalHash: 18ef7c944}
+- {name: org.jwcarman.occlude.spring.CharterProperties$Roots, hash: 3563008597, hierarchicalHash: 173cde271}
+- {name: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest, hash: 1113499320,
+  hierarchicalHash: 425ea6b8}
+- {name: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest$Declared, hash: 2795886265,
+  hierarchicalHash: e9047d71}
+- {name: org.jwcarman.occlude.spring.IntegrityMonitor, hash: 2868693135, hierarchicalHash: aafcc88f}
+- {name: org.jwcarman.occlude.spring.IntegrityMonitorTest, hash: 3175779274, hierarchicalHash: bd4a8bca}
+- {name: org.jwcarman.occlude.spring.IntegrityMonitorTest$1, hash: 4191546976, hierarchicalHash: 1b7207a2a}
+- {name: org.jwcarman.occlude.spring.IntegrityMonitorTest$2, hash: 711657474, hierarchicalHash: 1236a77fe}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfiguration, hash: 1589298689,
+  hierarchicalHash: 5ebac601}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfiguration$Store, hash: 3760000350,
+  hierarchicalHash: 13ed7d35f}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest, hash: 1585980893,
+  hierarchicalHash: 5e8825dd}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest$ASnoop, hash: 1855780596,
+  hierarchicalHash: cd251cd1}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest$ATrailSnoop, hash: 3310222286,
+  hierarchicalHash: 123d621ab}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest$AnApplication,
+  hash: 2399658586, hierarchicalHash: ed900837}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest$AnApplicationOnPostgres,
+  hash: 4237384950, hierarchicalHash: 15b1982d3}
+- {name: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest$OwnStorage, hash: 3068854317,
+  hierarchicalHash: 11573260a}
+- {name: org.jwcarman.occlude.spring.JdbcStorageConfigCustomizer, hash: 1280271785,
+  hierarchicalHash: 4c4f65a9}
+- {name: org.jwcarman.occlude.spring.package-info, hash: 489628653, hierarchicalHash: 1d2f23ed}
+- {name: org.jwcarman.occlude.storage.AuditRecord, hash: 506333301, hierarchicalHash: 1e2e0875}
+- {name: org.jwcarman.occlude.storage.AuditRecord$Operation, hash: 3170590422, hierarchicalHash: db29674b}
+- {name: org.jwcarman.occlude.storage.AuditRecord$Outcome, hash: 2431661771, hierarchicalHash: af1e3f40}
+- {name: org.jwcarman.occlude.storage.Lineage, hash: 3865549350, hierarchicalHash: e6679a26}
+- {name: org.jwcarman.occlude.storage.MemoryStorage, hash: 1375158076, hierarchicalHash: 51f73f3c}
+- {name: org.jwcarman.occlude.storage.Storage, hash: 402554029, hierarchicalHash: 17fe7cad}
+- {name: org.jwcarman.occlude.storage.StorageIntegrityException, hash: 760514002, hierarchicalHash: 2d5485d2}
+- {name: org.jwcarman.occlude.storage.StorageUnreadableException, hash: 2124126453,
+  hierarchicalHash: 7e9b98f5}
+- {name: org.jwcarman.occlude.storage.StoredMetadata, hash: 2853357751, hierarchicalHash: aa12c8b7}
+- {name: org.jwcarman.occlude.storage.StoredValue, hash: 1675263022, hierarchicalHash: 63da7c2e}
+- {name: org.jwcarman.occlude.storage.package-info, hash: 1342055504, hierarchicalHash: 4ffe2450}
+files:
+- name: CharterAutoConfiguration.java
+  classes:
+  - name: org.jwcarman.occlude.spring.CharterAutoConfiguration
+    mutants:
+    - line: 99
+      method: charter
+      methodDesc: (Lorg/jwcarman/occlude/lattice/Axes;)Lorg/jwcarman/occlude/Charter;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:LoggingAtStartup]/[method:stays_quiet_when_told_not_to()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 139
+      method: charterBinder
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)Lorg/springframework/beans/factory/SmartInitializingSingleton;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:binds_against_storage_contributed_later()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 140
+      method: lambda$charterBinder$0
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_a_charter_of_another_making_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 140
+      method: lambda$charterBinder$0
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:binds_against_storage_contributed_later()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 143
+      method: lambda$charterBinder$0
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:binds_against_storage_contributed_later()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 145
+      method: lambda$charterBinder$0
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:LoggingAtStartup]/[method:logs_it_by_default()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 145
+      method: lambda$charterBinder$0
+      methodDesc: (Lorg/jwcarman/occlude/storage/Storage;Lorg/jwcarman/occlude/AccessContextProvider;Lio/micrometer/observation/ObservationRegistry;Lorg/jwcarman/occlude/RefusalListener;Lorg/jwcarman/occlude/spring/CharterProperties;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:LoggingAtStartup]/[method:stays_quiet_when_told_not_to()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 172
+      method: refusalListener
+      methodDesc: (Lorg/springframework/context/ApplicationEventPublisher;)Lorg/jwcarman/occlude/RefusalListener;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_a_charter_of_another_making_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 189
+      method: unboundCharterCheck
+      methodDesc: (Lorg/jwcarman/occlude/Charter;)Lorg/springframework/context/ApplicationListener;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_a_charter_of_another_making_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:refuses_an_unbound_application_charter()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:refuses_an_unbound_application_charter()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_a_charter_of_another_making_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:refuses_an_unbound_application_charter()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 190
+      method: lambda$unboundCharterCheck$0
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Lorg/springframework/context/event/ContextRefreshedEvent;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_an_application_charter_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 217
+      method: accessContextProvider
+      methodDesc: ()Lorg/jwcarman/occlude/AccessContextProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:leaves_a_charter_of_another_making_alone()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+- name: CharterEndpoint.java
+  classes:
+  - name: org.jwcarman.occlude.spring.CharterEndpoint
+    mutants:
+    - line: 113
+      method: charter
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [103]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:exposes_a_charter_endpoint()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 130
+      method: section
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [103]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 140
+      method: section
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [194]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:exposes_a_charter_endpoint()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 143
+      method: section
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [202]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 166
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:carries_a_types_own_finding()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 166
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 174
+      method: lambda$named$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:tells_apart_made_from_and_made_into()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 174
+      method: lambda$named$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:tells_apart_made_from_and_made_into()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 177
+      method: lambda$named$1
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:tells_apart_made_from_and_made_into()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 177
+      method: lambda$named$1
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:tells_apart_made_from_and_made_into()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 180
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [109]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:carries_a_types_own_finding()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 183
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [176]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 192
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [224]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 192
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [224]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 193
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [228]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 195
+      method: named
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [253]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 196
+      method: lambda$named$2
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 196
+      method: lambda$named$2
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:exposes_a_charter_endpoint()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 198
+      method: lambda$named$3
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 209
+      method: notFound
+      methodDesc: ()Lorg/springframework/boot/actuate/endpoint/web/WebEndpointResponse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 220
+      method: types
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 220
+      method: types
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 236
+      method: types
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [169]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 241
+      method: axes
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[method:exposes_a_charter_endpoint()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 245
+      method: findings
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:carries_a_types_own_finding()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 253
+      method: finding
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest$Finding;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:carries_a_types_own_finding()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 264
+      method: portals
+      methodDesc: (Ljava/util/List;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 270
+      method: lambda$portals$0
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:answers_every_section_by_name()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 276
+      method: entries
+      methodDesc: (Ljava/util/List;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:tells_apart_made_from_and_made_into()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+    - line: 286
+      method: entry
+      methodDesc: (Lorg/jwcarman/occlude/manifest/Manifest$Entry;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:drills_into_one_declaration_per_section()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+- name: CharterEndpointAutoConfiguration.java
+  classes:
+  - name: org.jwcarman.occlude.spring.CharterEndpointAutoConfiguration
+    mutants:
+    - line: 55
+      method: charterEndpoint
+      methodDesc: (Lorg/jwcarman/occlude/Charter;)Lorg/jwcarman/occlude/spring/CharterEndpoint;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:DrillingFurtherIntoTheEndpoint]/[method:carries_a_types_own_finding()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest]
+- name: CharterProperties.java
+  classes:
+  - name: org.jwcarman.occlude.spring.CharterProperties
+    mutants:
+    - line: 41
+      method: isMigrate
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 41
+      method: isMigrate
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 68
+      method: isLogManifest
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.CharterPropertiesMetadataTest, org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 68
+      method: isLogManifest
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterAutoConfigurationTest]/[nested-class:LoggingAtStartup]/[method:stays_quiet_when_told_not_to()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterAutoConfigurationTest,
+        org.jwcarman.occlude.spring.CharterPropertiesMetadataTest, org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 89
+      method: getIntegrity
+      methodDesc: ()Lorg/jwcarman/occlude/spring/CharterProperties$Integrity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 101
+      method: getKeys
+      methodDesc: ()Lorg/jwcarman/occlude/spring/CharterProperties$Keys;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 113
+      method: getRoots
+      methodDesc: ()Lorg/jwcarman/occlude/spring/CharterProperties$Roots;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+  - name: org.jwcarman.occlude.spring.CharterProperties$Integrity
+    mutants:
+    - line: 136
+      method: getInterval
+      methodDesc: ()Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:schedules_a_check_only_when_told()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+  - name: org.jwcarman.occlude.spring.CharterProperties$Keys
+    mutants:
+    - line: 175
+      method: getCurrent
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 193
+      method: getKeks
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+  - name: org.jwcarman.occlude.spring.CharterProperties$Roots
+    mutants:
+    - line: 237
+      method: getCurrent
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 255
+      method: getSecrets
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 273
+      method: getMac
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.CharterPropertiesMetadataTest]/[method:givesDefaults()]
+      killingTestClass: org.jwcarman.occlude.spring.CharterPropertiesMetadataTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.CharterPropertiesMetadataTest,
+        org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+- name: IntegrityMonitor.java
+  classes:
+  - name: org.jwcarman.occlude.spring.IntegrityMonitor
+    mutants:
+    - line: 87
+      method: isRunning
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.IntegrityMonitorTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.IntegrityMonitorTest]/[method:runs_between_start_and_stop()]
+      killingTestClass: org.jwcarman.occlude.spring.IntegrityMonitorTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest, org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 87
+      method: isRunning
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest, org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 97
+      method: check
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.IntegrityMonitorTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.IntegrityMonitorTest]/[method:reports_an_unreadable_store()]
+      killingTestClass: org.jwcarman.occlude.spring.IntegrityMonitorTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 105
+      method: check
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [34, 82, 73]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.IntegrityMonitorTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.IntegrityMonitorTest]/[method:records_a_failed_run()]
+      killingTestClass: org.jwcarman.occlude.spring.IntegrityMonitorTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 110
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 110
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.IntegrityMonitorTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.IntegrityMonitorTest]/[method:reports_an_unreadable_store()]
+      killingTestClass: org.jwcarman.occlude.spring.IntegrityMonitorTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 111
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 113
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 113
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 113
+      method: resultOf
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+    - line: 138
+      method: logged
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/IntegrityReport;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [116]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.IntegrityMonitorTest]
+- name: JdbcCharterAutoConfiguration.java
+  classes:
+  - name: org.jwcarman.occlude.spring.JdbcCharterAutoConfiguration
+    mutants:
+    - line: 93
+      method: occludedCodecFactory
+      methodDesc: ()Lorg/jwcarman/codec/CodecFactory;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_to_start_without_a_root()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 113
+      method: occludedDataKeys
+      methodDesc: (Lorg/jwcarman/occlude/spring/CharterProperties;)Lorg/jwcarman/codec/crypto/DataKeyProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [20]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 115
+      method: occludedDataKeys
+      methodDesc: (Lorg/jwcarman/occlude/spring/CharterProperties;)Lorg/jwcarman/codec/crypto/DataKeyProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 241
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 241
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 247
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_a_buried_transaction_aware_proxy()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 247
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [30]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 249
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 249
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [43]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 256
+      method: outsideAnyTransaction
+      methodDesc: (Ljavax/sql/DataSource;)Ljavax/sql/DataSource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:builds_the_store_outside_any_transaction()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 262
+      method: decoded
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)[B
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+  - name: org.jwcarman.occlude.spring.JdbcCharterAutoConfiguration$Store
+    mutants:
+    - line: 150
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 150
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 156
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 157
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_a_current_root_without_a_secret()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 157
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_an_unknown_mac()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 170
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [90]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 170
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [90]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:migrates_the_schema_by_default()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 173
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [103]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:applies_customizers()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 173
+      method: lambda$jdbcStorage$1
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/JdbcStorageConfig;Lorg/jwcarman/occlude/spring/JdbcStorageConfigCustomizer;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 174
+      method: jdbcStorage
+      methodDesc: (Lorg/jwcarman/occlude/Charter;Ljavax/sql/DataSource;Lorg/jwcarman/codec/CodecFactory;Lorg/jwcarman/codec/crypto/DataKeyProvider;Lorg/jwcarman/occlude/spring/CharterProperties;Lorg/springframework/beans/factory/ObjectProvider;)Lorg/jwcarman/occlude/jdbc/JdbcStorage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [110]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:publishes_the_stores_integrity()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 185
+      method: storageIntegrity
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/JdbcStorage;)Lorg/jwcarman/occlude/jdbc/StorageIntegrity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:schedules_a_check_only_when_told()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 199
+      method: occludeAuditTrail
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/JdbcStorage;)Lorg/jwcarman/occlude/jdbc/AuditTrail;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 213
+      method: integrityMonitor
+      methodDesc: (Lorg/jwcarman/occlude/jdbc/StorageIntegrity;Lorg/jwcarman/occlude/spring/CharterProperties;Lio/micrometer/observation/ObservationRegistry;)Lorg/jwcarman/occlude/spring/IntegrityMonitor;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 220
+      method: macNamed
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/occlude/jdbc/MacAlgorithm;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_a_short_root()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 221
+      method: lambda$macNamed$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/jdbc/MacAlgorithm;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_a_short_root()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 221
+      method: lambda$macNamed$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/jdbc/MacAlgorithm;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_an_unknown_mac()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
+    - line: 224
+      method: lambda$macNamed$1
+      methodDesc: (Ljava/lang/String;)Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]/[method:refuses_an_unknown_mac()]
+      killingTestClass: org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest
+      coveringTestClasses: [org.jwcarman.occlude.spring.JdbcCharterAutoConfigurationTest]
