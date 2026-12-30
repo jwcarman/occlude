@@ -22,7 +22,6 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
 import java.util.concurrent.atomic.AtomicReference;
-import org.jwcarman.codec.TypeRef;
 import org.jwcarman.occlude.lattice.Ceiling;
 import org.jwcarman.occlude.lattice.Label;
 import org.jwcarman.occlude.storage.AuditRecord;
@@ -30,6 +29,7 @@ import org.jwcarman.occlude.storage.Lineage;
 import org.jwcarman.occlude.storage.Storage;
 import org.jwcarman.occlude.storage.StoredMetadata;
 import org.jwcarman.occlude.storage.StoredValue;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * Making a value from others: every derivation and every fold, run positionally.

@@ -42,13 +42,13 @@ import java.util.stream.Collectors;
 import javax.sql.DataSource;
 import org.jwcarman.codec.Codec;
 import org.jwcarman.codec.CodecFactory;
-import org.jwcarman.codec.TypeRef;
 import org.jwcarman.occlude.lattice.Axes;
 import org.jwcarman.occlude.storage.AuditRecord;
 import org.jwcarman.occlude.storage.Lineage;
 import org.jwcarman.occlude.storage.Storage;
 import org.jwcarman.occlude.storage.StoredMetadata;
 import org.jwcarman.occlude.storage.StoredValue;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * Storage in a database, with every payload encrypted.

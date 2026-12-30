@@ -48,6 +48,10 @@
       <groupId>org.jwcarman.codec</groupId>
       <artifactId>codec-core</artifactId>
     </dependency>
+    <dependency>
+      <groupId>org.jwcarman</groupId>
+      <artifactId>specular</artifactId>
+    </dependency>
 
     <dependency>
       <groupId>org.jwcarman.codec</groupId>

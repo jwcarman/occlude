@@ -7,6 +7,23 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Breaking changes
+
+- **`TypeRef` is now `org.jwcarman.specular.TypeRef`.** codec 0.11.0 moved it there, and it is in the
+  signatures of `OccludedType` and `Storage`. Change the import from `org.jwcarman.codec.TypeRef`, and
+  change `getType()` to `type()`. Code that only calls `OccludedType.of(name, Type.class)` does not
+  change.
+- **A value is stored as the type that you declared for it.** If you occlude an instance of a subclass,
+  Jackson does not write the fields that the subclass adds, unless the type has type information such
+  as `@JsonTypeInfo`. Those fields were already lost when the value was read. Now they are also not in
+  the store.
+
+### Fixed
+
+- **A generic type with polymorphic elements can now be read back.** Before, a `List<Shape>` was
+  stored without the kind of each `Shape`, so a reveal failed. Values that an earlier release stored
+  this way stay unreadable, because the kind was never written.
+
 ### Added
 
 - **IDE completion for the `occlude.*` properties.** The starter's jar now carries Spring Boot's
@@ -18,11 +35,15 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
-- **Spring Boot 4.1.2** (from 4.1.1), and PostgreSQL driver 42.7.14 in the tests.
+- **codec 0.12.0** (from 0.10.0). The stored format does not change: a test opens an envelope that
+  codec 0.10.0 wrote. No migration is necessary.
+- **Spring Boot 4.2.1** (from 4.1.1), and PostgreSQL driver 42.7.14 in the tests.
+- **`occlude-bom` does not pin Jackson.** codec 0.12.0 brings Jackson 3.1.9, which has the fixes that
+  the pin was for. If your application uses Spring Boot 4.1.1 or earlier, Boot can still select an
+  affected version. Upgrade Boot, or import `tools.jackson:jackson-bom` yourself.
 - **The build uses `org.jwcarman:oss-parent`**, the parent that the other jwcarman libraries share.
   Each module now declares every dependency that its own code uses. `occlude-spring-boot-autoconfigure`
   declares `slf4j-api`, which it always needed.
-
 - **The manifest says "portal", not "door".** The lines that report a charter with no sources and
   no unreachable portals now use the word that the docs and the types use.
 - **The example application reads roles from `X-Roles` and grants capabilities.** It turns the

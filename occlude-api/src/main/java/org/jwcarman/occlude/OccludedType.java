@@ -19,7 +19,7 @@ import static java.util.Optional.ofNullable;
 
 import java.util.Locale;
 import java.util.Objects;
-import org.jwcarman.codec.TypeRef;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * A type this store keeps, and the name it is kept under.

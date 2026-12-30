@@ -65,12 +65,9 @@
     <jug.version>5.2.0</jug.version>
     <assertj.version>3.27.7</assertj.version>
 
-    <codec.version>0.10.0</codec.version>
-    <spring-boot.version>4.1.2</spring-boot.version>
-    <!-- Used by occlude-example's Tomcat pins, the only module that serves HTTP. It does not steer
-         Spring Boot's BOM: an imported BOM resolves its own tomcat.version, which is why the example
-         declares each Tomcat artifact rather than setting this and hoping. -->
-    <tomcat.version>11.0.29</tomcat.version>
+    <codec.version>0.12.0</codec.version>
+    <specular.version>0.6.0</specular.version>
+    <spring-boot.version>4.2.1</spring-boot.version>
     <postgresql.version>42.7.14</postgresql.version>
     <testcontainers.version>2.0.5</testcontainers.version>
 
@@ -118,6 +115,12 @@
         <version>${codec.version}</version>
         <type>pom</type>
         <scope>import</scope>
+      </dependency>
+      <!-- The version that codec-core brings. Its BOM does not manage it. -->
+      <dependency>
+        <groupId>org.jwcarman</groupId>
+        <artifactId>specular</artifactId>
+        <version>${specular.version}</version>
       </dependency>
       <dependency>
         <groupId>org.testcontainers</groupId>
