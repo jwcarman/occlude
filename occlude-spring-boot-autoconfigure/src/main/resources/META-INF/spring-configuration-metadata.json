@@ -1,0 +1,93 @@
+{
+  "groups": [
+    {
+      "name": "occlude",
+      "type": "org.jwcarman.occlude.spring.CharterProperties",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties"
+    },
+    {
+      "name": "occlude.integrity",
+      "type": "org.jwcarman.occlude.spring.CharterProperties$Integrity",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties"
+    },
+    {
+      "name": "occlude.keys",
+      "type": "org.jwcarman.occlude.spring.CharterProperties$Keys",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties"
+    },
+    {
+      "name": "occlude.roots",
+      "type": "org.jwcarman.occlude.spring.CharterProperties$Roots",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "occlude.migrate",
+      "type": "java.lang.Boolean",
+      "description": "Whether to create the tables at startup if they are not there. Set it to false where you manage the schema.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "occlude.log-manifest",
+      "type": "java.lang.Boolean",
+      "description": "Whether to write the manifest to the log as the charter is bound.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "occlude.integrity.interval",
+      "type": "java.time.Duration",
+      "description": "How long between checks of the store. Unset, nothing is scheduled. A check reads and decrypts every row, so size this to the store and set it on one instance.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Integrity"
+    },
+    {
+      "name": "occlude.keys.current",
+      "type": "java.lang.String",
+      "description": "The id of the key-encryption key that new values are wrapped under. It must be one of the keys in occlude.keys.keks.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Keys"
+    },
+    {
+      "name": "occlude.keys.keks",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "description": "Secret: every key-encryption key by id, base64-encoded AES-256. Keep the old ones while anything is still wrapped under them. Never put them in a committed file.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Keys"
+    },
+    {
+      "name": "occlude.roots.current",
+      "type": "java.lang.String",
+      "description": "The id of the root that new values and lines are signed under. It must be one of the secrets in occlude.roots.secrets.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Roots"
+    },
+    {
+      "name": "occlude.roots.secrets",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "description": "Secret: every root secret by id, base64-encoded, at least 32 bytes each. Supply every root that anything was signed under. Never put them in a committed file.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Roots"
+    },
+    {
+      "name": "occlude.roots.mac",
+      "type": "java.lang.String",
+      "description": "What new values and lines are signed with. A change applies to what comes next, so pair it with a new root.",
+      "sourceType": "org.jwcarman.occlude.spring.CharterProperties$Roots",
+      "defaultValue": "HMAC_SHA256"
+    }
+  ],
+  "hints": [
+    {
+      "name": "occlude.roots.mac",
+      "values": [
+        {
+          "value": "HMAC_SHA256"
+        },
+        {
+          "value": "HMAC_SHA384"
+        },
+        {
+          "value": "HMAC_SHA512"
+        }
+      ]
+    }
+  ]
+}
