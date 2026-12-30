@@ -262,14 +262,13 @@ public class CharterEndpoint {
    */
   private static List<Map<String, Object>> portals(List<Manifest.Entry> entries) {
     return entries.stream()
-        .map(
-            entry -> {
-              Map<String, Object> rendered = new LinkedHashMap<>();
-              rendered.put("name", entry.name());
-              rendered.put("reads", entry.reads());
-              rendered.put("ceiling", "depends on the caller; render a manifest for one to see it");
-              return rendered;
-            })
+        .map(entry -> {
+          Map<String, Object> rendered = new LinkedHashMap<>();
+          rendered.put("name", entry.name());
+          rendered.put("reads", entry.reads());
+          rendered.put("ceiling", "depends on the caller; render a manifest for one to see it");
+          return rendered;
+        })
         .toList();
   }
 

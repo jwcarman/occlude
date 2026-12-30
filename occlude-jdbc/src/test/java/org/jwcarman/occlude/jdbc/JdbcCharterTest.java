@@ -566,34 +566,33 @@ class JdbcCharterTest {
     int rounds = 24;
     List<Callable<Void>> work = new ArrayList<>();
     for (int round = 0; round < rounds; round++) {
-      work.add(
-          () -> {
-            Occluded<Card> card = card();
-            Callable<Void> deriving =
-                () -> {
-                  acme();
-                  try {
-                    cardLast4.derive(card);
-                  } catch (IllegalArgumentException _) {
-                    // The parent went first. That is a legitimate outcome of the race.
-                  }
-                  return null;
-                };
-            Callable<Void> erasing =
-                () -> {
-                  edge.set(AccessContext.of(Map.of("tenant", "acme", "role", "compliance")));
-                  compliance.erase(card).orThrow();
-                  return null;
-                };
-            // Through futures rather than bare threads, so a failure on either side fails the
-            // test instead of printing a stack trace and passing.
-            try (ExecutorService pair = Executors.newFixedThreadPool(2)) {
-              for (Future<Void> done : pair.invokeAll(List.of(deriving, erasing))) {
-                done.get();
+      work.add(() -> {
+        Occluded<Card> card = card();
+        Callable<Void> deriving =
+            () -> {
+              acme();
+              try {
+                cardLast4.derive(card);
+              } catch (IllegalArgumentException _) {
+                // The parent went first. That is a legitimate outcome of the race.
               }
-            }
-            return null;
-          });
+              return null;
+            };
+        Callable<Void> erasing =
+            () -> {
+              edge.set(AccessContext.of(Map.of("tenant", "acme", "role", "compliance")));
+              compliance.erase(card).orThrow();
+              return null;
+            };
+        // Through futures rather than bare threads, so a failure on either side fails the
+        // test instead of printing a stack trace and passing.
+        try (ExecutorService pair = Executors.newFixedThreadPool(2)) {
+          for (Future<Void> done : pair.invokeAll(List.of(deriving, erasing))) {
+            done.get();
+          }
+        }
+        return null;
+      });
     }
     try (ExecutorService pool = Executors.newFixedThreadPool(4)) {
       for (Future<Void> done : pool.invokeAll(work)) {
@@ -874,13 +873,12 @@ class JdbcCharterTest {
   @DisplayName("refuses to be built without keys to encrypt with")
   void refuses_to_be_built_without_keys() {
     assertThat(
-            Assertions.catchThrowable(
-                () ->
-                    new JdbcStorageConfig()
-                        .dataSource(dataSource)
-                        .codecs(new JacksonCodecFactory(JsonMapper.builder().build()))
-                        .rootedIn(TestKeys.ROOT_ID, TestKeys.root())
-                        .storage(Axes.of(TENANT, INTEGRITY, DATA))))
+            Assertions.catchThrowable(() ->
+                new JdbcStorageConfig()
+                    .dataSource(dataSource)
+                    .codecs(new JacksonCodecFactory(JsonMapper.builder().build()))
+                    .rootedIn(TestKeys.ROOT_ID, TestKeys.root())
+                    .storage(Axes.of(TENANT, INTEGRITY, DATA))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("encryptedWith");
   }
@@ -890,13 +888,12 @@ class JdbcCharterTest {
   @DisplayName("refuses to be built without a secret root")
   void refuses_to_be_built_without_a_root() {
     assertThat(
-            Assertions.catchThrowable(
-                () ->
-                    new JdbcStorageConfig()
-                        .dataSource(dataSource)
-                        .codecs(new JacksonCodecFactory(JsonMapper.builder().build()))
-                        .encryptedWith(TestKeys.dataKeys())
-                        .storage(Axes.of(TENANT, INTEGRITY, DATA))))
+            Assertions.catchThrowable(() ->
+                new JdbcStorageConfig()
+                    .dataSource(dataSource)
+                    .codecs(new JacksonCodecFactory(JsonMapper.builder().build()))
+                    .encryptedWith(TestKeys.dataKeys())
+                    .storage(Axes.of(TENANT, INTEGRITY, DATA))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("rootedIn");
   }
@@ -1055,11 +1052,10 @@ class JdbcCharterTest {
 
     acme();
     assertThat(cardListProcessor.reveal(held).value())
-        .hasValueSatisfying(
-            back -> {
-              assertThat(back).hasSize(2);
-              assertThat(back.getFirst().number()).isEqualTo("4111111111114821");
-            });
+        .hasValueSatisfying(back -> {
+          assertThat(back).hasSize(2);
+          assertThat(back.getFirst().number()).isEqualTo("4111111111114821");
+        });
     acme();
     assertThat(cardListVendor.reveal(held).succeeded()).isFalse();
   }

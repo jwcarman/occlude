@@ -58,14 +58,13 @@ class DuplicateRegistrationTest {
         STRING_TYPE,
         String::toUpperCase,
         d -> d.accepting(Ceiling.of(TENANT, Constraint.any())));
-    assertThatThrownBy(
-            () ->
-                charter.derivation(
-                    "upper",
-                    STRING_TYPE,
-                    STRING_TYPE,
-                    String::toLowerCase,
-                    d -> d.accepting(Ceiling.of(TENANT, Constraint.any()))))
+    assertThatThrownBy(() ->
+            charter.derivation(
+                "upper",
+                STRING_TYPE,
+                STRING_TYPE,
+                String::toLowerCase,
+                d -> d.accepting(Ceiling.of(TENANT, Constraint.any()))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("upper");
   }
@@ -81,14 +80,13 @@ class DuplicateRegistrationTest {
         (v, q, ctx) -> true,
         d -> d.accepting(Ceiling.of(TENANT, Constraint.any())));
 
-    assertThatThrownBy(
-            () ->
-                charter.query(
-                    "mentions",
-                    STRING_TYPE,
-                    String.class,
-                    (v, q, ctx) -> false,
-                    d -> d.accepting(Ceiling.of(TENANT, Constraint.any()))))
+    assertThatThrownBy(() ->
+            charter.query(
+                "mentions",
+                STRING_TYPE,
+                String.class,
+                (v, q, ctx) -> false,
+                d -> d.accepting(Ceiling.of(TENANT, Constraint.any()))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("two queries are registered as 'mentions'");
   }

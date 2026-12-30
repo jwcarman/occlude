@@ -117,13 +117,12 @@ class AuditThroughputTest {
     List<Callable<Integer>> work = new ArrayList<>();
     for (int writer = 0; writer < writers; writer++) {
       int per = each;
-      work.add(
-          () -> {
-            for (int i = 0; i < per; i++) {
-              notes.occlude("a note");
-            }
-            return per;
-          });
+      work.add(() -> {
+        for (int i = 0; i < per; i++) {
+          notes.occlude("a note");
+        }
+        return per;
+      });
     }
     long started = System.nanoTime();
     try (ExecutorService pool = Executors.newFixedThreadPool(writers)) {
@@ -140,14 +139,13 @@ class AuditThroughputTest {
   void writes_every_line_and_leaves_the_chain_intact() throws Exception {
     List<Callable<Integer>> writers = new ArrayList<>();
     for (int writer = 0; writer < WRITERS; writer++) {
-      writers.add(
-          () -> {
-            for (int i = 0; i < EACH; i++) {
-              Occluded<String> held = notes.occlude("a note");
-              assertThat(held).isNotNull();
-            }
-            return EACH;
-          });
+      writers.add(() -> {
+        for (int i = 0; i < EACH; i++) {
+          Occluded<String> held = notes.occlude("a note");
+          assertThat(held).isNotNull();
+        }
+        return EACH;
+      });
     }
 
     long started = System.nanoTime();
@@ -188,13 +186,12 @@ class AuditThroughputTest {
     try {
       List<Callable<Integer>> work = new ArrayList<>();
       for (int writer = 0; writer < WRITERS; writer++) {
-        work.add(
-            () -> {
-              for (int i = 0; i < EACH; i++) {
-                notes.occlude("a note");
-              }
-              return EACH;
-            });
+        work.add(() -> {
+          for (int i = 0; i < EACH; i++) {
+            notes.occlude("a note");
+          }
+          return EACH;
+        });
       }
       try (ExecutorService pool = Executors.newFixedThreadPool(WRITERS)) {
         for (Future<Integer> done : pool.invokeAll(work)) {

@@ -232,12 +232,10 @@ class CharterAutoConfigurationTest {
   void constitutes_a_charter_from_the_axes() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              assertThat(context).hasSingleBean(Charter.class);
-              assertThat(context.getBean(Charter.class).axes())
-                  .isEqualTo(Axes.of(TENANT, CLEARANCE));
-            });
+        .run(context -> {
+          assertThat(context).hasSingleBean(Charter.class);
+          assertThat(context.getBean(Charter.class).axes()).isEqualTo(Axes.of(TENANT, CLEARANCE));
+        });
   }
 
   /**
@@ -295,10 +293,9 @@ class CharterAutoConfigurationTest {
           .run(context -> assertThat(context).hasNotFailed());
 
       assertThat(appender.list)
-          .anyMatch(
-              event ->
-                  event.getLevel() == Level.WARN
-                      && event.getFormattedMessage().contains("AccessContextProvider"));
+          .anyMatch(event ->
+              event.getLevel() == Level.WARN
+                  && event.getFormattedMessage().contains("AccessContextProvider"));
     }
 
     @Test
@@ -324,28 +321,27 @@ class CharterAutoConfigurationTest {
   void binds_it_so_portals_work() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
+        .run(context -> {
+          assertThat(context).hasNotFailed();
 
-              Occlude<String> notes =
-                  context
-                      .<Occlude<String>>getBeanProvider(
-                          ResolvableType.forClassWithGenerics(Occlude.class, String.class))
-                      .getObject();
-              Reveal<String> reporting =
-                  context
-                      .<Reveal<String>>getBeanProvider(
-                          ResolvableType.forClassWithGenerics(Reveal.class, String.class))
-                      .getObject();
+          Occlude<String> notes =
+              context
+                  .<Occlude<String>>getBeanProvider(
+                      ResolvableType.forClassWithGenerics(Occlude.class, String.class))
+                  .getObject();
+          Reveal<String> reporting =
+              context
+                  .<Reveal<String>>getBeanProvider(
+                      ResolvableType.forClassWithGenerics(Reveal.class, String.class))
+                  .getObject();
 
-              Occluded<String> held = notes.occlude("a note");
+          Occluded<String> held = notes.occlude("a note");
 
-              // The value coming back out is the evidence. A portal that refuses at request time
-              // is exactly what a charter that was never bound produces, and it is what this
-              // test exists to catch.
-              assertThat(reporting.reveal(held).value()).contains("a note");
-            });
+          // The value coming back out is the evidence. A portal that refuses at request time
+          // is exactly what a charter that was never bound produces, and it is what this
+          // test exists to catch.
+          assertThat(reporting.reveal(held).value()).contains("a note");
+        });
   }
 
   /**
@@ -360,37 +356,36 @@ class CharterAutoConfigurationTest {
   void exposes_a_charter_endpoint() {
     endpointRunner()
         .withPropertyValues("management.endpoints.web.exposure.include=charter")
-        .run(
-            context -> {
-              assertThat(context).hasSingleBean(CharterEndpoint.class);
-              CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
+        .run(context -> {
+          assertThat(context).hasSingleBean(CharterEndpoint.class);
+          CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
 
-              Map<String, Object> all = endpoint.charter();
-              assertThat(all).containsEntry("axes", List.of("tenant", "clearance"));
-              assertThat(entries(all, "sources")).contains("notes");
-              assertThat(entries(all, "sinks")).contains("reporting");
+          Map<String, Object> all = endpoint.charter();
+          assertThat(all).containsEntry("axes", List.of("tenant", "clearance"));
+          assertThat(entries(all, "sources")).contains("notes");
+          assertThat(entries(all, "sinks")).contains("reporting");
 
-              // One section on its own.
-              assertThat(entries(found(endpoint.section("sources")), "sources")).contains("notes");
-              assertThat(endpoint.section("no-such-section").getStatus())
-                  .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
+          // One section on its own.
+          assertThat(entries(found(endpoint.section("sources")), "sources")).contains("notes");
+          assertThat(endpoint.section("no-such-section").getStatus())
+              .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
 
-              // Everything about the one type, and nothing about anything else.
-              Map<String, Object> note = found(endpoint.named("types", "note"));
-              assertThat(note).containsEntry("type", "note");
-              assertThat(entries(note, "occludedBy")).contains("notes");
-              assertThat(entries(note, "revealedAt")).contains("reporting");
+          // Everything about the one type, and nothing about anything else.
+          Map<String, Object> note = found(endpoint.named("types", "note"));
+          assertThat(note).containsEntry("type", "note");
+          assertThat(entries(note, "occludedBy")).contains("notes");
+          assertThat(entries(note, "revealedAt")).contains("reporting");
 
-              // One named declaration.
-              assertThat(found(endpoint.named("sources", "notes"))).containsEntry("name", "notes");
-              assertThat(endpoint.named("sources", "no-such-portal").getStatus())
-                  .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
+          // One named declaration.
+          assertThat(found(endpoint.named("sources", "notes"))).containsEntry("name", "notes");
+          assertThat(endpoint.named("sources", "no-such-portal").getStatus())
+              .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
 
-              // A type nobody declared is answered, not refused.
-              Map<String, Object> nothing = found(endpoint.named("types", "no-such-type"));
-              assertThat(entries(nothing, "occludedBy")).isEmpty();
-              assertThat(entries(nothing, "revealedAt")).isEmpty();
-            });
+          // A type nobody declared is answered, not refused.
+          Map<String, Object> nothing = found(endpoint.named("types", "no-such-type"));
+          assertThat(entries(nothing, "occludedBy")).isEmpty();
+          assertThat(entries(nothing, "revealedAt")).isEmpty();
+        });
   }
 
   /**
@@ -415,48 +410,44 @@ class CharterAutoConfigurationTest {
     @Test
     @DisplayName("answers every section by name")
     void answers_every_section_by_name() {
-      richRunner.run(
-          context -> {
-            CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
+      richRunner.run(context -> {
+        CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
 
-            assertThat(entries(found(endpoint.section("types")), "types"))
-                .contains("note", "summary", "phantom");
-            assertThat(entries(found(endpoint.section("sinks")), "sinks"))
-                .contains("reporting", "phantom-sink");
-            assertThat(entries(found(endpoint.section("derivations")), "derivations"))
-                .contains("summarize");
-            assertThat(entries(found(endpoint.section("questions")), "questions"))
-                .contains("longer-than");
-            assertThat(entries(found(endpoint.section("erasures")), "erasures"))
-                .contains("compliance");
-            assertThat(entries(found(endpoint.section("inspections")), "inspections"))
-                .contains("support-desk");
-            assertThat(findingKinds(found(endpoint.section("findings")))).contains("no-writer");
-          });
+        assertThat(entries(found(endpoint.section("types")), "types"))
+            .contains("note", "summary", "phantom");
+        assertThat(entries(found(endpoint.section("sinks")), "sinks"))
+            .contains("reporting", "phantom-sink");
+        assertThat(entries(found(endpoint.section("derivations")), "derivations"))
+            .contains("summarize");
+        assertThat(entries(found(endpoint.section("questions")), "questions"))
+            .contains("longer-than");
+        assertThat(entries(found(endpoint.section("erasures")), "erasures")).contains("compliance");
+        assertThat(entries(found(endpoint.section("inspections")), "inspections"))
+            .contains("support-desk");
+        assertThat(findingKinds(found(endpoint.section("findings")))).contains("no-writer");
+      });
     }
 
     @Test
     @DisplayName("drills into one declaration per section")
     void drills_into_one_declaration_per_section() {
-      richRunner.run(
-          context -> {
-            CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
+      richRunner.run(context -> {
+        CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
 
-            assertThat(found(endpoint.named("sinks", "reporting")))
-                .containsEntry("name", "reporting");
-            assertThat(found(endpoint.named("derivations", "summarize")))
-                .containsEntry("name", "summarize");
-            assertThat(found(endpoint.named("questions", "longer-than")))
-                .containsEntry("name", "longer-than");
-            assertThat(found(endpoint.named("erasures", "compliance")))
-                .containsEntry("name", "compliance");
-            assertThat(found(endpoint.named("inspections", "support-desk")))
-                .containsEntry("name", "support-desk");
+        assertThat(found(endpoint.named("sinks", "reporting"))).containsEntry("name", "reporting");
+        assertThat(found(endpoint.named("derivations", "summarize")))
+            .containsEntry("name", "summarize");
+        assertThat(found(endpoint.named("questions", "longer-than")))
+            .containsEntry("name", "longer-than");
+        assertThat(found(endpoint.named("erasures", "compliance")))
+            .containsEntry("name", "compliance");
+        assertThat(found(endpoint.named("inspections", "support-desk")))
+            .containsEntry("name", "support-desk");
 
-            // A section this endpoint has never heard of, unlike an unmatched name within one.
-            assertThat(endpoint.named("no-such-section", "whatever").getStatus())
-                .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
-          });
+        // A section this endpoint has never heard of, unlike an unmatched name within one.
+        assertThat(endpoint.named("no-such-section", "whatever").getStatus())
+            .isEqualTo(WebEndpointResponse.STATUS_NOT_FOUND);
+      });
     }
 
     /**
@@ -466,31 +457,29 @@ class CharterAutoConfigurationTest {
     @Test
     @DisplayName("tells apart what a type is made from and what it is made into")
     void tells_apart_made_from_and_made_into() {
-      richRunner.run(
-          context -> {
-            CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
+      richRunner.run(context -> {
+        CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
 
-            Map<String, Object> note = found(endpoint.named("types", "note"));
-            assertThat(entries(note, "readBy")).contains("summarize");
-            assertThat(entries(note, "madeBy")).isEmpty();
+        Map<String, Object> note = found(endpoint.named("types", "note"));
+        assertThat(entries(note, "readBy")).contains("summarize");
+        assertThat(entries(note, "madeBy")).isEmpty();
 
-            Map<String, Object> summary = found(endpoint.named("types", "summary"));
-            assertThat(entries(summary, "madeBy")).contains("summarize");
-            assertThat(entries(summary, "readBy")).isEmpty();
-          });
+        Map<String, Object> summary = found(endpoint.named("types", "summary"));
+        assertThat(entries(summary, "madeBy")).contains("summarize");
+        assertThat(entries(summary, "readBy")).isEmpty();
+      });
     }
 
     /** The finding a type-level drill-down can prove: a portal reading what nothing produces. */
     @Test
     @DisplayName("carries a type's own finding into its drill-down")
     void carries_a_types_own_finding() {
-      richRunner.run(
-          context -> {
-            CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
+      richRunner.run(context -> {
+        CharterEndpoint endpoint = context.getBean(CharterEndpoint.class);
 
-            Map<String, Object> phantom = found(endpoint.named("types", "phantom"));
-            assertThat(findingKinds(phantom)).contains("no-writer");
-          });
+        Map<String, Object> phantom = found(endpoint.named("types", "phantom"));
+        assertThat(findingKinds(phantom)).contains("no-writer");
+      });
     }
   }
 
@@ -556,12 +545,11 @@ class CharterAutoConfigurationTest {
                 CharterAutoConfiguration.class,
                 LateStorage.class))
         .withUserConfiguration(NoStorage.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context).hasSingleBean(Storage.class);
-              assertBound(context.getBean(Charter.class));
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context).hasSingleBean(Storage.class);
+          assertBound(context.getBean(Charter.class));
+        });
   }
 
   /**
@@ -589,13 +577,12 @@ class CharterAutoConfigurationTest {
             AutoConfigurations.of(
                 ObservationAutoConfiguration.class, CharterAutoConfiguration.class))
         .withUserConfiguration(NoStorage.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
-                    .hasStackTraceContaining(Storage.class.getName()));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
+                .hasStackTraceContaining(Storage.class.getName()));
   }
 
   @Configuration(proxyBeanMethods = false)
@@ -629,20 +616,19 @@ class CharterAutoConfigurationTest {
   void binds_with_the_applications_access_source() {
     runner
         .withUserConfiguration(AnApplication.class, AnIdentity.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              AnIdentity identity = context.getBean(AnIdentity.class);
-              Occlude<String> notes =
-                  context
-                      .<Occlude<String>>getBeanProvider(
-                          ResolvableType.forClassWithGenerics(Occlude.class, String.class))
-                      .getObject();
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          AnIdentity identity = context.getBean(AnIdentity.class);
+          Occlude<String> notes =
+              context
+                  .<Occlude<String>>getBeanProvider(
+                      ResolvableType.forClassWithGenerics(Occlude.class, String.class))
+                  .getObject();
 
-              notes.occlude("a note");
+          notes.occlude("a note");
 
-              assertThat(identity.asked).isTrue();
-            });
+          assertThat(identity.asked).isTrue();
+        });
   }
 
   /** An application's own registry replaces Spring Boot's, and sees every operation. */
@@ -651,20 +637,18 @@ class CharterAutoConfigurationTest {
   void observes_through_the_applications_registry() {
     runner
         .withUserConfiguration(AnApplication.class, Observed.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              Occlude<String> notes =
-                  context
-                      .<Occlude<String>>getBeanProvider(
-                          ResolvableType.forClassWithGenerics(Occlude.class, String.class))
-                      .getObject();
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          Occlude<String> notes =
+              context
+                  .<Occlude<String>>getBeanProvider(
+                      ResolvableType.forClassWithGenerics(Occlude.class, String.class))
+                  .getObject();
 
-              notes.occlude("a note");
+          notes.occlude("a note");
 
-              assertThat(context.getBean(Observed.class).names)
-                  .containsExactly("occlude.operation");
-            });
+          assertThat(context.getBean(Observed.class).names).containsExactly("occlude.operation");
+        });
   }
 
   /**
@@ -676,20 +660,18 @@ class CharterAutoConfigurationTest {
   void observes_through_spring_boots_registry() {
     runner
         .withUserConfiguration(AnApplication.class, AHandler.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              Occlude<String> notes =
-                  context
-                      .<Occlude<String>>getBeanProvider(
-                          ResolvableType.forClassWithGenerics(Occlude.class, String.class))
-                      .getObject();
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          Occlude<String> notes =
+              context
+                  .<Occlude<String>>getBeanProvider(
+                      ResolvableType.forClassWithGenerics(Occlude.class, String.class))
+                  .getObject();
 
-              notes.occlude("a note");
+          notes.occlude("a note");
 
-              assertThat(context.getBean(AHandler.class).names)
-                  .containsExactly("occlude.operation");
-            });
+          assertThat(context.getBean(AHandler.class).names).containsExactly("occlude.operation");
+        });
   }
 
   @Configuration(proxyBeanMethods = false)
@@ -761,13 +743,12 @@ class CharterAutoConfigurationTest {
   void leaves_an_application_charter_alone() {
     runner
         .withUserConfiguration(OwnCharter.class, BindsItsOwnCharter.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context).hasSingleBean(Charter.class);
-              assertThat(context.getBean(Charter.class).axes()).isEqualTo(Axes.of(TENANT));
-              assertBound(context.getBean(Charter.class));
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context).hasSingleBean(Charter.class);
+          assertThat(context.getBean(Charter.class).axes()).isEqualTo(Axes.of(TENANT));
+          assertBound(context.getBean(Charter.class));
+        });
   }
 
   /** Left unbound, every portal would refuse at first use; startup says so instead. */
@@ -847,19 +828,17 @@ class CharterAutoConfigurationTest {
   void refuses_anything_declared_afterwards() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              Charter charter = context.getBean(Charter.class);
+        .run(context -> {
+          Charter charter = context.getBean(Charter.class);
 
-              assertThatThrownBy(
-                      () ->
-                          charter.source(
-                              "forged",
-                              NOTE,
-                              ctx -> Label.of(TENANT, "globex").with(CLEARANCE, Clearance.OPEN)))
-                  .isInstanceOf(IllegalStateException.class)
-                  .hasMessageContaining("has been bound");
-            });
+          assertThatThrownBy(() ->
+                  charter.source(
+                      "forged",
+                      NOTE,
+                      ctx -> Label.of(TENANT, "globex").with(CLEARANCE, Clearance.OPEN)))
+              .isInstanceOf(IllegalStateException.class)
+              .hasMessageContaining("has been bound");
+        });
   }
 
   /**
@@ -885,23 +864,21 @@ class CharterAutoConfigurationTest {
     void publishes_each_refusal_on_the_request_thread() {
       runner
           .withUserConfiguration(AnApplication.class, Listening.class)
-          .run(
-              context -> {
-                assertThat(context).hasNotFailed();
+          .run(context -> {
+            assertThat(context).hasNotFailed();
 
-                refuse(context);
+            refuse(context);
 
-                Listening listening = context.getBean(Listening.class);
-                assertThat(listening.events)
-                    .singleElement()
-                    .satisfies(
-                        event -> {
-                          assertThat(event.portal()).isEqualTo("reporting");
-                          assertThat(event.reason()).isEqualTo(RefusalReason.NO_SUCH_VALUE);
-                          assertThat(event.valueId()).isEqualTo("occ_never-minted");
-                        });
-                assertThat(listening.threads).containsExactly(Thread.currentThread().getName());
-              });
+            Listening listening = context.getBean(Listening.class);
+            assertThat(listening.events)
+                .singleElement()
+                .satisfies(event -> {
+                  assertThat(event.portal()).isEqualTo("reporting");
+                  assertThat(event.reason()).isEqualTo(RefusalReason.NO_SUCH_VALUE);
+                  assertThat(event.valueId()).isEqualTo("occ_never-minted");
+                });
+            assertThat(listening.threads).containsExactly(Thread.currentThread().getName());
+          });
     }
 
     @Test
@@ -909,16 +886,15 @@ class CharterAutoConfigurationTest {
     void delivers_to_an_async_listener() {
       runner
           .withUserConfiguration(AnApplication.class, ListeningAsynchronously.class)
-          .run(
-              context -> {
-                assertThat(context).hasNotFailed();
+          .run(context -> {
+            assertThat(context).hasNotFailed();
 
-                refuse(context);
+            refuse(context);
 
-                ListeningAsynchronously listening = context.getBean(ListeningAsynchronously.class);
-                assertThat(listening.heardWithinSeconds(5)).isTrue();
-                assertThat(listening.thread()).startsWith("async-refusal-");
-              });
+            ListeningAsynchronously listening = context.getBean(ListeningAsynchronously.class);
+            assertThat(listening.heardWithinSeconds(5)).isTrue();
+            assertThat(listening.thread()).startsWith("async-refusal-");
+          });
     }
 
     @Test
@@ -926,15 +902,14 @@ class CharterAutoConfigurationTest {
     void gives_way_to_the_applications_listener() {
       runner
           .withUserConfiguration(AnApplication.class, OwnListener.class, Listening.class)
-          .run(
-              context -> {
-                assertThat(context).hasNotFailed();
+          .run(context -> {
+            assertThat(context).hasNotFailed();
 
-                refuse(context);
+            refuse(context);
 
-                assertThat(context.getBean(OwnListener.class).events).hasSize(1);
-                assertThat(context.getBean(Listening.class).events).isEmpty();
-              });
+            assertThat(context.getBean(OwnListener.class).events).hasSize(1);
+            assertThat(context.getBean(Listening.class).events).isEmpty();
+          });
     }
   }
 

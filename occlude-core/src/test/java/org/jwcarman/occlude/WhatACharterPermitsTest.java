@@ -157,11 +157,10 @@ class WhatACharterPermitsTest {
 
     assertThat(orphan.manifest().findings("no-writer"))
         .singleElement()
-        .satisfies(
-            finding -> {
-              assertThat(finding.about()).isEqualTo("desk");
-              assertThat(finding.detail()).contains("last4").contains("nothing in this charter");
-            });
+        .satisfies(finding -> {
+          assertThat(finding.about()).isEqualTo("desk");
+          assertThat(finding.detail()).contains("last4").contains("nothing in this charter");
+        });
   }
 
   @Test
@@ -195,11 +194,10 @@ class WhatACharterPermitsTest {
 
     assertThat(manifest.sinks()).isNotEmpty();
     assertThat(manifest.sinks())
-        .anySatisfy(
-            entry -> {
-              assertThat(entry.name()).isEqualTo("approval-desk");
-              assertThat(entry.detail()).contains("sensitivity=ORDINARY");
-            });
+        .anySatisfy(entry -> {
+          assertThat(entry.name()).isEqualTo("approval-desk");
+          assertThat(entry.detail()).contains("sensitivity=ORDINARY");
+        });
   }
 
   /** The question an auditor actually asks, and it is answered without reading a single value. */
@@ -219,11 +217,10 @@ class WhatACharterPermitsTest {
 
     assertThat(manifest.derivations()).isNotEmpty();
     assertThat(manifest.derivations())
-        .anySatisfy(
-            entry -> {
-              assertThat(entry.name()).isEqualTo("card.last4");
-              assertThat(entry.detail()).isEqualTo("card -> last4");
-            });
+        .anySatisfy(entry -> {
+          assertThat(entry.name()).isEqualTo("card.last4");
+          assertThat(entry.detail()).isEqualTo("card -> last4");
+        });
   }
 
   /** Queries were built into the manifest and never added to it, so nobody could see them. */
@@ -234,11 +231,10 @@ class WhatACharterPermitsTest {
 
     assertThat(manifest.questions()).isNotEmpty();
     assertThat(manifest.questions())
-        .anySatisfy(
-            entry -> {
-              assertThat(entry.name()).isEqualTo("card.startsWith");
-              assertThat(entry.detail()).contains("card");
-            });
+        .anySatisfy(entry -> {
+          assertThat(entry.name()).isEqualTo("card.startsWith");
+          assertThat(entry.detail()).contains("card");
+        });
   }
 
   /**

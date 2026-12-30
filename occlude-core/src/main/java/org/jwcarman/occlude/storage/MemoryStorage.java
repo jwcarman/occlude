@@ -126,12 +126,11 @@ public final class MemoryStorage implements Storage {
         continue;
       }
       List<String> children = new ArrayList<>();
-      values.forEach(
-          (id, stored) -> {
-            if (stored.lineage().parents().contains(next)) {
-              children.add(id);
-            }
-          });
+      values.forEach((id, stored) -> {
+        if (stored.lineage().parents().contains(next)) {
+          children.add(id);
+        }
+      });
       pending.addAll(children);
     }
     // Removing and checking in one step, per value: another eraser may get to one first.

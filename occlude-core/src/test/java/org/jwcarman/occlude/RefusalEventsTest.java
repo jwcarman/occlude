@@ -177,12 +177,11 @@ class RefusalEventsTest {
               "INSPECT outsider ABOVE_CEILING",
               "ERASE never NOT_PERMITTED");
       assertThat(events)
-          .allSatisfy(
-              event -> {
-                assertThat(event.valueId()).isEqualTo(held.id());
-                assertThat(event.context()).isEqualTo(DANA);
-                assertThat(event.at()).isNotNull();
-              });
+          .allSatisfy(event -> {
+            assertThat(event.valueId()).isEqualTo(held.id());
+            assertThat(event.context()).isEqualTo(DANA);
+            assertThat(event.at()).isNotNull();
+          });
     }
 
     @Test
@@ -192,11 +191,10 @@ class RefusalEventsTest {
 
       assertThat(events)
           .singleElement()
-          .satisfies(
-              event -> {
-                assertThat(event.operation()).isEqualTo(AuditRecord.Operation.CONCEAL);
-                assertThat(event.portal()).isEqualTo("unlabelled");
-              });
+          .satisfies(event -> {
+            assertThat(event.operation()).isEqualTo(AuditRecord.Operation.CONCEAL);
+            assertThat(event.portal()).isEqualTo("unlabelled");
+          });
     }
 
     @Test
@@ -260,14 +258,13 @@ class RefusalEventsTest {
 
       assertThat(events)
           .hasSize(2)
-          .allSatisfy(
-              event ->
-                  assertThat(event.toString())
-                      .doesNotContain("hello")
-                      .doesNotContain("initech")
-                      .doesNotContain("cannot echo")
-                      .doesNotContain(IllegalArgumentException.class.getName())
-                      .contains("dana"));
+          .allSatisfy(event ->
+              assertThat(event.toString())
+                  .doesNotContain("hello")
+                  .doesNotContain("initech")
+                  .doesNotContain("cannot echo")
+                  .doesNotContain(IllegalArgumentException.class.getName())
+                  .contains("dana"));
     }
   }
 
@@ -352,20 +349,18 @@ class RefusalEventsTest {
 
     assertThat(seen.get())
         .last()
-        .satisfies(
-            line -> {
-              assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-              assertThat(line.target()).contains("elsewhere");
-            });
+        .satisfies(line -> {
+          assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+          assertThat(line.target()).contains("elsewhere");
+        });
   }
 
   @Test
   @DisplayName("is unmoved by a listener that throws")
   void is_unmoved_by_a_listener_that_throws() {
-    bindWith(
-        event -> {
-          throw new IllegalStateException("the pager is down");
-        });
+    bindWith(event -> {
+      throw new IllegalStateException("the pager is down");
+    });
     Occluded<String> held = notes.occlude("hello");
 
     Revealed<String> result = elsewhere.reveal(held);

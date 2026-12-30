@@ -342,12 +342,11 @@ class BillingScenarioTest {
           // may read: a ceiling would refuse the combination earlier, and then
           // there would be nothing to demonstrate.
           d ->
-              d.accepting(
-                  ctx ->
-                      Ceiling.of(TENANT, Constraint.any())
-                          .with(INTEGRITY, Constraint.any())
-                          .with(TLP, Constraint.any())
-                          .with(DATA_CLASS, Constraint.any())));
+              d.accepting(ctx ->
+                  Ceiling.of(TENANT, Constraint.any())
+                      .with(INTEGRITY, Constraint.any())
+                      .with(TLP, Constraint.any())
+                      .with(DATA_CLASS, Constraint.any())));
 
   // Reads the value, then says no. The refusal has to be recorded because the
   // function already saw the plaintext.
@@ -856,20 +855,18 @@ class BillingScenarioTest {
     @Test
     @DisplayName("a derivation cannot be declared after the charter was bound")
     void a_derivation_cannot_be_declared_after_sealing() {
-      assertThatThrownBy(
-              () ->
-                  config.derivation(
-                      "whatever-i-like",
-                      DISPUTE_CLAIM_TYPE,
-                      INVOICE_NUMBER_TYPE,
-                      c -> new InvoiceNumber(c.invoiceNumber()),
-                      d ->
-                          d.accepting(
-                              ctx ->
-                                  Ceiling.of(TENANT, Constraint.any())
-                                      .with(INTEGRITY, Constraint.any())
-                                      .with(TLP, Constraint.any())
-                                      .with(DATA_CLASS, Constraint.any()))))
+      assertThatThrownBy(() ->
+              config.derivation(
+                  "whatever-i-like",
+                  DISPUTE_CLAIM_TYPE,
+                  INVOICE_NUMBER_TYPE,
+                  c -> new InvoiceNumber(c.invoiceNumber()),
+                  d ->
+                      d.accepting(ctx ->
+                          Ceiling.of(TENANT, Constraint.any())
+                              .with(INTEGRITY, Constraint.any())
+                              .with(TLP, Constraint.any())
+                              .with(DATA_CLASS, Constraint.any()))))
           .isInstanceOf(IllegalStateException.class)
           .hasMessageContaining("has been bound");
     }
@@ -1117,15 +1114,13 @@ class BillingScenarioTest {
 
       assertThat(storage.audit()).isNotEmpty();
       assertThat(storage.audit())
-          .anySatisfy(
-              entry -> {
-                assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-                // The code stays in the clear, so the trail can be queried on it.
-                assertThat(entry.reason()).contains("ABOVE_CEILING");
-                // The part that names a label does not, and is protected like a label.
-                assertThat(entry.detail())
-                    .hasValueSatisfying(why -> assertThat(why).contains("PII"));
-              });
+          .anySatisfy(entry -> {
+            assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+            // The code stays in the clear, so the trail can be queried on it.
+            assertThat(entry.reason()).contains("ABOVE_CEILING");
+            // The part that names a label does not, and is protected like a label.
+            assertThat(entry.detail()).hasValueSatisfying(why -> assertThat(why).contains("PII"));
+          });
     }
 
     /** A policy that cannot be evaluated has not said yes. */
@@ -1317,15 +1312,9 @@ class BillingScenarioTest {
           };
       watchedConfig.bind(Bindings.of(broken).withIdentity(edge::get));
 
-      assertThatThrownBy(
-              () ->
-                  holdAs(
-                      "acme",
-                      Integrity.ENDORSED,
-                      Tlp.CLEAR,
-                      DataClass.NONE,
-                      watchedMail,
-                      "anything"))
+      assertThatThrownBy(() ->
+              holdAs(
+                  "acme", Integrity.ENDORSED, Tlp.CLEAR, DataClass.NONE, watchedMail, "anything"))
           .isInstanceOf(IllegalStateException.class);
 
       assertThat(kept.contains("anything")).isFalse();
@@ -1379,13 +1368,12 @@ class BillingScenarioTest {
 
       assertThat(storage.audit(AuditRecord.Operation.DERIVE))
           .isNotEmpty()
-          .anySatisfy(
-              entry -> {
-                assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-                assertThat(entry.reason())
-                    .hasValueSatisfying(why -> assertThat(why).startsWith("DECLINED"));
-                assertThat(entry.target()).contains(DECLINES);
-              });
+          .anySatisfy(entry -> {
+            assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+            assertThat(entry.reason())
+                .hasValueSatisfying(why -> assertThat(why).startsWith("DECLINED"));
+            assertThat(entry.target()).contains(DECLINES);
+          });
     }
 
     /** Refused before the value was looked at, so the record honestly has no label to give. */
@@ -1447,12 +1435,11 @@ class BillingScenarioTest {
       ownedBy.ask(acmeAccount, "x");
 
       assertThat(storage.audit(AuditRecord.Operation.QUERY))
-          .anySatisfy(
-              entry -> {
-                assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-                assertThat(entry.reason())
-                    .hasValueSatisfying(why -> assertThat(why).startsWith("ABOVE_CEILING"));
-              });
+          .anySatisfy(entry -> {
+            assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+            assertThat(entry.reason())
+                .hasValueSatisfying(why -> assertThat(why).startsWith("ABOVE_CEILING"));
+          });
     }
 
     @Test
@@ -1464,12 +1451,11 @@ class BillingScenarioTest {
       summarise.fold(List.of());
 
       assertThat(storage.audit(AuditRecord.Operation.DERIVE))
-          .anySatisfy(
-              entry -> {
-                assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-                assertThat(entry.reason())
-                    .hasValueSatisfying(why -> assertThat(why).startsWith("NO_PARENTS"));
-              });
+          .anySatisfy(entry -> {
+            assertThat(entry.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+            assertThat(entry.reason())
+                .hasValueSatisfying(why -> assertThat(why).startsWith("NO_PARENTS"));
+          });
     }
 
     @Test

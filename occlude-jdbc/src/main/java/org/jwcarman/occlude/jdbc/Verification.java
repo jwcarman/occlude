@@ -121,12 +121,12 @@ final class Verification {
     eachRow(
         connection,
         """
-                  SELECT value_id, value_type, derivation, payload, label, payload_commitment,
-                         label_commitment, root_id, mac,
-                         (SELECT array_agg(parent_id ORDER BY position) FROM occlude_lineage l
-                           WHERE l.child_id = v.value_id) AS parents
-                    FROM occlude_value v ORDER BY value_id
-                  """,
+        SELECT value_id, value_type, derivation, payload, label, payload_commitment,
+               label_commitment, root_id, mac,
+               (SELECT array_agg(parent_id ORDER BY position) FROM occlude_lineage l
+                 WHERE l.child_id = v.value_id) AS parents
+          FROM occlude_value v ORDER BY value_id
+        """,
         rows -> {
           // Each field on its own: an unreadable payload must not hide an altered label beside it.
           Finding payload = check(() -> fields.payloadOf(rows));
@@ -138,10 +138,10 @@ final class Verification {
     eachRow(
         connection,
         """
-                SELECT entry_id, recorded_at, previous, detail, label, context, commitment,
-                       root_id, mac
-                  FROM occlude_audit ORDER BY entry_id
-                """,
+        SELECT entry_id, recorded_at, previous, detail, label, context, commitment,
+               root_id, mac
+          FROM occlude_audit ORDER BY entry_id
+        """,
         rows -> {
           check(() -> fields.lineOf(rows))
               .file(rows.getLong(Columns.ENTRY_ID), alteredLines, unreadableLines);

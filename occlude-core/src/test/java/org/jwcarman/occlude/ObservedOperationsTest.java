@@ -187,12 +187,11 @@ class ObservedOperationsTest {
             "inspect inspector",
             "erase erasure");
     assertThat(observed)
-        .allSatisfy(
-            context ->
-                assertThat(tags(context))
-                    .containsEntry("occlude.outcome", "allowed")
-                    .containsEntry("occlude.reason", "none")
-                    .containsEntry("error.type", "none"));
+        .allSatisfy(context ->
+            assertThat(tags(context))
+                .containsEntry("occlude.outcome", "allowed")
+                .containsEntry("occlude.reason", "none")
+                .containsEntry("error.type", "none"));
     assertThat(last().getName()).isEqualTo("occlude.operation");
     assertThat(last().getContextualName()).isEqualTo("occlude erase erasure");
   }

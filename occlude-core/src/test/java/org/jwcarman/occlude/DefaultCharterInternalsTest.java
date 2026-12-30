@@ -143,21 +143,20 @@ class DefaultCharterInternalsTest {
       try (ExecutorService pool = Executors.newFixedThreadPool(4)) {
         for (int writer = 0; writer < 4; writer++) {
           int w = writer;
-          pool.submit(
-              () -> {
-                awaitUninterruptibly(go);
-                for (int i = 0; i < 200; i++) {
-                  String name = "erasure-" + w + "-" + i;
-                  try {
-                    charter.erasure(name, (label, ctx) -> true);
-                    declared.add(name);
-                  } catch (IllegalStateException refused) {
-                    if (!refused.getMessage().contains("has been bound")) {
-                      unexpected.add(refused);
-                    }
-                  }
+          pool.submit(() -> {
+            awaitUninterruptibly(go);
+            for (int i = 0; i < 200; i++) {
+              String name = "erasure-" + w + "-" + i;
+              try {
+                charter.erasure(name, (label, ctx) -> true);
+                declared.add(name);
+              } catch (IllegalStateException refused) {
+                if (!refused.getMessage().contains("has been bound")) {
+                  unexpected.add(refused);
                 }
-              });
+              }
+            }
+          });
         }
         go.countDown();
         charter.bind(Bindings.of(new MemoryStorage()).withoutIdentity());
@@ -270,10 +269,8 @@ class DefaultCharterInternalsTest {
     void refuses_a_derivation_that_never_said_what_it_may_read() {
       DefaultCharter charter = new DefaultCharter(TENANT);
 
-      assertThatThrownBy(
-              () ->
-                  charter.derivation(
-                      "upper", STRING_TYPE, STRING_TYPE, String::toUpperCase, d -> {}))
+      assertThatThrownBy(() ->
+              charter.derivation("upper", STRING_TYPE, STRING_TYPE, String::toUpperCase, d -> {}))
           .isInstanceOf(IllegalStateException.class)
           .hasMessageContaining("needs a ceiling");
     }
@@ -283,10 +280,8 @@ class DefaultCharterInternalsTest {
     void refuses_a_question_that_never_said_what_it_may_read() {
       DefaultCharter charter = new DefaultCharter(TENANT);
 
-      assertThatThrownBy(
-              () ->
-                  charter.query(
-                      "mentions", STRING_TYPE, String.class, (v, q, ctx) -> true, d -> {}))
+      assertThatThrownBy(() ->
+              charter.query("mentions", STRING_TYPE, String.class, (v, q, ctx) -> true, d -> {}))
           .isInstanceOf(IllegalStateException.class)
           .hasMessageContaining("needs a ceiling");
     }
@@ -395,11 +390,10 @@ class DefaultCharterInternalsTest {
     void the_sources_it_was_declared_with() {
       assertThat(charter.manifest().sources())
           .singleElement()
-          .satisfies(
-              entry -> {
-                assertThat(entry.name()).isEqualTo("mail");
-                assertThat(entry.writes()).isEqualTo("string");
-              });
+          .satisfies(entry -> {
+            assertThat(entry.name()).isEqualTo("mail");
+            assertThat(entry.writes()).isEqualTo("string");
+          });
     }
 
     @Test

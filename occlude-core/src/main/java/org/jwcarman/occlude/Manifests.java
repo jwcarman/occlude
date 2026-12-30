@@ -82,83 +82,74 @@ final class Manifests {
   /** An erasure's policy is a function of the label and the access, so only its name can show. */
   private static List<Manifest.Entry> erasureEntries(Declarations configuration) {
     return configuration.erasures().stream()
-        .map(
-            erasure ->
-                new Manifest.Entry(
-                    erasure.name(),
-                    "may erase what its policy allows, and everything derived from it",
-                    false,
-                    List.of(),
-                    null))
+        .map(erasure ->
+            new Manifest.Entry(
+                erasure.name(),
+                "may erase what its policy allows, and everything derived from it",
+                false,
+                List.of(),
+                null))
         .toList();
   }
 
   private static List<Manifest.Entry> inspectionEntries(
       Declarations configuration, AccessContext as) {
     return configuration.inspections().stream()
-        .map(
-            inspection ->
-                new Manifest.Entry(
-                    inspection.name(),
-                    "reads labels and lineage up to " + accepts(inspection::ceilingFor, as),
-                    false,
-                    List.of(),
-                    null))
+        .map(inspection ->
+            new Manifest.Entry(
+                inspection.name(),
+                "reads labels and lineage up to " + accepts(inspection::ceilingFor, as),
+                false,
+                List.of(),
+                null))
         .toList();
   }
 
   private static List<Manifest.Entry> sourceEntries(Declarations configuration) {
     return configuration.sources().entrySet().stream()
-        .map(
-            source ->
-                new Manifest.Entry(
-                    source.getKey(),
-                    "accepts a " + source.getValue().name(),
-                    false,
-                    List.of(),
-                    source.getValue().name()))
+        .map(source ->
+            new Manifest.Entry(
+                source.getKey(),
+                "accepts a " + source.getValue().name(),
+                false,
+                List.of(),
+                source.getValue().name()))
         .toList();
   }
 
   private static List<Manifest.Entry> sinkEntries(Declarations configuration, AccessContext as) {
     return configuration.sinks().stream()
-        .map(
-            sink ->
-                new Manifest.Entry(
-                    sink.name(),
-                    "accepts up to " + accepts(sink::ceiling, as),
-                    false,
-                    List.copyOf(configuration.sinkReads().getOrDefault(sink.name(), Set.of())),
-                    null))
+        .map(sink ->
+            new Manifest.Entry(
+                sink.name(),
+                "accepts up to " + accepts(sink::ceiling, as),
+                false,
+                List.copyOf(configuration.sinkReads().getOrDefault(sink.name(), Set.of())),
+                null))
         .toList();
   }
 
   private static List<Manifest.Entry> derivationEntries(Declarations configuration) {
     return configuration.derivations().stream()
-        .map(
-            derivation ->
-                new Manifest.Entry(
-                    derivation.name(),
-                    "%s -> %s".formatted(reads(derivation), derivation.outputType().name()),
-                    derivation.privileged(),
-                    derivation.inputTypes().stream().map(OccludedType::name).distinct().toList(),
-                    derivation.outputType().name()))
+        .map(derivation ->
+            new Manifest.Entry(
+                derivation.name(),
+                "%s -> %s".formatted(reads(derivation), derivation.outputType().name()),
+                derivation.privileged(),
+                derivation.inputTypes().stream().map(OccludedType::name).distinct().toList(),
+                derivation.outputType().name()))
         .toList();
   }
 
   private static List<Manifest.Entry> queryEntries(Declarations configuration) {
     return configuration.queries().stream()
-        .map(
-            query ->
-                new Manifest.Entry(
-                    query.name(),
-                    "asks about "
-                        + query.inputType().name()
-                        + ", given a "
-                        + query.against().getName(),
-                    false,
-                    List.of(query.inputType().name()),
-                    null))
+        .map(query ->
+            new Manifest.Entry(
+                query.name(),
+                "asks about " + query.inputType().name() + ", given a " + query.against().getName(),
+                false,
+                List.of(query.inputType().name()),
+                null))
         .toList();
   }
 

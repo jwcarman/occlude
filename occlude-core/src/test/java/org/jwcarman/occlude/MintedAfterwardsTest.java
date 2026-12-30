@@ -82,14 +82,13 @@ class MintedAfterwardsTest {
   @Test
   @DisplayName("cannot be a derivation reading what it was never entitled to")
   void cannot_be_a_derivation() {
-    assertThatThrownBy(
-            () ->
-                config.derivation(
-                    "forged",
-                    TOKEN_TYPE,
-                    TOKEN_TYPE,
-                    t -> new Token(t.value()),
-                    d -> d.accepting(ctx -> Ceiling.of(TENANT, Constraint.any()))))
+    assertThatThrownBy(() ->
+            config.derivation(
+                "forged",
+                TOKEN_TYPE,
+                TOKEN_TYPE,
+                t -> new Token(t.value()),
+                d -> d.accepting(ctx -> Ceiling.of(TENANT, Constraint.any()))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("has been bound");
   }
@@ -109,14 +108,13 @@ class MintedAfterwardsTest {
   @Test
   @DisplayName("cannot be a fold either")
   void cannot_be_a_fold() {
-    assertThatThrownBy(
-            () ->
-                config.fold(
-                    "forged-fold",
-                    TOKEN_TYPE,
-                    TOKEN_TYPE,
-                    all -> all.getFirst(),
-                    d -> d.accepting(ctx -> Ceiling.of(TENANT, Constraint.any()))))
+    assertThatThrownBy(() ->
+            config.fold(
+                "forged-fold",
+                TOKEN_TYPE,
+                TOKEN_TYPE,
+                all -> all.getFirst(),
+                d -> d.accepting(ctx -> Ceiling.of(TENANT, Constraint.any()))))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("has been bound");
   }
@@ -124,14 +122,13 @@ class MintedAfterwardsTest {
   @Test
   @DisplayName("cannot be a query either")
   void cannot_be_a_query() {
-    assertThatThrownBy(
-            () ->
-                config.query(
-                    "forged-query",
-                    TOKEN_TYPE,
-                    String.class,
-                    (token, against, ctx) -> token.value().contains(against),
-                    d -> d.accepting(ctx -> Ceiling.nothing())))
+    assertThatThrownBy(() ->
+            config.query(
+                "forged-query",
+                TOKEN_TYPE,
+                String.class,
+                (token, against, ctx) -> token.value().contains(against),
+                d -> d.accepting(ctx -> Ceiling.nothing())))
         .isInstanceOf(IllegalStateException.class)
         .hasMessageContaining("has been bound");
   }

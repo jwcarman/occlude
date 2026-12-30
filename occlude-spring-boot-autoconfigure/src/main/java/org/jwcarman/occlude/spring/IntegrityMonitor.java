@@ -135,10 +135,8 @@ public class IntegrityMonitor implements SmartLifecycle {
     }
     report
         .head()
-        .ifPresent(
-            head ->
-                log.info(
-                    "occlude trail head {}: publish it somewhere this database cannot reach",
-                    head));
+        .ifPresent(head ->
+            log.info(
+                "occlude trail head {}: publish it somewhere this database cannot reach", head));
   }
 }

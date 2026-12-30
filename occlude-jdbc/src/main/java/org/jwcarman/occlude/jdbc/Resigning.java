@@ -183,12 +183,11 @@ final class Resigning {
     Map<String, Set<String>> children = childrenOf(graph);
     Set<String> stale = new HashSet<>();
     Deque<String> spreading = new ArrayDeque<>();
-    graph.forEach(
-        (id, node) -> {
-          if (!node.current()) {
-            spreading.add(id);
-          }
-        });
+    graph.forEach((id, node) -> {
+      if (!node.current()) {
+        spreading.add(id);
+      }
+    });
     while (!spreading.isEmpty()) {
       String id = spreading.removeFirst();
       if (stale.add(id)) {
@@ -210,14 +209,13 @@ final class Resigning {
     Map<String, Set<String>> children = childrenOf(graph);
     Map<String, Integer> waitingOn = new HashMap<>();
     Deque<String> ready = new ArrayDeque<>();
-    graph.forEach(
-        (id, node) -> {
-          int waiting = (int) node.parents().stream().distinct().filter(graph::containsKey).count();
-          waitingOn.put(id, waiting);
-          if (waiting == 0) {
-            ready.add(id);
-          }
-        });
+    graph.forEach((id, node) -> {
+      int waiting = (int) node.parents().stream().distinct().filter(graph::containsKey).count();
+      waitingOn.put(id, waiting);
+      if (waiting == 0) {
+        ready.add(id);
+      }
+    });
     List<String> order = new ArrayList<>();
     while (!ready.isEmpty()) {
       String id = ready.removeFirst();
@@ -239,10 +237,9 @@ final class Resigning {
   /** Each value's children, once each however many times they name it. */
   private static Map<String, Set<String>> childrenOf(Map<String, Node> graph) {
     Map<String, Set<String>> children = new HashMap<>();
-    graph.forEach(
-        (id, node) ->
-            node.parents()
-                .forEach(p -> children.computeIfAbsent(p, k -> new LinkedHashSet<>()).add(id)));
+    graph.forEach((id, node) ->
+        node.parents()
+            .forEach(p -> children.computeIfAbsent(p, k -> new LinkedHashSet<>()).add(id)));
     return children;
   }
 
