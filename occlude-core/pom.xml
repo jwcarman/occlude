@@ -61,5 +61,10 @@
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-observation</artifactId>
     </dependency>
+    <!-- KeyValue, which every observation is tagged with, lives here. -->
+    <dependency>
+      <groupId>io.micrometer</groupId>
+      <artifactId>micrometer-commons</artifactId>
+    </dependency>
   </dependencies>
 </project>

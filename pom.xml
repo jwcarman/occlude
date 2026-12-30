@@ -22,6 +22,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
+  <parent>
+    <groupId>org.jwcarman</groupId>
+    <artifactId>oss-parent</artifactId>
+    <version>1.3.0</version>
+    <relativePath/>
+  </parent>
+
   <groupId>org.jwcarman.occlude</groupId>
   <artifactId>occlude-parent</artifactId>
   <version>0.3.0-SNAPSHOT</version>
@@ -32,24 +39,6 @@
     redeeming it is decided against the value's label, the sink's ceiling, and an identity
     the holder of the token does not control.</description>
   <url>https://github.com/jwcarman/occlude</url>
-  <inceptionYear>2026</inceptionYear>
-
-  <developers>
-    <developer>
-      <id>jwcarman</id>
-      <name>James Carman</name>
-    </developer>
-  </developers>
-
-  <licenses>
-    <license>
-      <name>Apache 2</name>
-      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
-      <distribution>repo</distribution>
-      <comments>A business-friendly OSS license</comments>
-    </license>
-  </licenses>
-
   <!-- Not appended to per module: github.com/jwcarman/occlude/occlude-core is not a page. -->
   <scm child.scm.url.inherit.append.path="false"
        child.scm.connection.inherit.append.path="false"
@@ -70,8 +59,7 @@
   </modules>
 
   <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.release>25</maven.compiler.release>
+    <java.release>25</java.release>
 
     <junit.version>6.1.3</junit.version>
     <jug.version>5.2.0</jug.version>
@@ -79,35 +67,12 @@
 
     <codec.version>0.10.0</codec.version>
     <spring-boot.version>4.1.2</spring-boot.version>
-    <!-- Ahead of Spring Boot's own, for CVE-2026-68497, CVE-2026-83557 and CVE-2026-19032 in
-         jackson-databind below 3.1.6. Boot 4.1.1 manages 3.1.5; drop this once it manages a fixed
-         version. -->
-    <jackson.version>3.1.7</jackson.version>
     <!-- Used by occlude-example's Tomcat pins, the only module that serves HTTP. It does not steer
          Spring Boot's BOM: an imported BOM resolves its own tomcat.version, which is why the example
          declares each Tomcat artifact rather than setting this and hoping. -->
     <tomcat.version>11.0.29</tomcat.version>
     <postgresql.version>42.7.14</postgresql.version>
     <testcontainers.version>2.0.5</testcontainers.version>
-
-    <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
-    <maven-surefire-plugin.version>3.6.0</maven-surefire-plugin.version>
-    <flatten-maven-plugin.version>1.8.0</flatten-maven-plugin.version>
-    <spotless.version>3.10.2</spotless.version>
-    <license.plugin.version>5.1.2</license.plugin.version>
-    <license.owner>James Carman</license.owner>
-
-    <jacoco.version>0.8.15</jacoco.version>
-    <sonar.plugin.version>5.8.0.7211</sonar.plugin.version>
-    <!-- Publishing, in the release profile only. -->
-    <source.plugin.version>3.4.0</source.plugin.version>
-    <javadoc.plugin.version>3.12.0</javadoc.plugin.version>
-    <gpg.plugin.version>3.2.8</gpg.plugin.version>
-    <sonatype.plugin.version>0.11.0</sonatype.plugin.version>
-
-    <!-- Set by the jacoco prepare-agent execution in the ci profile, and empty otherwise so that
-         surefire's argLine resolves to nothing rather than to a literal when jacoco is not on. -->
-    <jacocoArgLine></jacocoArgLine>
 
     <sonar.organization>jwcarman</sonar.organization>
     <sonar.host.url>https://sonarcloud.io</sonar.host.url>
@@ -118,12 +83,6 @@
     <sonar.exclusions>occlude-example/**</sonar.exclusions>
 
     <sonar.coverage.exclusions>occlude-example/**</sonar.coverage.exclusions>
-
-    <!-- Each module's own report, and no aggregator. A module's number is then about the tests
-         that module has, which is the thing worth holding it to. The cost is that coverage does
-         not cross a module boundary: code exercised only from another module's tests reads as
-         uncovered, and the answer to that is a test where the code lives. -->
-    <sonar.coverage.jacoco.xmlReportPaths>${maven.multiModuleProjectDirectory}/*/target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
   </properties>
 
   <dependencyManagement>
@@ -145,15 +104,6 @@
         <artifactId>assertj-core</artifactId>
         <version>${assertj.version}</version>
         <scope>test</scope>
-      </dependency>
-      <!-- Before spring-boot-dependencies: among imported BOMs, the first to manage an artifact
-           wins, so this is what overrides Boot's Jackson. -->
-      <dependency>
-        <groupId>tools.jackson</groupId>
-        <artifactId>jackson-bom</artifactId>
-        <version>${jackson.version}</version>
-        <type>pom</type>
-        <scope>import</scope>
       </dependency>
       <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -198,254 +148,18 @@
   </dependencies>
 
   <build>
-    <pluginManagement>
-      <plugins>
-        <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-compiler-plugin</artifactId>
-          <version>${maven-compiler-plugin.version}</version>
-        </plugin>
-        <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-surefire-plugin</artifactId>
-          <version>${maven-surefire-plugin.version}</version>
-        </plugin>
-        <!-- Version only. occlude-bom is the one module that binds it; see its pom for why. -->
-        <plugin>
-          <groupId>org.codehaus.mojo</groupId>
-          <artifactId>flatten-maven-plugin</artifactId>
-          <version>${flatten-maven-plugin.version}</version>
-        </plugin>
-      </plugins>
-    </pluginManagement>
-
     <plugins>
       <!-- Parameter names are kept in the bytecode. Spring resolves @PathVariable and friends by
            name, and without this every such endpoint fails at runtime rather than at compile time.
-           spring-boot-starter-parent sets it; this build has its own parent, so it says it here.
-           Every lint category is on, so a new warning shows up in the build rather than in Sonar. -->
+           oss-parent supplies the rest of the compiler configuration. -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <configuration>
           <parameters>true</parameters>
-          <showWarnings>true</showWarnings>
-          <compilerArgs>
-            <arg>-Xlint:all</arg>
-          </compilerArgs>
         </configuration>
-      </plugin>
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-surefire-plugin</artifactId>
-        <configuration>
-          <argLine>@{jacocoArgLine}</argLine>
-        </configuration>
-      </plugin>
-
-      <!-- Declared so that `sonar:sonar` resolves. The goal only runs in CI, where a token
-           exists; the plugin has to be findable either way. -->
-      <plugin>
-        <groupId>org.sonarsource.scanner.maven</groupId>
-        <artifactId>sonar-maven-plugin</artifactId>
-        <version>${sonar.plugin.version}</version>
-      </plugin>
-
-      <plugin>
-        <groupId>com.diffplug.spotless</groupId>
-        <artifactId>spotless-maven-plugin</artifactId>
-        <version>${spotless.version}</version>
-        <configuration>
-          <java>
-            <googleJavaFormat>
-              <style>GOOGLE</style>
-            </googleJavaFormat>
-          </java>
-        </configuration>
-        <executions>
-          <execution>
-            <goals>
-              <goal>check</goal>
-            </goals>
-            <phase>validate</phase>
-          </execution>
-        </executions>
-      </plugin>
-
-      <!-- Every source file carries the Apache header, checked in `validate` beside the
-           formatting: both are what the code should look like, and neither is worth finding out
-           about after a compile. `license:format` writes the missing ones. -->
-      <plugin>
-        <groupId>com.mycila</groupId>
-        <artifactId>license-maven-plugin</artifactId>
-        <version>${license.plugin.version}</version>
-        <configuration>
-          <properties>
-            <owner>${license.owner}</owner>
-          </properties>
-          <licenseSets>
-            <licenseSet>
-              <inlineHeader><![CDATA[Copyright © ${year} ${owner}
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.]]></inlineHeader>
-              <excludes>
-                <exclude>**/README</exclude>
-                <exclude>site/**</exclude>
-                <exclude>**/README.md</exclude>
-                <exclude>**/*.md</exclude>
-                <exclude>src/test/resources/**</exclude>
-                <exclude>src/main/resources/**</exclude>
-                <exclude>.mvn/**</exclude>
-                <exclude>mvnw</exclude>
-                <exclude>LICENSE</exclude>
-                <!-- generated by uv pip compile from docs/requirements.in -->
-                <exclude>docs/requirements.txt</exclude>
-                <!-- jwcarman.css is the shared docs theme, copied as it is from the other jwcarman
-                     sites; occlude.css beside it follows the same convention -->
-                <exclude>docs/stylesheets/**</exclude>
-              </excludes>
-            </licenseSet>
-          </licenseSets>
-        </configuration>
-        <executions>
-          <execution>
-            <goals>
-              <goal>check</goal>
-            </goals>
-            <phase>validate</phase>
-          </execution>
-        </executions>
       </plugin>
     </plugins>
   </build>
-
-  <profiles>
-    <!-- What a release publishes to Maven Central: sources, javadoc and signatures, through the
-         Central publishing plugin. Run by the publish workflow; run locally with -Dgpg.skip as the
-         gate before cutting a release, since it is the only build that exercises javadoc. -->
-    <profile>
-      <id>release</id>
-      <build>
-        <plugins>
-          <plugin>
-            <groupId>org.sonatype.central</groupId>
-            <artifactId>central-publishing-maven-plugin</artifactId>
-            <version>${sonatype.plugin.version}</version>
-            <extensions>true</extensions>
-            <configuration>
-              <publishingServerId>central</publishingServerId>
-              <tokenAuth>true</tokenAuth>
-              <autoPublish>true</autoPublish>
-              <!--
-                The example is an application, not a library: nobody depends on it, and a Boot fat
-                jar on Central is a download that can only mislead. maven.deploy.skip does not
-                reach this plugin, which collects from the reactor rather than through
-                deploy:deploy (nessy's first release staged its examples that way, and Central
-                refused the bundle), so it is named here. A new example must be added too.
-                occlude-parent is not here: it is the parent of every published module.
-              -->
-              <excludeArtifacts>
-                <excludeArtifact>occlude-example</excludeArtifact>
-              </excludeArtifacts>
-            </configuration>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-source-plugin</artifactId>
-            <version>${source.plugin.version}</version>
-            <executions>
-              <execution>
-                <id>attach-sources</id>
-                <phase>verify</phase>
-                <goals>
-                  <goal>jar-no-fork</goal>
-                </goals>
-              </execution>
-            </executions>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-javadoc-plugin</artifactId>
-            <version>${javadoc.plugin.version}</version>
-            <executions>
-              <execution>
-                <id>attach-javadocs</id>
-                <phase>verify</phase>
-                <goals>
-                  <goal>jar</goal>
-                </goals>
-              </execution>
-            </executions>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-gpg-plugin</artifactId>
-            <version>${gpg.plugin.version}</version>
-            <executions>
-              <execution>
-                <id>sign-artifacts</id>
-                <phase>verify</phase>
-                <goals>
-                  <goal>sign</goal>
-                </goals>
-              </execution>
-            </executions>
-            <configuration>
-              <gpgArguments>
-                <arg>--pinentry-mode</arg>
-                <arg>loopback</arg>
-              </gpgArguments>
-            </configuration>
-          </plugin>
-        </plugins>
-      </build>
-    </profile>
-    <!-- Coverage is measured in CI, where the report is consumed. Locally it is a slower build
-         for a number nobody reads. -->
-    <profile>
-      <id>ci</id>
-      <build>
-        <plugins>
-          <plugin>
-            <groupId>org.jacoco</groupId>
-            <artifactId>jacoco-maven-plugin</artifactId>
-            <version>${jacoco.version}</version>
-            <configuration>
-              <propertyName>jacocoArgLine</propertyName>
-            </configuration>
-            <executions>
-              <execution>
-                <id>prepare-agent</id>
-                <goals>
-                  <goal>prepare-agent</goal>
-                </goals>
-              </execution>
-              <execution>
-                <id>report</id>
-                <goals>
-                  <goal>report</goal>
-                </goals>
-                <configuration>
-                  <formats>
-                    <format>XML</format>
-                  </formats>
-                </configuration>
-              </execution>
-            </executions>
-          </plugin>
-        </plugins>
-      </build>
-    </profile>
-  </profiles>
 
 </project>

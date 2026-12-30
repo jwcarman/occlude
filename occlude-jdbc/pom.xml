@@ -34,6 +34,11 @@
   <dependencies>
     <dependency>
       <groupId>org.jwcarman.occlude</groupId>
+      <artifactId>occlude-api</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.jwcarman.occlude</groupId>
       <artifactId>occlude-core</artifactId>
       <version>${project.version}</version>
     </dependency>
@@ -47,6 +52,11 @@
     <dependency>
       <groupId>org.jwcarman.codec</groupId>
       <artifactId>codec-jackson</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>tools.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
       <scope>test</scope>
     </dependency>
     <!-- Every payload is envelope-encrypted, and the pipeline is versioned so it can change without
