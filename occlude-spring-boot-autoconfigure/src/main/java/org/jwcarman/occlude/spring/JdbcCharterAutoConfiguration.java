@@ -220,13 +220,12 @@ public class JdbcCharterAutoConfiguration {
       return Arrays.stream(MacAlgorithm.values())
           .filter(algorithm -> algorithm.name().equals(name))
           .findFirst()
-          .orElseThrow(
-              () ->
-                  new IllegalStateException(
-                      "occlude.roots.mac is '"
-                          + name
-                          + "'; it must be one of "
-                          + Arrays.toString(MacAlgorithm.values())));
+          .orElseThrow(() ->
+              new IllegalStateException(
+                  "occlude.roots.mac is '"
+                      + name
+                      + "'; it must be one of "
+                      + Arrays.toString(MacAlgorithm.values())));
     }
   }
 

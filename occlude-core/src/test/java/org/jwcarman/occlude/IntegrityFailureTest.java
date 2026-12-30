@@ -121,11 +121,10 @@ class IntegrityFailureTest {
 
   private void assertRecorded(AuditRecord.Operation operation) {
     assertThat(storage.delegate.audit(operation))
-        .anySatisfy(
-            line -> {
-              assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
-              assertThat(line.reason()).contains("NOT_AS_SIGNED");
-            });
+        .anySatisfy(line -> {
+          assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.REFUSED);
+          assertThat(line.reason()).contains("NOT_AS_SIGNED");
+        });
   }
 
   @Test
@@ -186,13 +185,11 @@ class IntegrityFailureTest {
 
     assertThatThrownBy(() -> mentions.ask(held, "hell"))
         .isInstanceOf(StorageIntegrityException.class)
-        .satisfies(
-            thrown ->
-                assertThat(thrown.getSuppressed())
-                    .singleElement()
-                    .satisfies(
-                        suppressed ->
-                            assertThat(suppressed).hasMessage("the trail is unavailable")));
+        .satisfies(thrown ->
+            assertThat(thrown.getSuppressed())
+                .singleElement()
+                .satisfies(
+                    suppressed -> assertThat(suppressed).hasMessage("the trail is unavailable")));
   }
 
   /** Unreadable is its own finding, recorded as such. */

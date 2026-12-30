@@ -89,12 +89,11 @@ class InspectionTest {
     assertThat(seen.lineage().parents()).containsExactly(note.id());
     assertThat(storage.audit(AuditRecord.Operation.INSPECT))
         .singleElement()
-        .satisfies(
-            line -> {
-              assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.ALLOWED);
-              assertThat(line.target()).contains("desk");
-              assertThat(line.value()).isEqualTo(shouted.id());
-            });
+        .satisfies(line -> {
+          assertThat(line.outcome()).isEqualTo(AuditRecord.Outcome.ALLOWED);
+          assertThat(line.target()).contains("desk");
+          assertThat(line.value()).isEqualTo(shouted.id());
+        });
   }
 
   @Test

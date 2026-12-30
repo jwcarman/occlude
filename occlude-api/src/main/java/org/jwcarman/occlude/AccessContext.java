@@ -48,11 +48,10 @@ public record AccessContext(Map<String, String> attributes) {
    */
   public AccessContext {
     Map<String, String> copy = new LinkedHashMap<>();
-    attributes.forEach(
-        (key, value) ->
-            copy.put(
-                Objects.requireNonNull(key, "an attribute needs a name"),
-                Objects.requireNonNull(value, "attribute '" + key + "' needs a value")));
+    attributes.forEach((key, value) ->
+        copy.put(
+            Objects.requireNonNull(key, "an attribute needs a name"),
+            Objects.requireNonNull(value, "attribute '" + key + "' needs a value")));
     attributes = Collections.unmodifiableMap(copy);
   }
 

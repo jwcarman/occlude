@@ -147,11 +147,10 @@ class TenantKeysTest {
   @DisplayName("loses exactly one tenant's values when that tenant's key is destroyed")
   void loses_exactly_one_tenant_when_its_key_is_destroyed() {
     JdbcStorage shredded =
-        store(
-            tenant ->
-                "acme".equals(tenant)
-                    ? new JceDataKeyProvider("acme-2", Map.of("acme-2", TestKeys.aes256()))
-                    : tenantKeys(tenant));
+        store(tenant ->
+            "acme".equals(tenant)
+                ? new JceDataKeyProvider("acme-2", Map.of("acme-2", TestKeys.aes256()))
+                : tenantKeys(tenant));
     String acmeId = acmes.id();
 
     assertThatThrownBy(() -> shredded.value(acmeId, TEXT))
@@ -178,19 +177,17 @@ class TenantKeysTest {
   @DisplayName("moves a tenant onto their next key when re-encrypting")
   void moves_a_tenant_onto_their_next_key() {
     SecretKey next = TestKeys.aes256();
-    store(
-            tenant ->
-                "acme".equals(tenant)
-                    ? new JceDataKeyProvider("acme-2", Map.of("acme-1", acme, "acme-2", next))
-                    : tenantKeys(tenant))
+    store(tenant ->
+            "acme".equals(tenant)
+                ? new JceDataKeyProvider("acme-2", Map.of("acme-1", acme, "acme-2", next))
+                : tenantKeys(tenant))
         .reencrypt();
 
     JdbcStorage onlyTheNextKey =
-        store(
-            tenant ->
-                "acme".equals(tenant)
-                    ? new JceDataKeyProvider("acme-2", Map.of("acme-2", next))
-                    : tenantKeys(tenant));
+        store(tenant ->
+            "acme".equals(tenant)
+                ? new JceDataKeyProvider("acme-2", Map.of("acme-2", next))
+                : tenantKeys(tenant));
     assertThat(onlyTheNextKey.value(acmes.id(), TEXT)).contains("acme's");
   }
 

@@ -89,11 +89,10 @@ public record AuditRecord(
     Objects.requireNonNull(value, "an audit record names the value it is about");
     // In the order given, as AccessContext keeps it: Map.copyOf would reorder who asked by run.
     Map<String, String> copy = new LinkedHashMap<>();
-    context.forEach(
-        (name, said) ->
-            copy.put(
-                Objects.requireNonNull(name, "a context attribute needs a name"),
-                Objects.requireNonNull(said, "context attribute '" + name + "' needs a value")));
+    context.forEach((name, said) ->
+        copy.put(
+            Objects.requireNonNull(name, "a context attribute needs a name"),
+            Objects.requireNonNull(said, "context attribute '" + name + "' needs a value")));
     context = Collections.unmodifiableMap(copy);
   }
 

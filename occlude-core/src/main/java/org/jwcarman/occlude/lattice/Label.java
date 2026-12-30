@@ -189,18 +189,17 @@ public final class Label {
    */
   public static Label decode(Map<String, String> encoded, Axes declared) {
     Map<Axis<?>, Object> said = new LinkedHashMap<>();
-    encoded.forEach(
-        (name, value) -> {
-          Axis<?> axis = declared.named(name).orElse(null);
-          if (axis == null) {
-            throw new IllegalArgumentException(
-                "a stored label says something about '"
-                    + name
-                    + "', which this store no longer declares; dropping it would make the value"
-                    + " readable by more than it was labelled for");
-          }
-          said.put(axis, axis.decode(value));
-        });
+    encoded.forEach((name, value) -> {
+      Axis<?> axis = declared.named(name).orElse(null);
+      if (axis == null) {
+        throw new IllegalArgumentException(
+            "a stored label says something about '"
+                + name
+                + "', which this store no longer declares; dropping it would make the value"
+                + " readable by more than it was labelled for");
+      }
+      said.put(axis, axis.decode(value));
+    });
     return new Label(said);
   }
 

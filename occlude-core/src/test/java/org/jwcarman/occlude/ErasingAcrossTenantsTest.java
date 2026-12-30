@@ -67,11 +67,10 @@ class ErasingAcrossTenantsTest {
             (label, ctx) ->
                 ctx.has("role", "compliance")
                     && ctx.get("tenant")
-                        .map(
-                            tenant ->
-                                Ceiling.of(TENANT, Constraint.atMost(tenant))
-                                    .with(LEVEL, Constraint.any())
-                                    .permits(label))
+                        .map(tenant ->
+                            Ceiling.of(TENANT, Constraint.atMost(tenant))
+                                .with(LEVEL, Constraint.any())
+                                .permits(label))
                         .orElse(false));
 
     Occlude<Record> globexRecords =

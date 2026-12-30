@@ -172,10 +172,9 @@ class RequiredAxisTest {
             NOTE_TYPE,
             note -> new Note("redacted"),
             d ->
-                d.accepting(
-                        ctx ->
-                            Ceiling.of(TENANT, Constraint.any())
-                                .with(LEVEL, Constraint.atMost(Level.HIGH)))
+                d.accepting(ctx ->
+                        Ceiling.of(TENANT, Constraint.any())
+                            .with(LEVEL, Constraint.atMost(Level.HIGH)))
                     // `of` where `with` was meant: the level survives, the tenant vanishes.
                     .lowering(joined -> Label.of(LEVEL, Level.LOW)));
     MemoryStorage storage = new MemoryStorage();

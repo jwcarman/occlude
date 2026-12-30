@@ -123,15 +123,14 @@ class JdbcCharterAutoConfigurationTest {
   void contributes_storage_and_the_charter_is_bound() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context).hasSingleBean(JdbcStorage.class);
-              Charter charter = context.getBean(Charter.class);
-              assertThatThrownBy(() -> charter.erasure("probe", (label, ctx) -> true))
-                  .isInstanceOf(IllegalStateException.class)
-                  .hasMessageContaining("has been bound");
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context).hasSingleBean(JdbcStorage.class);
+          Charter charter = context.getBean(Charter.class);
+          assertThatThrownBy(() -> charter.erasure("probe", (label, ctx) -> true))
+              .isInstanceOf(IllegalStateException.class)
+              .hasMessageContaining("has been bound");
+        });
   }
 
   /**
@@ -143,12 +142,11 @@ class JdbcCharterAutoConfigurationTest {
   void keeps_the_store_from_injection_by_type() {
     runner
         .withUserConfiguration(AnApplication.class, ASnoop.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .getFailure()
-                    .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
-                    .hasStackTraceContaining(Storage.class.getName()));
+        .run(context ->
+            assertThat(context)
+                .getFailure()
+                .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
+                .hasStackTraceContaining(Storage.class.getName()));
   }
 
   @Configuration(proxyBeanMethods = false)
@@ -166,20 +164,18 @@ class JdbcCharterAutoConfigurationTest {
   void offers_the_trail_only_by_name() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context.getBean(JdbcCharterAutoConfiguration.AUDIT_TRAIL))
-                  .isInstanceOf(AuditTrail.class);
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context.getBean(JdbcCharterAutoConfiguration.AUDIT_TRAIL))
+              .isInstanceOf(AuditTrail.class);
+        });
     runner
         .withUserConfiguration(AnApplication.class, ATrailSnoop.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .getFailure()
-                    .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
-                    .hasStackTraceContaining(AuditTrail.class.getName()));
+        .run(context ->
+            assertThat(context)
+                .getFailure()
+                .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
+                .hasStackTraceContaining(AuditTrail.class.getName()));
   }
 
   @Configuration(proxyBeanMethods = false)
@@ -205,11 +201,10 @@ class JdbcCharterAutoConfigurationTest {
             () ->
                 config ->
                     config.keyedBy(TENANT, tenant -> null).signedWith(MacAlgorithm.HMAC_SHA512))
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(applied).containsExactly("first");
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(applied).containsExactly("first");
+        });
   }
 
   /** What operating the store needs is an ordinary bean, because it reads no value. */
@@ -218,11 +213,10 @@ class JdbcCharterAutoConfigurationTest {
   void publishes_the_stores_integrity() {
     runner
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context).hasSingleBean(StorageIntegrity.class);
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context).hasSingleBean(StorageIntegrity.class);
+        });
   }
 
   /** A check reads and decrypts every row, so nothing is scheduled until an interval is set. */
@@ -235,11 +229,10 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withUserConfiguration(AnApplication.class)
         .withPropertyValues("occlude.integrity.interval=1h")
-        .run(
-            context -> {
-              assertThat(context).hasSingleBean(IntegrityMonitor.class);
-              assertThat(context.getBean(IntegrityMonitor.class).isRunning()).isTrue();
-            });
+        .run(context -> {
+          assertThat(context).hasSingleBean(IntegrityMonitor.class);
+          assertThat(context.getBean(IntegrityMonitor.class).isRunning()).isTrue();
+        });
   }
 
   /**
@@ -293,13 +286,12 @@ class JdbcCharterAutoConfigurationTest {
             "occlude.roots.current=r1",
             "occlude.roots.secrets.r1=" + base64(32))
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
-                    .hasStackTraceContaining(DataKeyProvider.class.getName()));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .hasRootCauseInstanceOf(NoSuchBeanDefinitionException.class)
+                .hasStackTraceContaining(DataKeyProvider.class.getName()));
   }
 
   /**
@@ -319,13 +311,12 @@ class JdbcCharterAutoConfigurationTest {
             "occlude.keys.current=k1",
             "occlude.keys.keks.k1=" + base64(32))
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .rootCause()
-                    .hasMessageContaining("occlude.roots.current"));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .rootCause()
+                .hasMessageContaining("occlude.roots.current"));
   }
 
   @Test
@@ -334,13 +325,12 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withPropertyValues("occlude.roots.current=r2")
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .rootCause()
-                    .hasMessageContaining("no secret by that name"));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .rootCause()
+                .hasMessageContaining("no secret by that name"));
   }
 
   /**
@@ -352,12 +342,11 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withPropertyValues("occlude.keys.keks.k1=not base64!")
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .hasStackTraceContaining("key 'k1' is not valid base64"));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .hasStackTraceContaining("key 'k1' is not valid base64"));
   }
 
   /** A root is only as strong as its secret, so a short one stops the application starting. */
@@ -367,12 +356,11 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withPropertyValues("occlude.roots.secrets.r1=" + base64(16))
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .hasStackTraceContaining("the root 'r1' needs a secret of at least 32 bytes"));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .hasStackTraceContaining("the root 'r1' needs a secret of at least 32 bytes"));
   }
 
   @Test
@@ -381,13 +369,12 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withPropertyValues("occlude.roots.mac=HMAC_MD5")
         .withUserConfiguration(AnApplication.class)
-        .run(
-            context ->
-                assertThat(context)
-                    .hasFailed()
-                    .getFailure()
-                    .rootCause()
-                    .hasMessageContaining("HMAC_SHA512"));
+        .run(context ->
+            assertThat(context)
+                .hasFailed()
+                .getFailure()
+                .rootCause()
+                .hasMessageContaining("HMAC_SHA512"));
   }
 
   /** A KMS replaces the configured keys entirely, and nothing here second-guesses it. */
@@ -400,11 +387,10 @@ class JdbcCharterAutoConfigurationTest {
     runner
         .withUserConfiguration(AnApplication.class)
         .withBean(DataKeyProvider.class, () -> kms)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context.getBean(DataKeyProvider.class)).isSameAs(kms);
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context.getBean(DataKeyProvider.class)).isSameAs(kms);
+        });
   }
 
   /** An application that brought its own storage keeps it, and this module stays out of the way. */
@@ -413,13 +399,12 @@ class JdbcCharterAutoConfigurationTest {
   void leaves_application_storage_alone() {
     runner
         .withUserConfiguration(AnApplication.class, OwnStorage.class)
-        .run(
-            context -> {
-              assertThat(context).hasNotFailed();
-              assertThat(context).hasSingleBean(Storage.class);
-              assertThat(context).doesNotHaveBean(JdbcStorage.class);
-              assertThat(context).doesNotHaveBean(StorageIntegrity.class);
-            });
+        .run(context -> {
+          assertThat(context).hasNotFailed();
+          assertThat(context).hasSingleBean(Storage.class);
+          assertThat(context).doesNotHaveBean(JdbcStorage.class);
+          assertThat(context).doesNotHaveBean(StorageIntegrity.class);
+        });
   }
 
   /** Registered the way the auto-configuration recommends: by name, and hidden from type. */
