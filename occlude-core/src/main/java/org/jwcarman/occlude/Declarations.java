@@ -102,14 +102,14 @@ final class Declarations {
   private void recording(OccludedType<?>... declared) {
     for (OccludedType<?> type : declared) {
       OccludedType<?> existing = types.get(type.name());
-      if (existing != null && !existing.type().getType().equals(type.type().getType())) {
+      if (existing != null && !existing.type().type().equals(type.type().type())) {
         throw new IllegalStateException(
             ("two types both want the name '%s': %s and %s. A stored name has to identify one"
                     + " type, or a reader gets handed the wrong one. Name one of them explicitly.")
                 .formatted(
                     type.name(),
-                    existing.type().getType().getTypeName(),
-                    type.type().getType().getTypeName()));
+                    existing.type().type().getTypeName(),
+                    type.type().type().getTypeName()));
       }
       types.put(type.name(), type);
     }

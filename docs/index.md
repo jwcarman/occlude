@@ -9,7 +9,7 @@
 
 <p class="jw-hero__tagline">Opaque references to sensitive values, for Java.</p>
 
-Java 25 · Spring Boot 4.1 · PostgreSQL
+Java 25 · Spring Boot 4.2 · PostgreSQL
 
 <p class="jw-hero__actions">
   <a class="md-button md-button--primary" href="guides/getting-started/">Get started</a>

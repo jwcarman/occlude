@@ -55,32 +55,6 @@
 
   <dependencyManagement>
     <dependencies>
-      <!-- Ahead of what Boot 4.1.2 manages (11.0.27), which has CVE-2026-118028, a critical flaw
-           in RewriteValve that 11.0.29 fixes. This module is the only one here that serves HTTP, so
-           no published artifact is exposed. A security library shipping a demo on a
-           known-vulnerable server is still its own argument. Remove when Boot catches up.
-
-           Declared rather than left to Boot's tomcat.version property: an imported BOM resolves
-           its own properties, so overriding it would be silently inert now that this module
-           imports spring-boot-dependencies instead of inheriting it. The version comes from
-           occlude-parent's own tomcat.version, one line to bump. First declaration wins in
-           dependencyManagement, which is why these sit above the import. -->
-      <dependency>
-        <groupId>org.apache.tomcat.embed</groupId>
-        <artifactId>tomcat-embed-core</artifactId>
-        <version>${tomcat.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.tomcat.embed</groupId>
-        <artifactId>tomcat-embed-el</artifactId>
-        <version>${tomcat.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.tomcat.embed</groupId>
-        <artifactId>tomcat-embed-websocket</artifactId>
-        <version>${tomcat.version}</version>
-      </dependency>
-
       <dependency>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-dependencies</artifactId>
@@ -154,17 +128,11 @@
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
-    <!-- Boot 4 moved TestRestTemplate into its own module, which needs RestTemplateBuilder from
-         another. Tests use Testcontainers rather than the compose file: a test should bring its
+    <!-- RestTestClient is configured by its own module. Tests use Testcontainers rather than the compose file: a test should bring its
          own database rather than expect one to be running. -->
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-resttestclient</artifactId>
-      <scope>test</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.springframework.boot</groupId>
-      <artifactId>spring-boot-restclient</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>

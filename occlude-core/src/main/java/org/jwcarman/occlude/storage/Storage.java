@@ -21,7 +21,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.function.Function;
-import org.jwcarman.codec.TypeRef;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * Where a store keeps things.

@@ -23,7 +23,6 @@ import java.util.Optional;
 import java.util.function.Function;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-import org.jwcarman.codec.TypeRef;
 import org.jwcarman.occlude.lattice.Axis;
 import org.jwcarman.occlude.lattice.Ceiling;
 import org.jwcarman.occlude.lattice.Constraint;
@@ -35,6 +34,7 @@ import org.jwcarman.occlude.storage.StorageIntegrityException;
 import org.jwcarman.occlude.storage.StorageUnreadableException;
 import org.jwcarman.occlude.storage.StoredMetadata;
 import org.jwcarman.occlude.storage.StoredValue;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * A store that found what it holds is not what it signed.

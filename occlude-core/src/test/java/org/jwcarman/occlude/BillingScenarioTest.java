@@ -26,7 +26,6 @@ import java.util.function.Function;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
-import org.jwcarman.codec.TypeRef;
 import org.jwcarman.occlude.lattice.Axis;
 import org.jwcarman.occlude.lattice.Ceiling;
 import org.jwcarman.occlude.lattice.Constraint;
@@ -37,6 +36,7 @@ import org.jwcarman.occlude.storage.MemoryStorage;
 import org.jwcarman.occlude.storage.Storage;
 import org.jwcarman.occlude.storage.StoredMetadata;
 import org.jwcarman.occlude.storage.StoredValue;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * A multi-tenant SaaS billing system, written the way an application would write it.

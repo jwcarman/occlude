@@ -64,19 +64,6 @@
         <artifactId>occlude-spring-boot-starter</artifactId>
         <version>${project.version}</version>
       </dependency>
-      <!-- The one exception to the rule above. codec-jackson brings Jackson 3.1.5, and
-           jackson-databind below 3.1.6 has CVE-2026-68497, CVE-2026-83557 and CVE-2026-19032.
-           Spring Boot 4.1.2 manages a fixed version, but an application without Boot's BOM gets
-           codec's. So the BOM pins a fixed version, and an application can still override it. Drop
-           this once codec brings a fixed version. The version is written out, not a property,
-           because the published BOM has no properties to resolve one from. -->
-      <dependency>
-        <groupId>tools.jackson</groupId>
-        <artifactId>jackson-bom</artifactId>
-        <version>3.1.7</version>
-        <type>pom</type>
-        <scope>import</scope>
-      </dependency>
     </dependencies>
   </dependencyManagement>
 

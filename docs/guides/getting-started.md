@@ -21,8 +21,9 @@ Import the BOM once, and every Occlude module agrees on a version:
 </dependencyManagement>
 ```
 
-The BOM also pins Jackson 3 to 3.1.7, which fixes three CVEs in `jackson-databind` below 3.1.6. Spring
-Boot 4.1.1 manages 3.1.5. Maven uses the first imported BOM that manages an artifact. Thus, put
+Release 0.2.0 of the BOM also pins Jackson 3 to 3.1.7, which fixes three CVEs in `jackson-databind`
+below 3.1.6. Spring Boot 4.1.1 manages 3.1.5. Later releases of the BOM do not pin Jackson, because
+codec 0.12.0 and Spring Boot 4.2.1 bring a fixed version. Maven uses the first imported BOM that manages an artifact. Thus, put
 `occlude-bom` before `spring-boot-dependencies`. If you put it after, Boot's 3.1.5 wins.
 
 | Your build | Jackson that you get |
@@ -136,7 +137,8 @@ yourself, as above, for anything that should outlive a refactor. `OccludedType.o
 derives one from the class instead — `@OccludedName` if it has one, otherwise the kebab-cased
 simple name — which drops any enclosing type, so two nested `Invoice` records collide and are
 refused at startup. A container needs a name and a `TypeRef`:
-`OccludedType.of("cards", TypeRef.listOf(TypeRef.of(Card.class)))`.
+`OccludedType.of("cards", TypeRef.listOf(TypeRef.of(Card.class)))`. `TypeRef` is in
+`org.jwcarman.specular`. In releases 0.1.0 and 0.2.0 it is in `org.jwcarman.codec`.
 
 Erasing a value and reading its label are portals too, each declared with what decides it:
 

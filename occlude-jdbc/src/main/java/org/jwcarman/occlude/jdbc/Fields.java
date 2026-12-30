@@ -33,7 +33,6 @@ import org.jwcarman.codec.Codec;
 import org.jwcarman.codec.CodecException;
 import org.jwcarman.codec.CodecFactory;
 import org.jwcarman.codec.TransientCodecException;
-import org.jwcarman.codec.TypeRef;
 import org.jwcarman.codec.versioned.VersionedFormatException;
 import org.jwcarman.occlude.lattice.Axes;
 import org.jwcarman.occlude.lattice.Label;
@@ -41,6 +40,7 @@ import org.jwcarman.occlude.storage.Lineage;
 import org.jwcarman.occlude.storage.StorageIntegrityException;
 import org.jwcarman.occlude.storage.StorageUnreadableException;
 import org.jwcarman.occlude.storage.StoredMetadata;
+import org.jwcarman.specular.TypeRef;
 
 /**
  * What a stored field becomes on its way to disk and back: serialised, encrypted, and on the way
@@ -116,7 +116,7 @@ final class Fields {
   <T> Codec<T> serialiserFor(TypeRef<T> type) {
     return byType
         .computeIfAbsent(
-            type.getType().getTypeName(),
+            type.type().getTypeName(),
             name -> new Serialiser<>(type.rawClass(), codecs.create(type)))
         .as(type.rawClass());
   }

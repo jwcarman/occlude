@@ -32,14 +32,14 @@
   <description>Handles, lattices, derivations, sinks and the gate. Depends on nothing.
     </description>
 
-  <!-- One dependency, and a deliberate one. codec-core is interfaces and a type token with no
-       runtime dependencies of its own; TypeRef is what lets a handle say List<Card> rather than
-       whatever concrete class happened to arrive. A dependency added here is a decision, not a
+  <!-- One dependency, and a deliberate one. specular is a type token with no runtime dependencies of
+       its own; TypeRef is what lets a handle say List<Card> rather than whatever concrete class
+       happened to arrive. A dependency added here is a decision, not a
        convenience. -->
   <dependencies>
     <dependency>
-      <groupId>org.jwcarman.codec</groupId>
-      <artifactId>codec-core</artifactId>
+      <groupId>org.jwcarman</groupId>
+      <artifactId>specular</artifactId>
     </dependency>
   </dependencies>
 </project>
