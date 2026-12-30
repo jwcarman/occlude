@@ -30,24 +30,27 @@ exclude_docs: |
 
 theme:
   name: material
-  font:
-    text: IBM Plex Sans
-    code: IBM Plex Mono
+  # The header is ink in both colour schemes, so it takes the dark small mark.
+  logo: assets/logo/eclipse-small-dark.svg
+  favicon: assets/logo/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+  font:
+    text: Source Sans 3
+    code: JetBrains Mono
   features:
     - navigation.tabs
     - navigation.top
@@ -98,6 +101,10 @@ plugins:
           - guides/reviewing.md: reviewing a charter with manifest()
           - guides/testing.md: testing declarations, Spring wiring and a real store
           - limits.md: what Occlude does not do
+
+extra_css:
+  - stylesheets/jwcarman.css
+  - stylesheets/occlude.css
 
 nav:
   - Home: index.md
