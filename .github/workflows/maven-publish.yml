@@ -1,49 +1,38 @@
-name: Publish package to the Maven Central Repository
+#
+# Copyright © 2026 James Carman
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+
+name: Publish to Maven Central
+
 on:
   release:
-    types: [created]
+    types:
+      - created
 
 permissions:
   contents: read
 
 jobs:
+  # Validates the tag, refuses a tag not on main, deploys signed artifacts with SBOMs, and
+  # attaches SLSA build provenance to the release. Secrets come from oss-secrets.
   publish:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Set up Maven Central Repository
-        uses: actions/setup-java@v6
-        with:
-          java-version: '25'
-          distribution: 'liberica'
-          server-id: central
-          server-username: MAVEN_USERNAME
-          server-password: MAVEN_PASSWORD
-          gpg-private-key: ${{ secrets.GPG_SIGNING_KEY }}
-          gpg-passphrase: MAVEN_GPG_PASSPHRASE
-
-      # processAllModules, though occlude-bom does inherit from occlude-parent in source and is
-      # flattened only when published: versions:set walks the modules inheritance reaches, and a
-      # module it missed would keep its -SNAPSHOT version, route to the snapshot repository, and
-      # have the whole deployment refused -- how nessy's first release failed. It costs nothing.
-      #
-      # The tag arrives through the environment rather than being interpolated into the script.
-      # A release name is chosen by whoever cuts the release, and a value spliced straight into a
-      # shell command is a command anyone able to cut one gets to run on this job -- which holds
-      # the signing key and the Central token.
-      - name: Set version
-        env:
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
-        run: >-
-          ./mvnw versions:set
-          -DnewVersion="$RELEASE_TAG"
-          -DprocessAllModules=true
-          -DgenerateBackupPoms=false
-
-      - name: Publish package
-        run: ./mvnw -P release --batch-mode deploy -DskipTests
-        env:
-          MAVEN_USERNAME: ${{ secrets.CENTRAL_TOKEN_USERNAME }}
-          MAVEN_PASSWORD: ${{ secrets.CENTRAL_TOKEN_PASSWORD }}
-          MAVEN_GPG_PASSPHRASE: ${{ secrets.GPG_SIGNING_KEY_PASSWORD }}
+    uses: jwcarman/.github/.github/workflows/maven-publish.yml@7ccc1f56e4b41b4fc8e5a88e4cc1168005570dcb # 1.5.1
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      tag: ${{ github.event.release.tag_name }}
+    secrets: inherit
