@@ -8,8 +8,8 @@ classPath:
 - {name: org.jwcarman.occlude.Bindings, hash: 2918588643, hierarchicalHash: adf620e3}
 - {name: org.jwcarman.occlude.Bindings$Store, hash: 4108695646, hierarchicalHash: 1a2dbd941}
 - {name: org.jwcarman.occlude.Charter, hash: 933593633, hierarchicalHash: 37a58221}
-- {name: org.jwcarman.occlude.Declarations, hash: 3061031666, hierarchicalHash: b673a2f2}
-- {name: org.jwcarman.occlude.DefaultCharter, hash: 771543830, hierarchicalHash: 2dfcd316}
+- {name: org.jwcarman.occlude.Declarations, hash: 2778047130, hierarchicalHash: a595a29a}
+- {name: org.jwcarman.occlude.DefaultCharter, hash: 841733598, hierarchicalHash: 322bd5de}
 - {name: org.jwcarman.occlude.Derivation, hash: 2338354896, hierarchicalHash: 8b6076d0}
 - {name: org.jwcarman.occlude.DerivationConfig, hash: 2052741443, hierarchicalHash: 7a5a5943}
 - {name: org.jwcarman.occlude.DerivationPortal, hash: 681321865, hierarchicalHash: 289c2589}
@@ -19,11 +19,11 @@ classPath:
 - {name: org.jwcarman.occlude.Derived$Made, hash: 980601503, hierarchicalHash: d8a4a97e}
 - {name: org.jwcarman.occlude.Derived$Reason, hash: 1570788014, hierarchicalHash: fbd2318d}
 - {name: org.jwcarman.occlude.Derived$Refused, hash: 3301236190, hierarchicalHash: 162f6bcbd}
-- {name: org.jwcarman.occlude.Deriving, hash: 2697435496, hierarchicalHash: a0c79968}
-- {name: org.jwcarman.occlude.Deriving$Produced, hash: 1146961432, hierarchicalHash: e524d780}
-- {name: org.jwcarman.occlude.Deriving$Read, hash: 1788100241, hierarchicalHash: 10b5bd7f9}
-- {name: org.jwcarman.occlude.Deriving$Relabelled, hash: 432788043, hierarchicalHash: ba936bb3}
-- {name: org.jwcarman.occlude.Deriving$Vetted, hash: 4267461347, hierarchicalHash: 19f23e44b}
+- {name: org.jwcarman.occlude.Deriving, hash: 2434374704, hierarchicalHash: 91199c30}
+- {name: org.jwcarman.occlude.Deriving$Produced, hash: 1146961432, hierarchicalHash: d576da48}
+- {name: org.jwcarman.occlude.Deriving$Read, hash: 1788100241, hierarchicalHash: fbaddac1}
+- {name: org.jwcarman.occlude.Deriving$Relabelled, hash: 432788043, hierarchicalHash: aae56e7b}
+- {name: org.jwcarman.occlude.Deriving$Vetted, hash: 1245794063, hierarchicalHash: db5aeb3f}
 - {name: org.jwcarman.occlude.Erased, hash: 4225790776, hierarchicalHash: fbe07338}
 - {name: org.jwcarman.occlude.Erased$Reason, hash: 3177451798, hierarchicalHash: 1b944844e}
 - {name: org.jwcarman.occlude.Erased$Refused, hash: 3368676871, hierarchicalHash: 1c4aa613f}
@@ -49,7 +49,7 @@ classPath:
 - {name: org.jwcarman.occlude.Occlude, hash: 187653191, hierarchicalHash: b2f5c47}
 - {name: org.jwcarman.occlude.Occluded, hash: 447082554, hierarchicalHash: 1aa5f03a}
 - {name: org.jwcarman.occlude.OccludedName, hash: 3997268457, hierarchicalHash: ee4179e9}
-- {name: org.jwcarman.occlude.OccludedType, hash: 537777265, hierarchicalHash: 200dd471}
+- {name: org.jwcarman.occlude.OccludedType, hash: 2023219801, hierarchicalHash: '7897e259'}
 - {name: org.jwcarman.occlude.Occluding, hash: 533306197, hierarchicalHash: 1fc99b55}
 - {name: org.jwcarman.occlude.Operations, hash: 1449420826, hierarchicalHash: 5664681a}
 - {name: org.jwcarman.occlude.Operations$Bound, hash: 377926240, hierarchicalHash: 6ceb1a7a}
@@ -59,7 +59,7 @@ classPath:
 - {name: org.jwcarman.occlude.QueryConfig, hash: 19037547, hierarchicalHash: 1227d6b}
 - {name: org.jwcarman.occlude.QueryPortal, hash: 657266203, hierarchicalHash: 272d161b}
 - {name: org.jwcarman.occlude.QuerySpec, hash: 1583956196, hierarchicalHash: 5e6940e4}
-- {name: org.jwcarman.occlude.Querying, hash: 1068299234, hierarchicalHash: 3facf3e2}
+- {name: org.jwcarman.occlude.Querying, hash: 860157610, hierarchicalHash: 3344f6aa}
 - {name: org.jwcarman.occlude.RefusalEvent, hash: 4117227409, hierarchicalHash: f567e791}
 - {name: org.jwcarman.occlude.RefusalListener, hash: 1934237436, hierarchicalHash: 734a1efc}
 - {name: org.jwcarman.occlude.RefusalReason, hash: 3011956674, hierarchicalHash: b386cfc2}
@@ -70,7 +70,7 @@ classPath:
 - {name: org.jwcarman.occlude.Revealed$Allowed, hash: 87527222, hierarchicalHash: 7a373fba}
 - {name: org.jwcarman.occlude.Revealed$Denied, hash: 1798561757, hierarchicalHash: e0339061}
 - {name: org.jwcarman.occlude.Revealed$Reason, hash: 1036460323, hierarchicalHash: b2c6d1a7}
-- {name: org.jwcarman.occlude.Revealing, hash: 3566874404, hierarchicalHash: d49a2f24}
+- {name: org.jwcarman.occlude.Revealing, hash: 3927585260, hierarchicalHash: ea1a31ec}
 - {name: org.jwcarman.occlude.Sink, hash: 2837079593, hierarchicalHash: a91a6629}
 - {name: org.jwcarman.occlude.SinkPortal, hash: 555343693, hierarchicalHash: 2119df4d}
 - {name: org.jwcarman.occlude.SinkSpec, hash: 2270515255, hierarchicalHash: '87555037'}
@@ -84,24 +84,24 @@ classPath:
 - {name: org.jwcarman.occlude.jdbc.AuditTrailTest, hash: 4132132353, hierarchicalHash: f64b5601}
 - {name: org.jwcarman.occlude.jdbc.AuditTrailTest$1, hash: 536409828, hierarchicalHash: 151f93117}
 - {name: org.jwcarman.occlude.jdbc.Columns, hash: 710193100, hierarchicalHash: 2a54afcc}
-- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest, hash: 499828099, hierarchicalHash: 1dcac583}
-- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest$1, hash: 3501811785, hierarchicalHash: ee842dcc}
-- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest$Note, hash: 1415870584, hierarchicalHash: 722f3dfb}
-- {name: org.jwcarman.occlude.jdbc.Fields, hash: 674159639, hierarchicalHash: 282edc17}
-- {name: org.jwcarman.occlude.jdbc.Fields$Line, hash: 2005943715, hierarchicalHash: 9fbf21ba}
-- {name: org.jwcarman.occlude.jdbc.Fields$Serialiser, hash: 3925285134, hierarchicalHash: 11225f525}
+- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest, hash: 3356347511, hierarchicalHash: c80dcc77}
+- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest$1, hash: 3501811785, hierarchicalHash: 198c734c0}
+- {name: org.jwcarman.occlude.jdbc.CryptoAgilityTest$Note, hash: 1415870584, hierarchicalHash: 11c7244ef}
+- {name: org.jwcarman.occlude.jdbc.Fields, hash: 2294344406, hierarchicalHash: 88c0ead6}
+- {name: org.jwcarman.occlude.jdbc.Fields$Line, hash: 2005943715, hierarchicalHash: '100513079'}
+- {name: org.jwcarman.occlude.jdbc.Fields$Serialiser, hash: 3925285134, hierarchicalHash: 172b803e4}
 - {name: org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, hash: 77643464, hierarchicalHash: 4a0bec8}
 - {name: org.jwcarman.occlude.jdbc.IntegrityAtScaleTest$Asked, hash: 3700823000, hierarchicalHash: e136d2a0}
 - {name: org.jwcarman.occlude.jdbc.IntegrityAtScaleTest$Note, hash: 4170612672, hierarchicalHash: fd373e88}
 - {name: org.jwcarman.occlude.jdbc.IntegrityReport, hash: 1414093224, hierarchicalHash: 544959a8}
 - {name: org.jwcarman.occlude.jdbc.IntegrityReportTest, hash: 3389292505, hierarchicalHash: ca047fd9}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest, hash: 659068945, hierarchicalHash: '27489811'}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$1, hash: 3570950210, hierarchicalHash: fc20f853}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Card, hash: 449873622, hierarchicalHash: 42191ee7}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$DataClass, hash: 4107683248, hierarchicalHash: 11c1eddc1}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Integrity, hash: 3984277823, hierarchicalHash: 114c3d950}
-- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Last4, hash: 1179087741, hierarchicalHash: 6d900b8e}
-- {name: org.jwcarman.occlude.jdbc.JdbcStorage, hash: 2259619389, hierarchicalHash: 86af0e3d}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest, hash: 956279333, hierarchicalHash: 38ffaa25}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$1, hash: 3570950210, hierarchicalHash: 10dd80a67}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Card, hash: 449873622, hierarchicalHash: 53d030fb}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$DataClass, hash: 4107683248, hierarchicalHash: 12dd5efd5}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Integrity, hash: 3984277823, hierarchicalHash: 1267aeb64}
+- {name: org.jwcarman.occlude.jdbc.JdbcCharterTest$Last4, hash: 1179087741, hierarchicalHash: 7f471da2}
+- {name: org.jwcarman.occlude.jdbc.JdbcStorage, hash: 2225675301, hierarchicalHash: 84a91c25}
 - {name: org.jwcarman.occlude.jdbc.JdbcStorageConfig, hash: 2163846591, hierarchicalHash: 80f9adbf}
 - {name: org.jwcarman.occlude.jdbc.JdbcStorageWhiteboxTest, hash: 3651851822, hierarchicalHash: d9aad62e}
 - {name: org.jwcarman.occlude.jdbc.JdbcStorageWhiteboxTest$1, hash: 2142568639, hierarchicalHash: 1595fd6ed}
@@ -129,12 +129,13 @@ classPath:
 - {name: org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest, hash: 4119715762, hierarchicalHash: f58ddfb2}
 - {name: org.jwcarman.occlude.jdbc.StorageIntegrity, hash: 1836018852, hierarchicalHash: 6d6f6ca4}
 - {name: org.jwcarman.occlude.jdbc.StoragePipelineTest, hash: 2992374413, hierarchicalHash: b25c028d}
+- {name: org.jwcarman.occlude.jdbc.StoredFormatTest, hash: 1173178245, hierarchicalHash: 45ed4785}
 - {name: org.jwcarman.occlude.jdbc.Sweep, hash: 2818131827, hierarchicalHash: a7f94773}
-- {name: org.jwcarman.occlude.jdbc.TamperingTest, hash: 811929644, hierarchicalHash: 3065102c}
-- {name: org.jwcarman.occlude.jdbc.TamperingTest$Memo, hash: 3714280576, hierarchicalHash: 10dc87cac}
-- {name: org.jwcarman.occlude.jdbc.TamperingTest$Note, hash: 2823318694, hierarchicalHash: d8ad7cd2}
-- {name: org.jwcarman.occlude.jdbc.TenantKeysTest, hash: 506466193, hierarchicalHash: 1e300f91}
-- {name: org.jwcarman.occlude.jdbc.TenantKeysTest$Sensitivity, hash: 2031502657, hierarchicalHash: 974654d2}
+- {name: org.jwcarman.occlude.jdbc.TamperingTest, hash: 1429346792, hierarchicalHash: '553219e8'}
+- {name: org.jwcarman.occlude.jdbc.TamperingTest$Memo, hash: 3714280576, hierarchicalHash: '132958668'}
+- {name: org.jwcarman.occlude.jdbc.TamperingTest$Note, hash: 2823318694, hierarchicalHash: fd7a868e}
+- {name: org.jwcarman.occlude.jdbc.TenantKeysTest, hash: 660346501, hierarchicalHash: 275c1685}
+- {name: org.jwcarman.occlude.jdbc.TenantKeysTest$Sensitivity, hash: 2031502657, hierarchicalHash: a0725bc6}
 - {name: org.jwcarman.occlude.jdbc.TestKeys, hash: 725067040, hierarchicalHash: 2b37a520}
 - {name: org.jwcarman.occlude.jdbc.TrailHead, hash: 1381858234, hierarchicalHash: 525d7bba}
 - {name: org.jwcarman.occlude.jdbc.TrailHeadTest, hash: 1438976817, hierarchicalHash: 55c50b31}
@@ -170,7 +171,7 @@ classPath:
   hierarchicalHash: 87fa18be}
 - {name: org.jwcarman.occlude.observation.OccludeFailure, hash: 2075241961, hierarchicalHash: 7bb1ade9}
 - {name: org.jwcarman.occlude.observation.OccludeObservationContext, hash: 993878035,
-  hierarchicalHash: 3ec4ecf2}
+  hierarchicalHash: 8f60ec8f}
 - {name: org.jwcarman.occlude.observation.OccludeObservationContext$Outcome, hash: 727036744,
   hierarchicalHash: 6693135b}
 - {name: org.jwcarman.occlude.observation.OccludeObservationConvention, hash: 341254284,
@@ -187,8 +188,8 @@ classPath:
 - {name: org.jwcarman.occlude.storage.AuditRecord$Operation, hash: 3170590422, hierarchicalHash: db29674b}
 - {name: org.jwcarman.occlude.storage.AuditRecord$Outcome, hash: 2431661771, hierarchicalHash: af1e3f40}
 - {name: org.jwcarman.occlude.storage.Lineage, hash: 3865549350, hierarchicalHash: e6679a26}
-- {name: org.jwcarman.occlude.storage.MemoryStorage, hash: 1375158076, hierarchicalHash: 51f73f3c}
-- {name: org.jwcarman.occlude.storage.Storage, hash: 402554029, hierarchicalHash: 17fe7cad}
+- {name: org.jwcarman.occlude.storage.MemoryStorage, hash: 862144760, hierarchicalHash: 336348f8}
+- {name: org.jwcarman.occlude.storage.Storage, hash: 2805106281, hierarchicalHash: a7328669}
 - {name: org.jwcarman.occlude.storage.StorageIntegrityException, hash: 760514002, hierarchicalHash: 2d5485d2}
 - {name: org.jwcarman.occlude.storage.StorageUnreadableException, hash: 2124126453,
   hierarchicalHash: 7e9b98f5}
@@ -342,7 +343,9 @@ files:
       methodDesc: (Ljava/util/Map;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -353,21 +356,27 @@ files:
       methodDesc: ([B)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [8]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.AuditTrailTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.AuditTrailTest]/[method:says_what_happened_to_a_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.AuditTrailTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 98
       method: text
       methodDesc: ([B)Ljava/lang/String;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [8]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.AuditTrailTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.AuditTrailTest]/[method:says_what_happened_to_a_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.AuditTrailTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 103
       method: encrypt
       methodDesc: ([B)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -375,10 +384,12 @@ files:
         org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 108
       method: serialised
-      methodDesc: (Lorg/jwcarman/codec/TypeRef;Ljava/lang/Object;)[B
+      methodDesc: (Lorg/jwcarman/specular/TypeRef;Ljava/lang/Object;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -386,10 +397,12 @@ files:
         org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 112
       method: serialisedAs
-      methodDesc: (Lorg/jwcarman/codec/TypeRef;Ljava/lang/Object;)[B
+      methodDesc: (Lorg/jwcarman/specular/TypeRef;Ljava/lang/Object;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [11]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -397,10 +410,12 @@ files:
         org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 117
       method: serialiserFor
-      methodDesc: (Lorg/jwcarman/codec/TypeRef;)Lorg/jwcarman/codec/Codec;
+      methodDesc: (Lorg/jwcarman/specular/TypeRef;)Lorg/jwcarman/codec/Codec;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [24]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -408,10 +423,12 @@ files:
         org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 120
       method: lambda$serialiserFor$0
-      methodDesc: (Lorg/jwcarman/codec/TypeRef;Ljava/lang/String;)Lorg/jwcarman/occlude/jdbc/Fields$Serialiser;
+      methodDesc: (Lorg/jwcarman/specular/TypeRef;Ljava/lang/String;)Lorg/jwcarman/occlude/jdbc/Fields$Serialiser;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [12]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -432,7 +449,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;Ljava/util/List;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [44]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_value_given_a_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -442,7 +461,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;Ljava/util/List;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [48]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:survives_a_restart()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -452,7 +473,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [40]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:refuses_a_ciphertext_copied_from_another_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -462,7 +485,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [44]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -472,7 +497,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;Ljava/lang/String;Ljava/util/List;[B[B)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [23]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -492,7 +519,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;Ljava/lang/String;Ljava/util/List;[B[B)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [36]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_value_given_a_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -512,7 +541,9 @@ files:
       methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/jdbc/MacAlgorithm;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;[B)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [12]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -522,7 +553,9 @@ files:
       methodDesc: ([B)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [4]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -555,7 +588,9 @@ files:
       methodDesc: ([BLjava/lang/String;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [8]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:survives_a_restart()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -565,7 +600,9 @@ files:
       methodDesc: (Lorg/jwcarman/codec/Codec;[BLjava/lang/String;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [8]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -575,7 +612,9 @@ files:
       methodDesc: ([BLorg/jwcarman/occlude/lattice/Label;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [9]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -586,7 +625,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/codec/Codec;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -606,7 +647,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/codec/Codec;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [26]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -616,7 +659,9 @@ files:
       methodDesc: ([BLjava/lang/String;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [4]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_what_it_cannot_read_as_unreadable()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -625,7 +670,9 @@ files:
       methodDesc: ([BLjava/lang/String;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [4]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:finds_swapped_lines()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -643,7 +690,9 @@ files:
       methodDesc: (Ljava/util/function/Supplier;[B)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
       indexes: [9]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -653,7 +702,9 @@ files:
       methodDesc: (Ljava/util/function/Supplier;[B)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
       indexes: [9]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_value_given_a_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -663,14 +714,18 @@ files:
       methodDesc: (Ljava/util/function/Supplier;[B)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
       indexes: [17]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_a_line_with_a_rewritten_root()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 266
       method: parentsIn
       methodDesc: (Ljava/sql/ResultSet;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [10]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:reports_a_value_whose_root_is_unknown()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -680,7 +735,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [10]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_value_given_a_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -690,7 +747,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [29]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_value_given_a_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -699,63 +758,79 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [16]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 294
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [16]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_an_erasure_widened_by_a_forged_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 298
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [44]
-      status: TIMED_OUT
+      status: SURVIVED
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 298
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [44]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 310
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [99]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 310
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [99]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_an_erasure_reaching_an_unverifiable_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 311
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [109]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_an_erasure_widened_by_a_forged_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 311
       method: requireSigned
       methodDesc: (Ljava/sql/ResultSet;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [109]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 356
       method: lineOf
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/occlude/jdbc/Fields$Line;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [64]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:finds_swapped_lines()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -773,7 +848,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/occlude/jdbc/Fields$Line;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [82]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_a_line_with_a_rewritten_root()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -782,7 +859,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/occlude/jdbc/Fields$Line;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [82]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:finds_swapped_lines()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -791,7 +870,9 @@ files:
       methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/jdbc/MacAlgorithm;[BLjava/time/Instant;[B[B[B)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [13]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:finds_swapped_lines()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -809,7 +890,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/occlude/storage/StoredMetadata;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [22]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:survives_a_restart()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -829,7 +912,9 @@ files:
       methodDesc: (Ljava/sql/ResultSet;)Lorg/jwcarman/occlude/storage/StoredMetadata;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [43]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:survives_a_restart()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -1118,7 +1203,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/lang/String;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_of_an_unknown_value_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1129,7 +1216,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/lang/String;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [15]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_of_an_unknown_value_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1151,7 +1240,9 @@ files:
       methodDesc: (Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [12]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest]/[method:refuses_a_transaction_that_has_written()]
+      killingTestClass: org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1162,7 +1253,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/StoredValue;Ljava/lang/String;Lorg/jwcarman/occlude/storage/AuditRecord;Ljava/sql/Connection;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:deriving_while_erasing_leaves_nothing_behind()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1173,7 +1266,7 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/StoredValue;Ljava/lang/String;Lorg/jwcarman/occlude/storage/AuditRecord;Ljava/sql/Connection;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [7]
-      status: TIMED_OUT
+      status: SURVIVED
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1193,7 +1286,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/StoredValue;Ljava/lang/String;Lorg/jwcarman/occlude/storage/AuditRecord;Ljava/sql/Connection;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [19]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1215,7 +1310,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/StoredValue;Ljava/lang/String;Lorg/jwcarman/occlude/storage/AuditRecord;Ljava/sql/Connection;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [33]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_a_line_naming_no_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1226,7 +1323,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [16]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:cannot_write_when_the_database_is_unreachable()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest]
@@ -1235,7 +1334,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/AuditRecord;Ljava/sql/Connection;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:keeps_the_original_failure_when_rollback_also_fails()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest]
@@ -1244,7 +1345,9 @@ files:
       methodDesc: (Ljava/lang/String;)[B
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:records_why_without_disclosing_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 251
@@ -1263,7 +1366,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [104]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1274,7 +1379,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [112]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1285,7 +1392,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [119]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1296,7 +1405,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [129]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1307,7 +1418,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [137]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1318,7 +1431,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [147]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1329,7 +1444,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [156]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1340,7 +1457,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [165]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1351,7 +1470,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [171]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1362,7 +1483,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [177]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1373,7 +1496,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [185]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1384,7 +1509,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [194]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1395,7 +1522,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [200]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1406,7 +1535,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/AuditRecord;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [209]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1417,7 +1548,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [140]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1428,7 +1561,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [148]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1439,7 +1574,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [159]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1450,7 +1587,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [168]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1461,7 +1600,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [179]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1472,7 +1613,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [185]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1483,7 +1626,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [193]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1494,7 +1639,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [200]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1505,7 +1652,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [207]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1516,7 +1665,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/StoredValue;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [216]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1545,7 +1696,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Lorg/jwcarman/occlude/storage/StoredValue;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [50]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1565,7 +1718,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [17]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1576,7 +1731,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
       indexes: [27]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1587,7 +1744,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
       indexes: [27]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:keeps_a_mixture_under_the_shared_keys()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1598,7 +1757,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [36]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1607,7 +1768,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [42]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1616,7 +1779,9 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;Lorg/jwcarman/occlude/storage/Lineage;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [46]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:keeps_a_mixture_under_the_shared_keys()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1625,7 +1790,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [18]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_of_an_unknown_value_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1634,7 +1801,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [28]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:survives_a_restart()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1643,7 +1812,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [28]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_of_an_unknown_value_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1652,7 +1823,7 @@ files:
       methodDesc: (Ljava/util/List;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [5]
-      status: TIMED_OUT
+      status: SURVIVED
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1661,7 +1832,9 @@ files:
       methodDesc: (Ljava/util/List;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [5]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_for_several_ids_reports_when_the_table_is_gone()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1679,7 +1852,9 @@ files:
       methodDesc: (Ljava/util/List;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [49]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1688,7 +1863,9 @@ files:
       methodDesc: (Ljava/util/List;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [49]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1697,7 +1874,9 @@ files:
       methodDesc: (Ljava/util/List;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [113]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1706,7 +1885,7 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [5]
-      status: TIMED_OUT
+      status: SURVIVED
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1715,7 +1894,9 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [5]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:values_reports_when_the_table_is_gone()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1724,7 +1905,9 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [33]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1733,7 +1916,9 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [50]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1742,7 +1927,9 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [50]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1751,34 +1938,42 @@ files:
       methodDesc: (Ljava/util/Map;)Ljava/util/Map;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [128]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 443
       method: value
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Ljava/util/Optional;
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [18]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:value_of_an_unknown_id_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 445
       method: value
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Ljava/util/Optional;
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [28]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:stored_plainly_reads_back_what_it_wrote()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 445
       method: value
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Ljava/util/Optional;
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [28]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:value_of_an_unknown_id_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1787,7 +1982,9 @@ files:
       methodDesc: (Ljava/lang/String;)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [20]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest]/[method:works_with_auto_commit_off()]
+      killingTestClass: org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 461
@@ -1803,7 +2000,9 @@ files:
       methodDesc: (Ljava/lang/String;)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
       indexes: [54]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:erases_only_what_it_verified()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 470
@@ -1811,77 +2010,97 @@ files:
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [13]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 473
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [4]
-      status: TIMED_OUT
+      status: SURVIVED
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 479
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [22]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 481
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [33]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 481
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [33]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 482
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [39]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:refuses_an_erasure_widened_by_a_forged_parent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 493
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [133]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 495
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [144]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 495
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [144]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 503
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [239]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_a_nulled_line_and_still_finds_what_is_missing()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 505
       method: lambda$erase$0
       methodDesc: (Ljava/lang/String;Ljava/util/function/Function;Ljava/sql/Connection;)Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [247]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:erasing_a_leaf_removes_exactly_it()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 511
       method: read
@@ -1901,7 +2120,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/lang/String;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [10]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:refuses_to_be_built_without_keys()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.JdbcStorageWhiteboxTest,
@@ -1912,7 +2133,9 @@ files:
       methodDesc: (Ljava/lang/String;)Ljava/lang/String;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [39]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:metadata_of_an_unknown_value_is_absent()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -1923,14 +2146,18 @@ files:
       methodDesc: ()Lorg/jwcarman/occlude/jdbc/AuditTrail;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [5]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.AuditTrailTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.AuditTrailTest]/[method:reports_an_unreachable_database()]
+      killingTestClass: org.jwcarman.occlude.jdbc.AuditTrailTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditTrailTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 540
       method: integrity
       methodDesc: ()Lorg/jwcarman/occlude/jdbc/StorageIntegrity;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_an_unannounced_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 555
@@ -1938,7 +2165,9 @@ files:
       methodDesc: ()Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:cannot_notice_a_truncation()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1947,7 +2176,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/jdbc/TrailHead;)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:cannot_notice_a_truncation()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 569
@@ -1955,7 +2186,9 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/jdbc/TrailHead;)Z
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:cannot_notice_a_truncation()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 582
@@ -1963,7 +2196,9 @@ files:
       methodDesc: ()Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -1973,7 +2208,9 @@ files:
       methodDesc: ()Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_an_unannounced_value()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 620
@@ -1981,7 +2218,9 @@ files:
       methodDesc: ()Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:notices_a_deleted_leaf()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
@@ -1990,7 +2229,9 @@ files:
       methodDesc: ()Ljava/util/List;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:reports_a_value_whose_root_is_unknown()]
+      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.CryptoAgilityTest,
         org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.JdbcCharterTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.TamperingTest,
@@ -2008,21 +2249,27 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/jdbc/TrailHead;[Lorg/jwcarman/occlude/jdbc/TrailHead;)Lorg/jwcarman/occlude/jdbc/Resigned;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [54]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.ResigningTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.ResigningTest]/[method:resigns_when_every_anchor_holds()]
+      killingTestClass: org.jwcarman.occlude.jdbc.ResigningTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.ResigningTest]
     - line: 707
       method: resignWithoutAnchors
       methodDesc: ()Lorg/jwcarman/occlude/jdbc/Resigned;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [7]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.ResigningTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.ResigningTest]/[method:resigns_an_empty_store()]
+      killingTestClass: org.jwcarman.occlude.jdbc.ResigningTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.ResigningTest]
     - line: 725
       method: sweep
       methodDesc: ()Lorg/jwcarman/occlude/jdbc/Sweep;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [6]
-      status: TIMED_OUT
+      status: KILLED
+      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_what_it_cannot_read_as_unreadable()]
+      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
       coveringTestClasses: [org.jwcarman.occlude.jdbc.IntegrityAtScaleTest, org.jwcarman.occlude.jdbc.ResigningTest,
         org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
 - name: JdbcStorageConfig.java
@@ -2280,8 +2527,8 @@ files:
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.JdbcStorageWhiteboxTest,
         org.jwcarman.occlude.jdbc.ResigningTest, org.jwcarman.occlude.jdbc.SomebodyElsesTransactionTest,
-        org.jwcarman.occlude.jdbc.StoragePipelineTest, org.jwcarman.occlude.jdbc.TamperingTest,
-        org.jwcarman.occlude.jdbc.TenantKeysTest]
+        org.jwcarman.occlude.jdbc.StoragePipelineTest, org.jwcarman.occlude.jdbc.StoredFormatTest,
+        org.jwcarman.occlude.jdbc.TamperingTest, org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 289
       method: requireStrong
       methodDesc: (Ljava/lang/String;[B)V
@@ -2387,9 +2634,7 @@ files:
       methodDesc: (Ljava/lang/String;)Lorg/jwcarman/occlude/jdbc/MacAlgorithm;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [25]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
-      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -2434,9 +2679,7 @@ files:
       methodDesc: (Lorg/jwcarman/codec/Codec;Lorg/jwcarman/occlude/lattice/Axis;Ljava/util/function/Function;)Lorg/jwcarman/occlude/jdbc/PayloadKeys;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [9]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
-      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 65
       method: keyed
@@ -2532,9 +2775,7 @@ files:
       methodDesc: (Ljava/lang/String;)Lorg/jwcarman/codec/Codec;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [29]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:refuses_an_undeclared_axis()]
-      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 91
       method: forScope
@@ -2681,9 +2922,7 @@ files:
       methodDesc: (Ljava/sql/Connection;Ljava/lang/String;)Lorg/jwcarman/occlude/jdbc/Reencryption$Page;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [96]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.TenantKeysTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TenantKeysTest]/[method:moves_a_tenant_onto_their_next_key()]
-      killingTestClass: org.jwcarman.occlude.jdbc.TenantKeysTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.TamperingTest,
         org.jwcarman.occlude.jdbc.TenantKeysTest]
     - line: 111
@@ -4273,9 +4512,7 @@ files:
       methodDesc: (Lorg/jwcarman/occlude/storage/AuditRecord;)Lorg/jwcarman/occlude/jdbc/Signer$LineFacts;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [36]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.JdbcCharterTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.JdbcCharterTest]/[method:a_single_secret_roots_everything()]
-      killingTestClass: org.jwcarman.occlude.jdbc.JdbcCharterTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.AuditThroughputTest, org.jwcarman.occlude.jdbc.AuditTrailTest,
         org.jwcarman.occlude.jdbc.CryptoAgilityTest, org.jwcarman.occlude.jdbc.IntegrityAtScaleTest,
         org.jwcarman.occlude.jdbc.JdbcCharterTest, org.jwcarman.occlude.jdbc.ResigningTest,
@@ -4367,9 +4604,7 @@ files:
       methodDesc: ()Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [6]
-      status: KILLED
-      killingTest: org.jwcarman.occlude.jdbc.TamperingTest.[engine:junit-jupiter]/[class:org.jwcarman.occlude.jdbc.TamperingTest]/[method:reports_the_same_through_its_integrity_view()]
-      killingTestClass: org.jwcarman.occlude.jdbc.TamperingTest
+      status: TIMED_OUT
       coveringTestClasses: [org.jwcarman.occlude.jdbc.TamperingTest]
     - line: 59
       method: stillHolds

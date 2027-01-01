@@ -9,7 +9,7 @@ classPath:
 - {name: org.jwcarman.occlude.Answer$Reason, hash: 3051106615, hierarchicalHash: c7559f35}
 - {name: org.jwcarman.occlude.Answer$Refused, hash: 1756749208, hierarchicalHash: 7a2f4b96}
 - {name: org.jwcarman.occlude.ArityTest, hash: 3714580645, hierarchicalHash: dd6800a5}
-- {name: org.jwcarman.occlude.ArityTest$Counting, hash: 550199918, hierarchicalHash: fe336313}
+- {name: org.jwcarman.occlude.ArityTest$Counting, hash: 1037462214, hierarchicalHash: 11b3e6b6b}
 - {name: org.jwcarman.occlude.ArityTest$Note, hash: 920282961, hierarchicalHash: 1144267f6}
 - {name: org.jwcarman.occlude.ArityTest$Value, hash: 2704160646, hierarchicalHash: 17e96382b}
 - {name: org.jwcarman.occlude.BillingScenarioTest, hash: 3130459615, hierarchicalHash: ba9705df}
@@ -32,20 +32,20 @@ classPath:
 - {name: org.jwcarman.occlude.BillingScenarioTest$TheEmail, hash: 2731179324, hierarchicalHash: 15d61831b}
 - {name: org.jwcarman.occlude.BillingScenarioTest$TheGate, hash: 3287841460, hierarchicalHash: 17e8f8093}
 - {name: org.jwcarman.occlude.BillingScenarioTest$TheRecord, hash: 2526969264, hierarchicalHash: 15135838f}
-- {name: org.jwcarman.occlude.BillingScenarioTest$TheRecord$1, hash: 2586972306, hierarchicalHash: 130d08e42}
+- {name: org.jwcarman.occlude.BillingScenarioTest$TheRecord$1, hash: 2686064162, hierarchicalHash: 136b893d2}
 - {name: org.jwcarman.occlude.BillingScenarioTest$Tlp, hash: 813251962, hierarchicalHash: eb104359}
 - {name: org.jwcarman.occlude.BillingScenarioTest$Weakening, hash: 2031466893, hierarchicalHash: 133acbf6c}
 - {name: org.jwcarman.occlude.Bindings, hash: 2918588643, hierarchicalHash: adf620e3}
 - {name: org.jwcarman.occlude.Bindings$Store, hash: 4108695646, hierarchicalHash: 1a2dbd941}
 - {name: org.jwcarman.occlude.Charter, hash: 933593633, hierarchicalHash: 37a58221}
-- {name: org.jwcarman.occlude.Declarations, hash: 3061031666, hierarchicalHash: b673a2f2}
+- {name: org.jwcarman.occlude.Declarations, hash: 2778047130, hierarchicalHash: a595a29a}
 - {name: org.jwcarman.occlude.DeclaredAtTheSinkTest, hash: 2178307689, hierarchicalHash: 81d65669}
 - {name: org.jwcarman.occlude.DeclaredAtTheSinkTest$Card, hash: 3493759871, hierarchicalHash: 15214e1e8}
 - {name: org.jwcarman.occlude.DeclaredAtTheSinkTest$Last4, hash: 2709228894, hierarchicalHash: 12351e3c7}
 - {name: org.jwcarman.occlude.DeclaredAtTheSinkTest$SessionToken, hash: 2821758940,
   hierarchicalHash: 12a06f645}
 - {name: org.jwcarman.occlude.DeclaredAtTheSinkTest$Value, hash: 1949713676, hierarchicalHash: f60c9b75}
-- {name: org.jwcarman.occlude.DefaultCharter, hash: 771543830, hierarchicalHash: 2dfcd316}
+- {name: org.jwcarman.occlude.DefaultCharter, hash: 841733598, hierarchicalHash: 322bd5de}
 - {name: org.jwcarman.occlude.DefaultCharterInternalsTest, hash: 617451766, hierarchicalHash: 24cd90f6}
 - {name: org.jwcarman.occlude.DefaultCharterInternalsTest$APortalPrinted, hash: 2269300541,
   hierarchicalHash: ac105833}
@@ -75,11 +75,11 @@ classPath:
 - {name: org.jwcarman.occlude.Derived$Made, hash: 980601503, hierarchicalHash: d8a4a97e}
 - {name: org.jwcarman.occlude.Derived$Reason, hash: 1570788014, hierarchicalHash: fbd2318d}
 - {name: org.jwcarman.occlude.Derived$Refused, hash: 3301236190, hierarchicalHash: 162f6bcbd}
-- {name: org.jwcarman.occlude.Deriving, hash: 2697435496, hierarchicalHash: a0c79968}
-- {name: org.jwcarman.occlude.Deriving$Produced, hash: 1146961432, hierarchicalHash: e524d780}
-- {name: org.jwcarman.occlude.Deriving$Read, hash: 1788100241, hierarchicalHash: 10b5bd7f9}
-- {name: org.jwcarman.occlude.Deriving$Relabelled, hash: 432788043, hierarchicalHash: ba936bb3}
-- {name: org.jwcarman.occlude.Deriving$Vetted, hash: 4267461347, hierarchicalHash: 19f23e44b}
+- {name: org.jwcarman.occlude.Deriving, hash: 2434374704, hierarchicalHash: 91199c30}
+- {name: org.jwcarman.occlude.Deriving$Produced, hash: 1146961432, hierarchicalHash: d576da48}
+- {name: org.jwcarman.occlude.Deriving$Read, hash: 1788100241, hierarchicalHash: fbaddac1}
+- {name: org.jwcarman.occlude.Deriving$Relabelled, hash: 432788043, hierarchicalHash: aae56e7b}
+- {name: org.jwcarman.occlude.Deriving$Vetted, hash: 1245794063, hierarchicalHash: db5aeb3f}
 - {name: org.jwcarman.occlude.DuplicateRegistrationTest, hash: 4271140397, hierarchicalHash: fe946e2d}
 - {name: org.jwcarman.occlude.Erased, hash: 4225790776, hierarchicalHash: fbe07338}
 - {name: org.jwcarman.occlude.Erased$Reason, hash: 3177451798, hierarchicalHash: 1b944844e}
@@ -109,7 +109,7 @@ classPath:
 - {name: org.jwcarman.occlude.InspectionSpec, hash: 1989241424, hierarchicalHash: 76916a50}
 - {name: org.jwcarman.occlude.InspectionTest, hash: 2518506893, hierarchicalHash: 961d5d8d}
 - {name: org.jwcarman.occlude.IntegrityFailureTest, hash: 878377389, hierarchicalHash: 345af9ad}
-- {name: org.jwcarman.occlude.IntegrityFailureTest$Tampered, hash: 16892885, hierarchicalHash: 355cbd82}
+- {name: org.jwcarman.occlude.IntegrityFailureTest$Tampered, hash: 3126643045, hierarchicalHash: eeb7c312}
 - {name: org.jwcarman.occlude.LabellingWhatArrivesTest, hash: 2886743263, hierarchicalHash: ac1034df}
 - {name: org.jwcarman.occlude.LabellingWhatArrivesTest$Integrity, hash: 215962031, hierarchicalHash: b8ef868e}
 - {name: org.jwcarman.occlude.LabellingWhatArrivesTest$Mail, hash: 4047742576, hierarchicalHash: 19d53db4f}
@@ -120,13 +120,13 @@ classPath:
 - {name: org.jwcarman.occlude.ObservedOperationsTest, hash: 3043882165, hierarchicalHash: b56df4b5}
 - {name: org.jwcarman.occlude.ObservedOperationsTest$1, hash: 2355865628, hierarchicalHash: 141d99cd1}
 - {name: org.jwcarman.occlude.ObservedOperationsTest$2, hash: 2970070804, hierarchicalHash: 16675a3c9}
-- {name: org.jwcarman.occlude.ObservedOperationsTest$Failing, hash: 587501110, hierarchicalHash: d87282eb}
+- {name: org.jwcarman.occlude.ObservedOperationsTest$Failing, hash: 1636340678, hierarchicalHash: 116f6887b}
 - {name: org.jwcarman.occlude.Observing, hash: 3623642075, hierarchicalHash: d7fc63db}
 - {name: org.jwcarman.occlude.Occlude, hash: 187653191, hierarchicalHash: b2f5c47}
 - {name: org.jwcarman.occlude.OccludeEdgeCasesTest, hash: 4248725515, hierarchicalHash: fd3e680b}
 - {name: org.jwcarman.occlude.Occluded, hash: 447082554, hierarchicalHash: 1aa5f03a}
 - {name: org.jwcarman.occlude.OccludedName, hash: 3997268457, hierarchicalHash: ee4179e9}
-- {name: org.jwcarman.occlude.OccludedType, hash: 537777265, hierarchicalHash: 200dd471}
+- {name: org.jwcarman.occlude.OccludedType, hash: 2023219801, hierarchicalHash: '7897e259'}
 - {name: org.jwcarman.occlude.Occluding, hash: 533306197, hierarchicalHash: 1fc99b55}
 - {name: org.jwcarman.occlude.Operations, hash: 1449420826, hierarchicalHash: 5664681a}
 - {name: org.jwcarman.occlude.Operations$Bound, hash: 377926240, hierarchicalHash: 6ceb1a7a}
@@ -140,11 +140,11 @@ classPath:
 - {name: org.jwcarman.occlude.QueryEdgeCasesTest, hash: 396997245, hierarchicalHash: 17a9b27d}
 - {name: org.jwcarman.occlude.QueryPortal, hash: 657266203, hierarchicalHash: 272d161b}
 - {name: org.jwcarman.occlude.QuerySpec, hash: 1583956196, hierarchicalHash: 5e6940e4}
-- {name: org.jwcarman.occlude.Querying, hash: 1068299234, hierarchicalHash: 3facf3e2}
+- {name: org.jwcarman.occlude.Querying, hash: 860157610, hierarchicalHash: 3344f6aa}
 - {name: org.jwcarman.occlude.RefusalEvent, hash: 4117227409, hierarchicalHash: f567e791}
 - {name: org.jwcarman.occlude.RefusalEventsTest, hash: 2178486932, hierarchicalHash: 81d91294}
 - {name: org.jwcarman.occlude.RefusalEventsTest$Asynchronously, hash: 979734164, hierarchicalHash: bc3ea128}
-- {name: org.jwcarman.occlude.RefusalEventsTest$Failing, hash: 3266754071, hierarchicalHash: 1448fc8ab}
+- {name: org.jwcarman.occlude.RefusalEventsTest$Failing, hash: 124369831, hierarchicalHash: 8942ce3b}
 - {name: org.jwcarman.occlude.RefusalEventsTest$GivesACode, hash: 1754914902, hierarchicalHash: ea72f2ea}
 - {name: org.jwcarman.occlude.RefusalEventsTest$WithAListener, hash: 4176367441, hierarchicalHash: 17ac761e5}
 - {name: org.jwcarman.occlude.RefusalListener, hash: 1934237436, hierarchicalHash: 734a1efc}
@@ -160,7 +160,7 @@ classPath:
 - {name: org.jwcarman.occlude.Revealed$Allowed, hash: 87527222, hierarchicalHash: 7a373fba}
 - {name: org.jwcarman.occlude.Revealed$Denied, hash: 1798561757, hierarchicalHash: e0339061}
 - {name: org.jwcarman.occlude.Revealed$Reason, hash: 1036460323, hierarchicalHash: b2c6d1a7}
-- {name: org.jwcarman.occlude.Revealing, hash: 3566874404, hierarchicalHash: d49a2f24}
+- {name: org.jwcarman.occlude.Revealing, hash: 3927585260, hierarchicalHash: ea1a31ec}
 - {name: org.jwcarman.occlude.Sink, hash: 2837079593, hierarchicalHash: a91a6629}
 - {name: org.jwcarman.occlude.SinkPortal, hash: 555343693, hierarchicalHash: 2119df4d}
 - {name: org.jwcarman.occlude.SinkSpec, hash: 2270515255, hierarchicalHash: '87555037'}
@@ -170,10 +170,10 @@ classPath:
 - {name: org.jwcarman.occlude.SourcePortal, hash: 370680806, hierarchicalHash: '161823e6'}
 - {name: org.jwcarman.occlude.SpecDefaultsTest, hash: 587900494, hierarchicalHash: 230aa64e}
 - {name: org.jwcarman.occlude.StorageInconsistencyTest, hash: 3098954768, hierarchicalHash: b8b64c10}
-- {name: org.jwcarman.occlude.StorageInconsistencyTest$FailsOnSecondPut, hash: 3437081372,
-  hierarchicalHash: 18593ff2c}
-- {name: org.jwcarman.occlude.StorageInconsistencyTest$ValueDisappears, hash: 2833942550,
-  hierarchicalHash: 161a0d426}
+- {name: org.jwcarman.occlude.StorageInconsistencyTest$FailsOnSecondPut, hash: 1484896428,
+  hierarchicalHash: 1113804bc}
+- {name: org.jwcarman.occlude.StorageInconsistencyTest$ValueDisappears, hash: 3047460262,
+  hierarchicalHash: 16e5ad9b6}
 - {name: org.jwcarman.occlude.Stored, hash: 3537428559, hierarchicalHash: d2d8e04f}
 - {name: org.jwcarman.occlude.Trail, hash: 2159912774, hierarchicalHash: 80bda746}
 - {name: org.jwcarman.occlude.TypeNamesTest, hash: 3361541255, hierarchicalHash: c85d0c87}
@@ -230,7 +230,7 @@ classPath:
   hierarchicalHash: 87fa18be}
 - {name: org.jwcarman.occlude.observation.OccludeFailure, hash: 2075241961, hierarchicalHash: 7bb1ade9}
 - {name: org.jwcarman.occlude.observation.OccludeObservationContext, hash: 993878035,
-  hierarchicalHash: 3ec4ecf2}
+  hierarchicalHash: 8f60ec8f}
 - {name: org.jwcarman.occlude.observation.OccludeObservationContext$Outcome, hash: 727036744,
   hierarchicalHash: 6693135b}
 - {name: org.jwcarman.occlude.observation.OccludeObservationConvention, hash: 341254284,
@@ -248,9 +248,9 @@ classPath:
 - {name: org.jwcarman.occlude.storage.AuditRecord$Outcome, hash: 2431661771, hierarchicalHash: af1e3f40}
 - {name: org.jwcarman.occlude.storage.AuditRecordTest, hash: 3546488811, hierarchicalHash: d3631feb}
 - {name: org.jwcarman.occlude.storage.Lineage, hash: 3865549350, hierarchicalHash: e6679a26}
-- {name: org.jwcarman.occlude.storage.MemoryStorage, hash: 1375158076, hierarchicalHash: 51f73f3c}
+- {name: org.jwcarman.occlude.storage.MemoryStorage, hash: 862144760, hierarchicalHash: 336348f8}
 - {name: org.jwcarman.occlude.storage.MemoryStorageTest, hash: 930426073, hierarchicalHash: 37752cd9}
-- {name: org.jwcarman.occlude.storage.Storage, hash: 402554029, hierarchicalHash: 17fe7cad}
+- {name: org.jwcarman.occlude.storage.Storage, hash: 2805106281, hierarchicalHash: a7328669}
 - {name: org.jwcarman.occlude.storage.StorageIntegrityException, hash: 760514002, hierarchicalHash: 2d5485d2}
 - {name: org.jwcarman.occlude.storage.StorageUnreadableException, hash: 2124126453,
   hierarchicalHash: 7e9b98f5}
@@ -7424,7 +7424,7 @@ files:
         org.jwcarman.occlude.WritingAtAnothersLabelTest]
     - line: 101
       method: lambda$value$0
-      methodDesc: (Lorg/jwcarman/codec/TypeRef;Lorg/jwcarman/occlude/storage/StoredValue;)Ljava/lang/Object;
+      methodDesc: (Lorg/jwcarman/specular/TypeRef;Lorg/jwcarman/occlude/storage/StoredValue;)Ljava/lang/Object;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [8]
       status: KILLED
@@ -7440,7 +7440,7 @@ files:
         org.jwcarman.occlude.WritingAtAnothersLabelTest]
     - line: 101
       method: value
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Ljava/util/Optional;
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)Ljava/util/Optional;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
       indexes: [12]
       status: KILLED
@@ -9740,7 +9740,7 @@ files:
         org.jwcarman.occlude.StorageInconsistencyTest]
     - line: 119
       method: lambda$values$0
-      methodDesc: (Ljava/util/Map;Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      methodDesc: (Ljava/util/Map;Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
       indexes: [10]
       status: KILLED

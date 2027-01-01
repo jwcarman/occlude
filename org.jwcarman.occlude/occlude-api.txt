@@ -36,13 +36,13 @@ classPath:
 - {name: org.jwcarman.occlude.OccludedNameTest$Annotated, hash: 3710943357, hierarchicalHash: df4e27ca}
 - {name: org.jwcarman.occlude.OccludedNameTest$Unannotated, hash: 368075715, hierarchicalHash: 180e0b10}
 - {name: org.jwcarman.occlude.OccludedTest, hash: 347225573, hierarchicalHash: 14b23de5}
-- {name: org.jwcarman.occlude.OccludedType, hash: 537777265, hierarchicalHash: 200dd471}
-- {name: org.jwcarman.occlude.OccludedTypeTest, hash: 634284517, hierarchicalHash: 25ce69e5}
-- {name: org.jwcarman.occlude.OccludedTypeTest$DisputeClaim, hash: 3909903914, hierarchicalHash: 10edad00f}
-- {name: org.jwcarman.occlude.OccludedTypeTest$Domain, hash: 4197220217, hierarchicalHash: 11ffae95e}
+- {name: org.jwcarman.occlude.OccludedType, hash: 2023219801, hierarchicalHash: '7897e259'}
+- {name: org.jwcarman.occlude.OccludedTypeTest, hash: 2372762261, hierarchicalHash: 8d6d7a95}
+- {name: org.jwcarman.occlude.OccludedTypeTest$DisputeClaim, hash: 3909903914, hierarchicalHash: 17679e0bf}
+- {name: org.jwcarman.occlude.OccludedTypeTest$Domain, hash: 4197220217, hierarchicalHash: 18799fa0e}
 - {name: org.jwcarman.occlude.OccludedTypeTest$Domain$Invoice, hash: 782990159, hierarchicalHash: 128d7fac8}
-- {name: org.jwcarman.occlude.OccludedTypeTest$Last4, hash: 870011936, hierarchicalHash: 59a9be05}
-- {name: org.jwcarman.occlude.OccludedTypeTest$VersionedInvoice, hash: 104174294, hierarchicalHash: 2c03fcbb}
+- {name: org.jwcarman.occlude.OccludedTypeTest$Last4, hash: 870011936, hierarchicalHash: c148ceb5}
+- {name: org.jwcarman.occlude.OccludedTypeTest$VersionedInvoice, hash: 104174294, hierarchicalHash: 93a30d6b}
 - {name: org.jwcarman.occlude.Query, hash: 3786969738, hierarchicalHash: e1b8928a}
 - {name: org.jwcarman.occlude.Query$Asking, hash: 2724634698, hierarchicalHash: 1841f32d4}
 - {name: org.jwcarman.occlude.RefusedException, hash: 2443799119, hierarchicalHash: 91a96a4f}
@@ -396,7 +396,7 @@ files:
     mutants:
     - line: 64
       method: <init>
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [21]
       status: KILLED
@@ -405,7 +405,7 @@ files:
       coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
     - line: 64
       method: <init>
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [21]
       status: KILLED
@@ -414,7 +414,7 @@ files:
       coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
     - line: 67
       method: <init>
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
       indexes: [35]
       status: KILLED
@@ -423,7 +423,7 @@ files:
       coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
     - line: 67
       method: <init>
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)V
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)V
       mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
       indexes: [35]
       status: KILLED
@@ -441,7 +441,7 @@ files:
       coveringTestClasses: [org.jwcarman.occlude.OccludedTypeTest]
     - line: 94
       method: of
-      methodDesc: (Ljava/lang/String;Lorg/jwcarman/codec/TypeRef;)Lorg/jwcarman/occlude/OccludedType;
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/specular/TypeRef;)Lorg/jwcarman/occlude/OccludedType;
       mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
       indexes: [8]
       status: KILLED
