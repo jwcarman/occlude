@@ -66,6 +66,15 @@ joins its parents' labels, so an ordinary derivation *cannot* weaken one, and a 
 tenants' data carries a mixture no ceiling admits.
 
 ```java
+import org.jwcarman.occlude.Bindings;
+import org.jwcarman.occlude.DefaultCharter;
+import org.jwcarman.occlude.Occlude;
+import org.jwcarman.occlude.Reveal;
+import org.jwcarman.occlude.lattice.Axes;
+import org.jwcarman.occlude.lattice.Ceiling;
+import org.jwcarman.occlude.lattice.Constraint;
+import org.jwcarman.occlude.lattice.Label;
+
 DefaultCharter charter = new DefaultCharter(Axes.of(TENANT, SENSITIVITY));
 
 Occlude<Mail> customerMail = charter.source("customer-mail", MAIL,

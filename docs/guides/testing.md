@@ -9,6 +9,22 @@ A charter, a `MemoryStorage` and an identity you control are all it takes. No Sp
 no keys.
 
 ```java
+import static com.example.billing.BillingAxes.SENSITIVITY;
+import static com.example.billing.BillingAxes.TENANT;
+import static org.assertj.core.api.Assertions.assertThat;
+
+import java.util.HashMap;
+import java.util.Map;
+import org.junit.jupiter.api.Test;
+import org.jwcarman.occlude.AccessContext;
+import org.jwcarman.occlude.Bindings;
+import org.jwcarman.occlude.DefaultCharter;
+import org.jwcarman.occlude.Occlude;
+import org.jwcarman.occlude.Occluded;
+import org.jwcarman.occlude.Reveal;
+import org.jwcarman.occlude.lattice.Axes;
+import org.jwcarman.occlude.storage.MemoryStorage;
+
 class InvoiceChecksTest {
 
   private final MemoryStorage storage = new MemoryStorage();
@@ -69,6 +85,12 @@ that is about your beans rather than about storage does not need one: supply a `
 under the store's name, and the JDBC store backs off entirely.
 
 ```java
+import org.jwcarman.occlude.spring.CharterAutoConfiguration;
+import org.jwcarman.occlude.storage.MemoryStorage;
+import org.jwcarman.occlude.storage.Storage;
+import org.springframework.boot.test.context.TestConfiguration;
+import org.springframework.context.annotation.Bean;
+
 @TestConfiguration
 class InMemoryStorage {
 

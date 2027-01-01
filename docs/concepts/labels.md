@@ -8,6 +8,10 @@ in the common corporate convention it sits near the top. No regulated organisati
 mandated scheme because a library has opinions, so you declare your own.
 
 ```java
+import org.jwcarman.occlude.lattice.Axes;
+import org.jwcarman.occlude.lattice.Axis;
+
+// Integrity and Sensitivity are your own enums. Import their constants statically.
 public static final Axis<String>      TENANT      = Axis.matching("tenant").required();
 public static final Axis<Integrity>   INTEGRITY   = Axis.ladder("integrity", ENDORSED, UNENDORSED);
 public static final Axis<Sensitivity> SENSITIVITY = Axis.ladder("sensitivity",
@@ -42,6 +46,8 @@ A label says what one value answers on every axis it speaks to. It is immutable;
 returns a new one.
 
 ```java
+import org.jwcarman.occlude.lattice.Label;
+
 Label label = Label.of(TENANT, "acme")
     .with(INTEGRITY, UNENDORSED)
     .with(SENSITIVITY, PERSONAL);
@@ -58,6 +64,10 @@ A typed getter would have to answer what a matching axis returns when it holds a
 the application's type, because a mixture is not one, and not an empty `Optional` either, because
 that would mean both "mixed" and "nobody said" and those two must never be confused. Not having the
 getter means not having the question.
+
+**A stored label never changes.** `with(...)` makes a new `Label` object and does not touch a value
+that is already stored. To get the value at a different label, see
+[There is no relabel](../limits.md#there-is-no-relabel).
 
 `says` is for assertions, manifests and reports — never for decisions. Asking a label one axis at a
 time and acting on the answers is how an application rebuilds the gate badly, outside the audit.

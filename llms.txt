@@ -10,6 +10,9 @@ is a baseline that later versions must be able to move forward, and the Java API
 Check the [changelog](https://github.com/jwcarman/occlude/blob/main/CHANGELOG.md) against the
 version in use: entries under Unreleased are in no release. The rules an agent needs:
 
+- Packages: the charter, the portals and their results are in `org.jwcarman.occlude`; `Axis`, `Axes`,
+  `Label`, `Ceiling` and `Constraint` in `org.jwcarman.occlude.lattice`; `Storage` and
+  `MemoryStorage` in `org.jwcarman.occlude.storage`; `JdbcStorageConfig` in `org.jwcarman.occlude.jdbc`.
 - Declare authority on a charter, and pass the portals that it returns to the code that needs them:
   `charter.source(...)` returns `Occlude<T>`, `reveal(...)` returns `Reveal<T>`, and `derivation`,
   `fold`, `query`, `erasure` and `inspection` return their own. There is no registry and no lookup
@@ -27,6 +30,11 @@ version in use: entries under Unreleased are in no release. The rules an agent n
   `OccludedType.of("mail", Mail.class)`. Renaming it orphans what is stored.
 - On an `Axis.ladder`, the first value is the least constrained. Untrusted is therefore the high end.
 - A derived value's label is the join of its parents' labels. Only a declared `lowering(...)` weakens it.
+- An erasure policy must check the label as well as the caller, or one tenant can erase the values of
+  another.
+- Send a reference as `held.id()`, and make it again with `Occluded.of(id)`. The portal does the check.
+- There is no expiry, no search over stored values, no relabel of a stored value and no masking
+  annotation. The limits page says what to do instead.
 - Put capabilities into the `AccessContext`, such as `"works-cases"`, not roles. It holds one value for
   each key.
 - Never convert a value to a `String` early, and never log a revealed one. Pass the `Occluded<T>`.

@@ -5,6 +5,8 @@ Join only moves up, so an ordinary derivation cannot weaken a label. That is a t
 anyone applies.
 
 ```java
+import org.jwcarman.occlude.Derivation;
+
 Derivation<Invoice, Last4> cardLast4 =
     charter.derivation("invoice.card.last4", INVOICE, LAST4,
         invoice -> new Last4(last4(invoice.cardToken())),
@@ -19,6 +21,23 @@ manifest a complete answer:
 - **`accepting`** — what this derivation may read. Required.
 - **`lowering`** — whether it weakens the label, and how. Optional; its absence is the common case.
 - **`availableTo`** — whether it is offered to this access at all. Optional.
+
+Call `derive` with an occluded reference. The result holds another occluded reference, not the
+plaintext. To read the new value, reveal it at a sink:
+
+```java
+import org.jwcarman.occlude.Derived;
+import org.jwcarman.occlude.Occluded;
+
+Derived<Last4> result = cardLast4.derive(heldInvoice);   // heldInvoice is an Occluded<Invoice>
+
+switch (result) {
+  case Derived.Made<Last4> made       -> show(made.occluded());
+  case Derived.Refused<Last4> refused -> report(refused.reason());
+}
+
+Occluded<Last4> last4 = result.orThrow();                // or this, where a refusal is a fault
+```
 
 ## One parent or many
 

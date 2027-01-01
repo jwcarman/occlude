@@ -31,6 +31,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Documentation
 
+- **The erasure in Getting Started checks the tenant.** The example asked only for a capability, so a
+  compliance officer of one tenant could erase the values of another. If you copied it, add the check
+  on the label. Occlude itself does not change.
+- **The erasure and inspection examples name every axis.** Without the integrity axis, they refused
+  every value that has one.
+- **Imports in the main examples,** a call to `derive`, and how to send an occluded reference as JSON.
+- **The limits page names four more things that Occlude does not do:** expiry, search over stored
+  values, relabel of a stored value, and a masking annotation. Each says what to do instead.
 - **Give a ceiling a capability, not a role**, in the Spring guide. It replaces "Several roles: give
   the ceiling a capability" and states the rule for every case: the provider turns the identity
   system's roles into capabilities, and each ceiling asks about a capability. Every example in the
