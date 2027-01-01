@@ -52,16 +52,25 @@ will meet codec's `DataKeyProvider` when you supply keys — see [Storage](stora
 ## 1. Say what you ask about values
 
 ```java
+package com.example.billing;
+
+import org.jwcarman.occlude.lattice.Axis;
+
 public final class BillingAxes {
   public enum Integrity { ENDORSED, UNENDORSED }
   public enum Sensitivity { ORDINARY, PERSONAL, CARDHOLDER }
 
-  public static final Axis<String>      TENANT      = Axis.matching("tenant").required();
-  public static final Axis<Integrity>   INTEGRITY   = Axis.ladder("integrity", ENDORSED, UNENDORSED);
+  public static final Axis<String> TENANT = Axis.matching("tenant").required();
+  public static final Axis<Integrity> INTEGRITY =
+      Axis.ladder("integrity", Integrity.ENDORSED, Integrity.UNENDORSED);
   public static final Axis<Sensitivity> SENSITIVITY =
-      Axis.ladder("sensitivity", ORDINARY, PERSONAL, CARDHOLDER);
+      Axis.ladder("sensitivity", Sensitivity.ORDINARY, Sensitivity.PERSONAL, Sensitivity.CARDHOLDER);
 }
 ```
+
+The types are in three packages. The charter, the portals and their results are in
+`org.jwcarman.occlude`. `Axis`, `Axes`, `Label`, `Ceiling` and `Constraint` are in
+`org.jwcarman.occlude.lattice`. `Storage` and `MemoryStorage` are in `org.jwcarman.occlude.storage`.
 
 Note which end of `INTEGRITY` is which. Untrusted data is the **more** constrained end, because it
 is the dangerous thing to handle — so vouching for something moves it *down*, which is why the
@@ -70,6 +79,13 @@ operation is called lowering.
 ## 2. Constitute a charter
 
 ```java
+import static com.example.billing.BillingAxes.INTEGRITY;
+import static com.example.billing.BillingAxes.SENSITIVITY;
+import static com.example.billing.BillingAxes.TENANT;
+
+import org.jwcarman.occlude.DefaultCharter;
+import org.jwcarman.occlude.lattice.Axes;
+
 DefaultCharter charter = new DefaultCharter(Axes.of(TENANT, INTEGRITY, SENSITIVITY));
 ```
 
@@ -79,6 +95,21 @@ asking; both arrive when it is brought into force.
 ## 3. Declare the portals
 
 ```java
+import static com.example.billing.BillingAxes.INTEGRITY;
+import static com.example.billing.BillingAxes.Integrity.ENDORSED;
+import static com.example.billing.BillingAxes.Integrity.UNENDORSED;
+import static com.example.billing.BillingAxes.SENSITIVITY;
+import static com.example.billing.BillingAxes.Sensitivity.ORDINARY;
+import static com.example.billing.BillingAxes.Sensitivity.PERSONAL;
+import static com.example.billing.BillingAxes.TENANT;
+
+import org.jwcarman.occlude.Occlude;
+import org.jwcarman.occlude.OccludedType;
+import org.jwcarman.occlude.Reveal;
+import org.jwcarman.occlude.lattice.Ceiling;
+import org.jwcarman.occlude.lattice.Constraint;
+import org.jwcarman.occlude.lattice.Label;
+
 static final OccludedType<Mail> MAIL = OccludedType.of("mail", Mail.class);
 
 Occlude<Mail> customerMail = charter.source("customer-mail", MAIL,
@@ -110,13 +141,33 @@ refused at startup. A container needs a name and a `TypeRef`:
 Erasing a value and reading its label are portals too, each declared with what decides it:
 
 ```java
-Erasure compliance = charter.erasure("compliance",
-    (label, ctx) -> ctx.has("erases-for-compliance", "true"));
+import static com.example.billing.BillingAxes.INTEGRITY;
+import static com.example.billing.BillingAxes.SENSITIVITY;
+import static com.example.billing.BillingAxes.TENANT;
+
+import org.jwcarman.occlude.Erasure;
+import org.jwcarman.occlude.Inspection;
+import org.jwcarman.occlude.lattice.Ceiling;
+import org.jwcarman.occlude.lattice.Constraint;
+
+// The capability alone is not enough: the label must also be in the caller's own tenant.
+Erasure compliance = charter.erasure("compliance", (label, ctx) ->
+    ctx.has("erases-for-compliance", "true")
+        && ctx.get("tenant")
+              .map(tenant -> Ceiling.of(TENANT, Constraint.atMost(tenant))
+                                    .with(INTEGRITY, Constraint.any())
+                                    .with(SENSITIVITY, Constraint.any())
+                                    .permits(label))
+              .orElse(false));
+
 Inspection supportDesk = charter.inspection("support-desk",
     ctx -> Ceiling.of(TENANT, Constraint.atMost(ctx.get("tenant").orElseThrow()))
                   .with(INTEGRITY, Constraint.any())
                   .with(SENSITIVITY, Constraint.any()));
 ```
+
+The erasure policy checks the label as well as the caller. Without that check, a compliance officer
+of one tenant can erase the values of another — see [Who may erase](../concepts/erasing.md#who-may-erase).
 
 Hold onto these. They are the authority, and each carries everything it needs; there is no way to
 look them up later.
@@ -124,6 +175,13 @@ look them up later.
 ## 4. Bring it into force
 
 ```java
+import java.util.LinkedHashMap;
+import java.util.Map;
+import org.jwcarman.occlude.AccessContext;
+import org.jwcarman.occlude.Bindings;
+import org.jwcarman.occlude.storage.MemoryStorage;
+
+// CurrentTenant and currentRoles() stand for your own identity code.
 charter.bind(Bindings.of(new MemoryStorage()).withIdentity(() -> {
   Map<String, String> who = new LinkedHashMap<>();
   who.put("tenant", CurrentTenant.get());
@@ -135,7 +193,7 @@ charter.bind(Bindings.of(new MemoryStorage()).withIdentity(() -> {
 ```
 
 The provider turns the identity system's roles into the capabilities that the charter asks about.
-The erasure above asks "may this person erase for compliance?", not "which role does this person
+The erasure above asks "may this person erase for compliance, in this tenant?", not "which role does this person
 have?". The [Spring guide](spring-boot.md#give-a-ceiling-a-capability-not-a-role) says why.
 
 Once, irreversibly. Before this, no portal works; after it, no further authority can be
@@ -156,10 +214,17 @@ does this for you.
 ## 5. Use it
 
 ```java
+import org.jwcarman.occlude.Occluded;
+import org.jwcarman.occlude.Revealed;
+
 Occluded<Mail> held = customerMail.occlude(incoming);
 
 vendorLlm.reveal(held);        // Denied — PERSONAL is above ORDINARY, and it is UNENDORSED
-quarantinedLlm.reveal(held);   // Allowed
+
+switch (quarantinedLlm.reveal(held)) {
+  case Revealed.Allowed<Mail> allowed -> summarise(allowed.plaintext());   // this one
+  case Revealed.Denied<Mail> denied   -> report(denied.reason());
+}
 ```
 
 ## 6. Print what you built

@@ -11,6 +11,9 @@ Add the starter and declare your axes. That is the whole of the wiring.
 ```
 
 ```java
+import org.jwcarman.occlude.lattice.Axes;
+import org.springframework.context.annotation.Bean;
+
 @Bean
 Axes billingAxes() {
   return Axes.of(TENANT, INTEGRITY, SENSITIVITY);
@@ -44,6 +47,12 @@ has finished refreshing stops startup, rather than leaving every portal to refus
 Declare them in a `@Bean` method and hand them to whatever needs them:
 
 ```java
+import org.jwcarman.occlude.Charter;
+import org.jwcarman.occlude.Occlude;
+import org.jwcarman.occlude.Reveal;
+import org.springframework.context.annotation.Bean;
+
+// label(...) and ceiling(...) are your own helpers that build a Label and a Ceiling.
 @Bean
 DisputeService disputeService(Charter charter, Invoices invoices) {
   Occlude<Mail> customerMail = charter.source("customer-mail", MAIL,
@@ -89,6 +98,16 @@ value for each key, so a `role` key forces the provider to choose one role and l
 capability has no such problem:
 
 ```java
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.Set;
+import org.jwcarman.occlude.AccessContext;
+import org.jwcarman.occlude.AccessContextProvider;
+import org.springframework.context.annotation.Bean;
+import org.springframework.security.core.Authentication;
+import org.springframework.security.core.GrantedAuthority;
+import org.springframework.security.core.context.SecurityContextHolder;
+
 private static final Set<String> WORK_CASES = Set.of("ap-clerk", "ap-approver", "auditor");
 
 @Bean

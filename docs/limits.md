@@ -129,6 +129,41 @@ Appends are ordered, because each line signs the one before it, so they queue on
 Writers overlap on everything else and wait only for that. Size for it before putting a reveal in
 a hot loop.
 
+## There is no search over stored values
+
+Nothing finds values by what they contain, by their label or by their type. Values and labels are
+encrypted, and there is no index. A `Query` is not a search: it asks one question of one value, and you
+must already hold the reference.
+
+Instead, keep each reference in your own tables, beside the columns that you search by. Do not put
+the sensitive value in those columns.
+
+## There is no expiry
+
+No value has a time to live, and no job removes old values. A value stays until an `Erasure` removes it.
+
+Instead, keep each reference with the time that it must go. Then run a job of your own that calls
+`erase` for each one. Declare a separate `Erasure` for that job, with its own policy, so that the
+record says which one removed the value.
+
+## There is no relabel
+
+A stored value keeps the label that it was stored with. Nothing changes it.
+
+- **To weaken a label,** declare a derivation with a [`lowering`](concepts/deriving.md#declassification).
+  It makes a new value with the lower label. The original stays, and the new value is derived from
+  it. If you erase the original, the new value goes too.
+- **To strengthen a label,** reveal the value, and occlude it again through a source that gives the
+  higher label. The new value is not derived from the old one. Erase the old one, or it stays
+  readable at its old label.
+
+## There is no masking annotation
+
+Occlude has no annotation that hides a field, and it does not filter logs. It protects a value
+because your code holds an `Occluded<T>` in its place. Declare the field as `Occluded<CardNumber>`, and a log
+line prints only the identifier. After a reveal, the plaintext is an ordinary value, and a log line
+prints all of it.
+
 ## Erasing a customer needs your own index
 
 `Erasure.erase` takes one value and removes everything derived from it. Nothing can find a

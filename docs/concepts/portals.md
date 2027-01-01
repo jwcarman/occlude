@@ -124,7 +124,9 @@ value. It is a portal of its own because a label can say as much as the value it
 
 ```java
 Inspection supportDesk = charter.inspection("support-desk",
-    ctx -> Ceiling.of(TENANT, Constraint.atMost(ctx.get("tenant").orElseThrow())));
+    ctx -> Ceiling.of(TENANT, Constraint.atMost(ctx.get("tenant").orElseThrow()))
+                  .with(INTEGRITY, Constraint.any())
+                  .with(SENSITIVITY, Constraint.any()));
 
 supportDesk.inspect(held).value()
     .ifPresent(seen -> render(seen.label(), seen.lineage()));
@@ -158,6 +160,30 @@ that an occluded reference is a card token rather than a display name is itself 
 will not tell you either — the ceiling is checked before the type, and a caller who may not see the
 value is not told what kind of value it is. (Its identifier does disclose when the value was made —
 see [What Occlude Does Not Do](../limits.md).)
+
+## Occluded references in JSON
+
+Send the reference as its id, and make it again with `Occluded.of(id)`:
+
+```java
+import org.jwcarman.occlude.Occluded;
+import org.jwcarman.occlude.Revealed;
+
+record MailRequest(String mail) {}   // {"mail": "occ_..."}
+
+String outgoing = held.id();         // what you send
+
+Occluded<Mail> incoming = Occluded.of(request.mail());
+Revealed<Mail> out = supportDesk.reveal(incoming);   // a Reveal<Mail>: the check is here
+```
+
+`Occluded` is a record with one component. If you put an `Occluded<T>` directly in a request or a
+response, Jackson writes an object, `{"id": "occ_..."}`, and reads the same object. It does not read
+a plain string.
+
+`Occluded.of` checks nothing, so anyone can name any id. The portal checks the label and the type.
+But two values of one tenant can have the same label, and a ceiling cannot tell them apart. If a
+caller must see only their own record, check that they own the reference before you reveal it.
 
 ## The lifecycle
 

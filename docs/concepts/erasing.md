@@ -3,6 +3,8 @@
 "Erase this customer" is a reachability question, which is why lineage is kept.
 
 ```java
+import org.jwcarman.occlude.Erased;
+
 Erased erased = compliance.erase(occluded);   // compliance is an Erasure you were handed
 ```
 
@@ -20,10 +22,15 @@ that decides it:
 Erasure compliance = charter.erasure("compliance", (label, ctx) ->
     ctx.has("erases-for-compliance", "true")
         && ctx.get("tenant")
-              .map(t -> Ceiling.of(TENANT, Constraint.atMost(t)).with(SENSITIVITY, Constraint.any())
-                               .permits(label))
+              .map(tenant -> Ceiling.of(TENANT, Constraint.atMost(tenant))
+                                    .with(INTEGRITY, Constraint.any())
+                                    .with(SENSITIVITY, Constraint.any())
+                                    .permits(label))
               .orElse(false));
 ```
+
+Name every axis that your labels use. A ceiling refuses a label that speaks to an axis that it does
+not mention, so a missing axis makes this policy refuse every erasure.
 
 The policy sees **the label of the value being destroyed** as well as who is asking, because who
 alone is not enough: a rule checking only the caller's role lets one tenant's compliance officer

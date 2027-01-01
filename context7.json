@@ -16,6 +16,8 @@
   "rules": [
     "Declare sources and reveals on a charter and pass the returned objects to the code that needs them: Occlude has no registry to look authority up from.",
     "Pass Occluded<T> references around and reveal only at a declared reveal point, never by converting the value to a String early.",
+    "Imports: the charter, portals and results are in org.jwcarman.occlude; Axis, Axes, Label, Ceiling and Constraint in org.jwcarman.occlude.lattice; Storage and MemoryStorage in org.jwcarman.occlude.storage; JdbcStorageConfig in org.jwcarman.occlude.jdbc.",
+    "Occlude has no expiry, no search over stored values, no relabel of a stored value and no masking annotation. https://jwcarman.org/occlude/limits/ says what to do instead.",
     "For Spring Boot add occlude-spring-boot-starter and a PostgreSQL JDBC driver.",
     "Check https://github.com/jwcarman/occlude/blob/main/CHANGELOG.md against the Occlude version in use: entries under Unreleased are not in any release yet."
   ]
