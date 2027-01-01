@@ -144,7 +144,32 @@ No value has a time to live, and no job removes old values. A value stays until 
 
 Instead, keep each reference with the time that it must go. Then run a job of your own that calls
 `erase` for each one. Declare a separate `Erasure` for that job, with its own policy, so that the
-record says which one removed the value.
+record says which one removed the value:
+
+```java
+import java.time.Instant;
+import org.jwcarman.occlude.Erased;
+import org.jwcarman.occlude.Erasure;
+import org.jwcarman.occlude.Occluded;
+
+// Declared with the other portals. It can erase for every tenant, so only the job may hold it.
+Erasure retention = charter.erasure("retention", (label, ctx) -> ctx.has("runs-retention", "true"));
+
+// Run this on your own schedule. `expiring` is your own table of ids and times, not part of Occlude.
+void eraseExpired() {
+  for (String id : expiring.dueBefore(Instant.now())) {
+    switch (retention.erase(Occluded.of(id))) {
+      case Erased.Removed removed -> expiring.forget(id);
+      case Erased.Refused refused when refused.reason() == Erased.Reason.NO_SUCH_VALUE ->
+          expiring.forget(id);                      // already gone
+      case Erased.Refused refused -> report(id, refused.reason());   // keep it, and try again
+    }
+  }
+}
+```
+
+Your `AccessContextProvider` must put `runs-retention` into the context for the job, and for nothing
+else. An erasure also removes everything derived from the value, even if it was to stay longer.
 
 ## There is no relabel
 
@@ -152,10 +177,36 @@ A stored value keeps the label that it was stored with. Nothing changes it.
 
 - **To weaken a label,** declare a derivation with a [`lowering`](concepts/deriving.md#declassification).
   It makes a new value with the lower label. The original stays, and the new value is derived from
-  it. If you erase the original, the new value goes too.
+  it. If you erase the original, the new value goes too. An example is below.
 - **To strengthen a label,** reveal the value, and occlude it again through a source that gives the
   higher label. The new value is not derived from the old one. Erase the old one, or it stays
   readable at its old label.
+
+This derivation keeps the mail as it is and lowers only its integrity:
+
+```java
+import org.jwcarman.occlude.Derivation;
+import org.jwcarman.occlude.Derived;
+import org.jwcarman.occlude.Occluded;
+import org.jwcarman.occlude.lattice.Ceiling;
+import org.jwcarman.occlude.lattice.Constraint;
+
+Derivation<Mail, Mail> endorse = charter.derivation("mail.endorsed", MAIL, MAIL,
+    mail -> mail,                                                  // the same value
+    d -> d.accepting(ctx -> Ceiling.of(TENANT, Constraint.atMost(ctx.get("tenant").orElseThrow()))
+                                   .with(INTEGRITY, Constraint.any())
+                                   .with(SENSITIVITY, Constraint.atMost(PERSONAL)))
+          .lowering(joined -> joined.with(INTEGRITY, ENDORSED))    // the new label
+          .availableTo(ctx -> ctx.has("endorses-mail", "true")));  // who may do it
+
+Derived<Mail> result = endorse.derive(held);   // held is UNENDORSED, and stays UNENDORSED
+Occluded<Mail> endorsed = result.orThrow();    // a new reference, ENDORSED
+```
+
+Occlude compares the new label with the stored one. If the function gives a label that is not at or
+below it, such as a higher sensitivity, the derivation is refused with `NOT_A_LOWERING` and makes
+nothing. An endorsement is only as good as its check, so give `availableTo` to people or code that
+made one.
 
 ## There is no masking annotation
 
